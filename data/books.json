@@ -10669,10 +10669,6 @@
 							"depth": 1
 						},
 						"Armor",
-						{
-							"header": "Armor Parts: Standard and Specialized",
-							"depth": 1
-						},
 						"Tools",
 						"Adventuring Gear",
 						"Mounts and Vehicles",
@@ -11126,19 +11122,6 @@
 					"headers": [
 						"Glossary Conventions",
 						"Rules Definitions"
-					]
-				},
-				{
-					"name": "Additional Item Information",
-					"ordinal": {
-						"type": "appendix",
-						"identifier": "D"
-					},
-					"headers": [
-						"Armor and Shields",
-						"Musical Instruments",
-						"Spellcasting Focus",
-						"Weapons"
 					]
 				},
 				{
@@ -15258,11 +15241,6 @@
 							"statblock": true
 						},
 						{
-							"header": "Magic Gem",
-							"depth": 1,
-							"statblock": true
-						},
-						{
 							"header": "Martialist's Quarterstaff",
 							"depth": 1,
 							"statblock": true
@@ -15455,35 +15433,6 @@
 						"Spellguard",
 						"Taisus",
 						"Venger"
-					]
-				},
-				{
-					"name": "Magical Tattoos",
-					"ordinal": {
-						"type": "chapter",
-						"identifier": 7
-					},
-					"headers": [
-						"About Magical Tattoos",
-						"Tools and Costs",
-						{
-							"header": "Artisan Kit and its Upgrades",
-							"depth": 1
-						},
-						{
-							"header": "The Costs of a Magical Tattoo",
-							"depth": 1
-						},
-						{
-							"header": "How Many is Too Many?",
-							"depth": 1
-						},
-						"Common Magical Tattoos",
-						"Uncommon Magical Tattoos",
-						"Rare Magical Tattoos",
-						"Very Rare Magical Tattoos",
-						"Legendary Magical Tattoos",
-						"Custom Creations for Magical Tattoos"
 					]
 				},
 				{

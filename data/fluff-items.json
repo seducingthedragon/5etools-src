@@ -65,13 +65,6 @@
 			]
 		},
 		{
-			"name": "Agrogash",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Agrogash, (\"wrath-pulling axe\" in Orcish), is commonly known as the Hook-Bearded Battleaxe. This double-headed Battleaxe has a serrated \"hook\" at the bottom of its axeheads, for devastating effects.}"
-			]
-		},
-		{
 			"name": "Akmon, Hammer of Purphoros",
 			"source": "MOT",
 			"images": [
@@ -830,13 +823,6 @@
 			}
 		},
 		{
-			"name": "Basic Net",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Basic Net is like your standard Adventuring Gear {@item Net|XPHB}, however it often has various weights scattered throughout to make a creature's escape more difficult, and dealing a small amount of damage.}"
-			]
-		},
-		{
 			"name": "Battle Standard of Infernal Power",
 			"source": "BGDIA",
 			"images": [
@@ -854,9 +840,6 @@
 		{
 			"name": "Battleaxe",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Battleaxe is an axe of significant size, but not larger than a Greataxe, that is often used in combat instead of as a tool. Battleaxes will either have a double-edged axe head or a double-bit axe head. Both options means that on the axe head, opposite side from its main blade, there is a second blade. If it is a double-edge axe head, you won't be able to tell which side is the main blade, whereas the double-bit axe head will have its secondary blade smaller than its main one, often used for smaller jobs. Additionally, while it is more common to see Greataxes with a bearded axe head, it can still occur in Battleaxes as well.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -1039,13 +1022,6 @@
 			]
 		},
 		{
-			"name": "Birdpipes",
-			"source": "XPHB",
-			"entries": [
-				"Birdpipes are also known as Pan pipes, Satyr pipes, or a Shalm. In some worlds, these are sacred to {@deity Lliira|Faerûnian|scag} and popular with wood elf and wild elf bards. In others, they are simple yet soothing instrument of those hidden in the forests."
-			]
-		},
-		{
 			"name": "Black Dragon Scale Mail",
 			"source": "XDMG",
 			"_copy": {
@@ -1135,9 +1111,6 @@
 		{
 			"name": "Blowgun",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Blowgun is a common weapon among nomadic communities found in jungles, swamps, and tropical forests. Its needle is like a {@item Dart|XPHB} but with a thinner blade and an even smaller handle, in order to fit through the weapon. Due to this and its low damage, it is often used with poisons for a more devastating effect.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -1158,27 +1131,6 @@
 				"name": "Dragon Scale Mail",
 				"source": "XDMG"
 			}
-		},
-		{
-			"name": "Bokken",
-			"source": "XPHB",
-			"entries": [
-				"{@i This wooden practice sword can be used as a fearsome weapon in its own right.}"
-			]
-		},
-		{
-			"name": "Bolas",
-			"source": "XPHB",
-			"entries": [
-				"{@i Bolas consist of three round weights at the end of three cords or ropes, tied together at their tails. This thrown weapon is designed to entangle the limbs of foes it hits.}"
-			]
-		},
-		{
-			"name": "Bologorash",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Bologorash, (\"flesh-rending flying blade\" in Orcish), or more commonly known as the Chained Throwing Axe, is a wicked, serrated throwing axe attached to a length of chain. It is usually 30 feet long, however, it can be extended to a maximum chain length of 60 feet. This weapon can be impossible to be disarmed, while holding the chain in your off-hand and the axe is your main hand, which also counts for its {@itemProperty 2H|XPHB|Two-Handed} property.}"
-			]
 		},
 		{
 			"name": "Book of Exalted Deeds",
@@ -1248,13 +1200,6 @@
 				"name": "Book of Vile Darkness",
 				"source": "DMG"
 			}
-		},
-		{
-			"name": "Boomerang",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Boomerang, while categorized as a specialized weapon, is viewed as a simple weapon throughout various communities located in plains-like environments that emphasize the use of nature within its builds than those of brick-and-mortar towns.}"
-			]
 		},
 		{
 			"name": "Boots of Elvenkind",
@@ -1523,13 +1468,6 @@
 			}
 		},
 		{
-			"name": "Brass Knuckles",
-			"source": "XPHB",
-			"entries": [
-				"{@i Brass Knuckles is a series of 4 simple banded rings connected with a bar-like piece that fits in your palm. The rings go over your four fingers and sit right above your base knuckles. This makes the weapon easier to conceal and hide while making your punches deal extra damage.}"
-			]
-		},
-		{
 			"name": "Brazier of Commanding Fire Elementals",
 			"source": "DMG",
 			"images": [
@@ -1660,13 +1598,6 @@
 					"width": 724,
 					"height": 1000
 				}
-			]
-		},
-		{
-			"name": "Buckler",
-			"source": "XPHB",
-			"entries": [
-				"A Buckler is a type of shield that is worn and not held. Its smaller size and light weight allows leather straps to be secured to a wearer's forearm while allowing the use of both hands to wield or hold something other than in. This smaller size does reduce the bonus granted by using a shield, however it is a popular shield for those who engage in {@action Two-Weapon Fighting|XPHB} or ranged weapon attacks."
 			]
 		},
 		{
@@ -1846,13 +1777,6 @@
 			]
 		},
 		{
-			"name": "Cauv Agland",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Cauv Agland, (\"Spot Sword\" in Dwarvish), is a Dwarven Estoc Sword known for its heavy armor and scales piercing properties. Its hilt is a hand-and-a-half, with a 4 foot long blade. Sometimes it is referred to as a \"Tuck Sword\".}"
-			]
-		},
-		{
 			"name": "Censer of Controlling Air Elementals",
 			"source": "DMG",
 			"images": [
@@ -1912,20 +1836,6 @@
 					"width": 329,
 					"height": 371
 				}
-			]
-		},
-		{
-			"name": "Chakram",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Chakram is a bladed disk with a central opening for improved aerodynamics. In its most simplistic form, it is extremely concealable, while providing a longer range for thrown weapons. When thrown, it \"vanishes\" in the air, similarly to a Shuriken, making it nearly impossible to track before it reaches its target.}"
-			]
-		},
-		{
-			"name": "Chakri",
-			"source": "XPHB",
-			"entries": [
-				"{@i Chakri is a smaller and lighter version of the Ckakram. Due to its smaller size, its range is reduce but you can draw more Chakri on one draw and potentially wear it on your wrists while remaining unarmed.}"
 			]
 		},
 		{
@@ -2234,9 +2144,6 @@
 		{
 			"name": "Club",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Club is a simple bludgeoning weapon, often small, like the size of a Dagger or Shortsword. It can also be considered a Baton or a Tonfa, and often does not include any metal parts.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -2280,13 +2187,6 @@
 					"width": 850,
 					"height": 1552
 				}
-			]
-		},
-		{
-			"name": "Composite Bow",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Composite Bow has a unique construction that gives it an incredibly heavy draw while often with an overall size between the Longbow and the Shortbow. The heavy draw allows for far normal range and deadly hits.}"
 			]
 		},
 		{
@@ -2590,9 +2490,6 @@
 		{
 			"name": "Dagger",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Dagger is an extremely small sword that is may often be considered a knife instead. It has one or two sharpened edges to a point, can easily be concealed, and is a popular weapon to use with {@action Two-Weapon Fighting|XPHB}. There are other types of Daggers, such as the Stiletto, Dirk, Poniard, Combat Knife, and more.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -2741,9 +2638,6 @@
 		{
 			"name": "Dart",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Dart is a small projectile weapon. It has a very sharp point and its handle is often decorated with feathers, like an arrow's fletchlings.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -3043,13 +2937,6 @@
 			]
 		},
 		{
-			"name": "Dikama",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Dikama, or Fang Blade, is a serrated curved dagger, often looking like an oversized lion's fang.}"
-			]
-		},
-		{
 			"name": "Dimensional Shackles",
 			"source": "DMG",
 			"images": [
@@ -3175,13 +3062,6 @@
 						}
 					]
 				}
-			]
-		},
-		{
-			"name": "Double Recursive Bow",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Double Recursive Bow is a bow that is inbetween the size of a Shortbow and a Longbow. It has double-limbs, which allows wielder to aim farther and hit harder without sacrificing weight or needing extra strength. The double-limbs also helps the bow last longer as the weight of the draw is dispersed evenly between the two sets instead of just one. Due to this, it is common to see these bows on mounted archers in combat or sniping from afar.}"
 			]
 		},
 		{
@@ -3397,13 +3277,6 @@
 					"width": 138,
 					"height": 850
 				}
-			]
-		},
-		{
-			"name": "Dual Scimitar",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Dual Scimitar was, historically, the signature weapon of various Elven communities. A two-handed haft of fine wood and metal supports two curved scimitar blades, with the secondary blade slightly smaller. Although this weapon's station within the Elven communities has diminished as the design has expanded to other communities, it is still honored as a valuable piece of Elven history.}"
 			]
 		},
 		{
@@ -4294,9 +4167,6 @@
 		{
 			"name": "Flail",
 			"source": "XPHB",
-			"entries": [
-				"{@i Flails are weapons with a baton-like handle that has a thick chain linking it to a heavy iron ball of blunted spikes. They look like Morningstars, however they incorporate a chain connecting the iron ball to the handle, with or without shortening the handle.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -4515,13 +4385,6 @@
 			]
 		},
 		{
-			"name": "Garrote",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Garrote is a strangulation device, typically a strong length of rope cord or a steel wire with a handle on each end. It is designed to constrain a target's intake of air and the flow of blood to its brain. It is often used among Rogues and assassins for stealth-related attacks, attacking from behind in order to improve success.}"
-			]
-		},
-		{
 			"name": "Gauntlets of Ogre Power",
 			"source": "DMG",
 			"images": [
@@ -4695,10 +4558,6 @@
 		{
 			"name": "Glaive",
 			"source": "XPHB",
-			"entries": [
-				"{@i While there is a wide variety of polearm weapons, they often appear similar in design, often making it difficult to distinguish. A Glaive, also known as a Fauchard, has a long wide blade with a curve. Sometimes it curves like a saber while others have a curve near the top. If the blade is thin in width, it is called a Naginata instead. A Halberd's blade often appears to be an axe head with a prominent spear off the top of the haft. The blade appears to be an inverted axe head with its top corner further extended out compared to the bottom. If the blade appears to be a standard axe, that is a Poleaxe, which is the predecessor of the Halberd.}",
-				"{@i Between a Javelin, a Pike, and a Spear, it can be even more difficult to tell the difference, as they all are polearms with a dagger-like bladed pointed tip at the top. However a Javelin, often has the smallest of points as it is primarily used for throwing at great distances and its weight allows it to be used with one hand. A Spear often has a wider blade, balanced for both melee and ranged attacks, as well as extra brutally when used with two-hands. A Pike has a longer blade that's narrow, like a javelin, but does not have any ranged capabilities. It is primarily used within armies as a way of preventing mounted warriors from breaching their lines.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -4710,13 +4569,6 @@
 					"width": 98,
 					"height": 1002
 				}
-			]
-		},
-		{
-			"name": "Glaur",
-			"source": "XPHB",
-			"entries": [
-				"Short, curved horns like a cornucopia. Played with valves, glaur sound like trumpets, while those without valves, known as gloon, have a more mournful sound."
 			]
 		},
 		{
@@ -4762,13 +4614,6 @@
 					"width": 744,
 					"height": 918
 				}
-			]
-		},
-		{
-			"name": "Gnome Hooked Hammer",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Gnome Hooked Hammer, also known as the Hooked Hammer, is a Double weapon that was created by the Gnome community and has spread to other communities of smallfolks. They have relatively short shafts, with a hammer on one end and a sharp-pointed hook (curved only slightly more than a pickaxe) on the other.}"
 			]
 		},
 		{
@@ -4857,25 +4702,8 @@
 			]
 		},
 		{
-			"name": "Gorgash",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Gorgash (\"blood-shower blade\" in Orcish), is commonly known as the Double Double Battleaxe, and is a symbol of the Orcish philosphy of strength and power. This weapon has a 6-foot long haft with a large double axe head (sometimes a single axe head), on each end. While it can be extremely difficult to wield, those proficient with it exude extreme power and finesse. It is often rare to see this weapon on the battlefield as it is most commonly used in duels between Orc leaders.}"
-			]
-		},
-		{
-			"name": "Granite Fists",
-			"source": "XPHB",
-			"entries": [
-				"{@i These Granite Fists are a brutal pair of gauntlet-like designed weapons from the Dwarven community. Weighing at 10 lbs per individual fist, these are made to break bones and crush armor. Shaped to look like giant fists, each one comes with an iron bar inside for the wielder to grip. They are frequently sold in pairs, however, it is not uncommon to see someone weilding only one fist in a fight. Difficult communities and clans have variations on these fists, including some made out of metal, has sharp spikes on the knuckles, decorative yet brutal iron rings, and more.}"
-			]
-		},
-		{
 			"name": "Greataxe",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Greataxe is an axe of significant size with a longer haft than a Battleaxe. Greataxes will either have a double-edged axe head or a double-bit axe head. Both options means that on the axe head, opposite side from its main blade, there is a second blade. If it is a double-edge axe head, you won't be able to tell which side is the main blade, whereas the double-bit axe head will have its secondary blade smaller than its main one, often used for smaller jobs. Additionally, it is more common to see Greataxes with a bearded axe head, however it can occur in Battleaxes as well.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -4892,9 +4720,6 @@
 		{
 			"name": "Greatclub",
 			"source": "XPHB",
-			"entries": [
-				"{@i Greatclubs are bigger and heavier than regular clubs and typically augmented with spikes, nails and/or bands of iron.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -4926,9 +4751,6 @@
 		{
 			"name": "Greatsword",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Greatsword is a massive two-handed sword, with an extremely long blade. Sometimes, it is considered a Claymore, a Broadsword, and even a Bastard Sword, depending on style, era, and location.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -5095,10 +4917,6 @@
 		{
 			"name": "Halberd",
 			"source": "XPHB",
-			"_copy": {
-				"name": "Glaive",
-				"source": "XPHB"
-			},
 			"images": [
 				{
 					"type": "image",
@@ -5126,13 +4944,6 @@
 					"width": 315,
 					"height": 392
 				}
-			]
-		},
-		{
-			"name": "Halfling Skiprock",
-			"source": "XPHB",
-			"entries": [
-				"{@i Halfling Skiprocks, also known as Skiprocks, were specially made, polished stone projectiles invented by Halfling weaponsmiths and became prized by members of various Smallfolk communities. Skiprocks were finely weighted and shaped to ensure they were perfect for throwing. If thrown well enough, after hitting a target they would typically ricochet and hit another, taking inspiration from river pebbles.}"
 			]
 		},
 		{
@@ -5199,9 +5010,6 @@
 		{
 			"name": "Hand Crossbow",
 			"source": "XPHB",
-			"entries": [
-				"{@i Hand Crossbows are extremely small and light crossbows, allowing for use with one-hand. Due to this, these crossbows often do not get updated mechanically to be a Double or Repeating crossbow. Any other mechanical updates that are applied to Heavy and Light Crossbows may not necessarily be able to be applied to these due to their size.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -5213,13 +5021,6 @@
 					"width": 393,
 					"height": 180
 				}
-			]
-		},
-		{
-			"name": "Hand Drum",
-			"source": "XPHB",
-			"entries": [
-				"A double-headed skin drum fitted with handles along its side."
 			]
 		},
 		{
@@ -5241,9 +5042,6 @@
 		{
 			"name": "Handaxe",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Handaxe is a small axe, much like a hatchet, that has been made and balanced for both melee combat and throwing capabilities. Most handaxes have a hammered butt or poll, opposite of its bladed head, however sometimes you may find a double-bit axe head on a Handaxe, but only if it maintains its balance for throwing. Additionally, a Handaxe does have a higher chance of having multiple functions, including use as a tool.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -5255,13 +5053,6 @@
 					"width": 184,
 					"height": 449
 				}
-			]
-		},
-		{
-			"name": "Harp",
-			"source": "XPHB",
-			"entries": [
-				"A harp is a large lyre with many more strings and often a foot pedal to press in order create that melodic tone. It is often not common to see a harp on the road as they are often performed for nobility and those who can afford the safe transport of such grand instrument."
 			]
 		},
 		{
@@ -5628,13 +5419,6 @@
 			]
 		},
 		{
-			"name": "Hokur Ball",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Hokur Ball is a small ball of dense iron, or stone, that was initially used in Orcish games of athleticism, very much like Shotput. Sometimes during fights and battles, when weapons have been destroyed, Orc communities are known for their use of improvised weapons, which led to some Orcish Athletes turned Warriors using their Hokur Ball as a weapon, with devastating effects on their victims. The Hokur Ball can be made out of various materials, however, it is always in the shape of a smooth sphere. Those who are proficient with a Hokur Ball can also find various stones of its similar weight can throw them proficiently as well.}"
-			]
-		},
-		{
 			"name": "Holly's Handy Haversack",
 			"source": "WttHC",
 			"images": [
@@ -5710,13 +5494,6 @@
 					"width": 850,
 					"height": 1164
 				}
-			]
-		},
-		{
-			"name": "Hoopak",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Hoopak looks like a slingshot with a long shaft that ends with a sharp, sometimes metal-coated, piercing tip.}"
 			]
 		},
 		{
@@ -5825,13 +5602,6 @@
 				"name": "Horn of Valhalla",
 				"source": "XDMG"
 			}
-		},
-		{
-			"name": "Hurled Colpik",
-			"source": "XPHB",
-			"entries": [
-				"{@i While this weapon resembles nothing more than a pickaxe with a long haft, this weapon was first designed by a group of Dwarven miners who had to improvise weapons in order to protect their labor before it expanded to be used by anyone who wishes to have a weapon of multiple uses.}"
-			]
 		},
 		{
 			"name": "Icewind Dale Trinket",
@@ -6595,10 +6365,6 @@
 		{
 			"name": "Javelin",
 			"source": "XPHB",
-			"_copy": {
-				"name": "Glaive",
-				"source": "XPHB"
-			},
 			"images": [
 				{
 					"type": "image",
@@ -6730,13 +6496,6 @@
 			]
 		},
 		{
-			"name": "Katana",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Katana is like a {@item Longsword|XPHB} except the blade is thinner, often of higher quality, sharpened on one side, and is slightly curved.}"
-			]
-		},
-		{
 			"name": "Keoghtom's Ointment",
 			"source": "DMG",
 			"images": [
@@ -6815,20 +6574,6 @@
 			]
 		},
 		{
-			"name": "Kunai",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Kunai is a dagger-like weapon that originated as a multipurpose gardening tool before evolving to its primarily weapon-like form. As a weapon, it has a leaf-shaped wrought blade, lacks a cross-guard, with a grip often wrapped in rope, and an O-Ring styled pommel whose diameter is wider than the grip. While it is commonly perceived as a ranged weapon, like a dart, those proficient with this weapon understands its melee purpose.}"
-			]
-		},
-		{
-			"name": "Kyre Kerym",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Kyre Kerym, which translates to Flawless Blade in Elvish, is most commonly known as the Elven Glaive. This glaive is a beautiful yet brutal weapon. It appears lighter than a standard Glaive, but appearances are deceiving. The haft is light and flexible, but the blade has some weight to it, with a sharp edge that almost never misses.}"
-			]
-		},
-		{
 			"name": "Lamp",
 			"source": "XPHB",
 			"images": [
@@ -6847,9 +6592,6 @@
 		{
 			"name": "Lance",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Lance is a unique weapon. It is considered a polearm due to its length, and use of the Heavy and Reach properties, yet it is not built like a typical polearm. Most polearms are hafted weapons, with the blade, points, or blunt object at the end. A Lance, however, is a hilted weapon, much like a sword, however its crossguard is attached to a long cone-line metal piece with a sharp point. Other than the tip, the rest of the cone-line piece is smooth and not bladed. This weapon is primarily used on horseback for combat as well as in jousting matches, although that one uses a blunted tip.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -6976,9 +6718,6 @@
 		{
 			"name": "Light Hammer",
 			"source": "XPHB",
-			"entries": [
-				"{@i Light Hammers are small combat hammers but just as deadly to objects as their larger cousins. Light Hammers emerged from laborers using their tools as improvised weapons before these were created for fighting purposes. While one could use a Light Hammer as a tool, there is a higher chance of destroying a nail with this.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -7044,18 +6783,8 @@
 			]
 		},
 		{
-			"name": "Longhorn",
-			"source": "XPHB",
-			"entries": [
-				"In some worlds, it is considered to be a flute of sophisticated make, found only in areas with skilled artisans, as in great cities or elven enclaves. Typically, it is a trumpet-shape instrument with a long reach and no valves, often seen at a royal court."
-			]
-		},
-		{
 			"name": "Longsword",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Longsword is a sword with a hand-and-a-half hilt, with an overall size inbetween a Shortsword and a Greatsword.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -7166,9 +6895,6 @@
 		{
 			"name": "Mace",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Mace is a club-like weapon with a decorative handle and a heavy bludgeoning object on its end. This is usually shaped with blunted flanges or knobs for additional pressure.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -7311,20 +7037,6 @@
 				"name": "Mace of the Black Crown",
 				"source": "EGW"
 			}
-		},
-		{
-			"name": "Machete",
-			"source": "XPHB",
-			"entries": [
-				"A Machete is a weapon that originated from Central America, and is typically found in tropical forests, jungles, and other high fauna environments of any world. It is used either as an agricultural implement similar to an axe or cleaver, or in combat like a long-bladed knife, with some similarities to a Falcata. It often has a straight hilt with little to no crossguard or pommel, with a single-edge blade that is narrow at the grip and widens near the top before a sharp convex curve to an angled-tip. Some Machetes may include a saw-like edge on the blunt side of its blade, but not always."
-			]
-		},
-		{
-			"name": "Mandolin",
-			"source": "XPHB",
-			"entries": [
-				"A mandolin is a small lute with 4-courses or 8-strings."
-			]
 		},
 		{
 			"name": "Mantle of Spell Resistance",
@@ -7663,9 +7375,6 @@
 		{
 			"name": "Maul",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Maul is a hammer-like weapon that looks like a war-like sledgehammer.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -8043,9 +7752,6 @@
 		{
 			"name": "Morningstar",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Morningstar is a club-like weapon that has a large sphere at the end of the handle covered in piercing spikes. It appears similarly to a Flail but does not utilize a chain.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -8072,13 +7778,6 @@
 					"width": 779,
 					"height": 1000
 				}
-			]
-		},
-		{
-			"name": "Multi-Saber",
-			"source": "XPHB",
-			"entries": [
-				"{@i What makes the Multi-Saber different from a Dual Scimitar is that its split form makes it easier to travel with, there's no size difference between the two blades, and a longer haft whhen joined together. All of these factors lead to the Multi-Saber to become a highly desired weapon to learn to wield over the Dual Scimitar.}"
 			]
 		},
 		{
@@ -8337,9 +8036,6 @@
 		{
 			"name": "Net",
 			"source": "XPHB",
-			"entries": [
-				"A net is a piece of adventuring gear, often used for fishing or traps. If you have proficiency with a {@item Basic Net|XPHB} but you only have this net within your inventory, you can use it as if you are using a {@item Basic Net|XPHB}."
-			],
 			"images": [
 				{
 					"type": "image",
@@ -8413,13 +8109,6 @@
 					"width": 1000,
 					"height": 930
 				}
-			]
-		},
-		{
-			"name": "Nunchaku",
-			"source": "XPHB",
-			"entries": [
-				"{@i Nunchakus, or commonly referred to as \"Nunchucks\" by non-Martial Arts practitioners, are unique {@itemProperty D|XPHB|Double} weapons as the handle of the weapon is also the portion of the weapon that you attack with.}"
 			]
 		},
 		{
@@ -8673,13 +8362,6 @@
 			]
 		},
 		{
-			"name": "Pavise",
-			"source": "XPHB",
-			"entries": [
-				"{@i Also called an \"Archer Shield,\" a pavise is a convex shield with a prominent central ridge. The shape, and a spike or other balancing post that folds out from the bottom, allow the pavise to stand on its own and give cover to someone behind it. It is primarily used in combat when Archers, who are also prepared for melee combat, are placed within the front lines.}"
-			]
-		},
-		{
 			"name": "Peregrine Mask",
 			"source": "GGR",
 			"images": [
@@ -8756,19 +8438,8 @@
 			]
 		},
 		{
-			"name": "Piercing Sai",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Sai is a light weapon that appears as if it were a small trident with three prongs, with the central prong (the monouchi) as the longest and most significant part of the weapon. This central prong determines the difference between a Piercing and a Punching Sai. A Piercing Sai will have its central prong with a sharp point and is designed for offensive piercing maneuvers. A Punching Sai will have its central prong with a blunted round point and is designed for defensive disarming maneuvers.}"
-			]
-		},
-		{
 			"name": "Pike",
 			"source": "XPHB",
-			"_copy": {
-				"name": "Glaive",
-				"source": "XPHB"
-			},
 			"images": [
 				{
 					"type": "image",
@@ -9314,21 +8985,6 @@
 			}
 		},
 		{
-			"name": "Punch Dagger",
-			"source": "XPHB",
-			"entries": [
-				"{@i With a blade as wide as a sword, yet as long as a dagger, this weapon is affixed to a base with a handle that when held, lays the blade in a way that appears as if it were jetting out of ones knuckles. It is also known as a Katar.}"
-			]
-		},
-		{
-			"name": "Punching Sai",
-			"source": "XPHB",
-			"_copy": {
-				"name": "Piercing Sai",
-				"source": "XPHB"
-			}
-		},
-		{
 			"name": "Puzzle Card",
 			"source": "BMT",
 			"images": [
@@ -9593,9 +9249,6 @@
 		{
 			"name": "Quarterstaff",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Quarterstaff is a wooden polearm weapon, usually with no embellishings, metal, or other decor. Sometimes they may have cord wrapped in a couple of sections for hand placements, but otherwise, this weapon is as simple as they come, followed by the Bokken.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -9722,9 +9375,6 @@
 		{
 			"name": "Rapier",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Rapier is a facinating sword. With the blade the lenght of a Greatsword, with the hilt size and weight of a Shortsword, and a piercing brutality of a Longsword, this sword combines all of the benefits of those to create something new. Even though this started as an accessory, it quickly became a weapon for self-defense and duels.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -10996,9 +10646,6 @@
 		{
 			"name": "Scimitar",
 			"source": "XPHB",
-			"entries": [
-				"{@i A scimitar is a type of saber, or calvary sword, that is specific to the Central and Southern European region near the Mediterraian. It is a single-edge saber with a convex curved blade, approximately 75 to 90 cm in length (30 to 36 inches). It is related to the Cutlass, which has a wider blade with a slight curve, and approximately 4 inches shorter in length.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -11172,13 +10819,6 @@
 			}
 		},
 		{
-			"name": "Scythe",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Scythe is a harvesting tool that has a polearm like shaft and a large curved blade that appeears to be between a Sickle and a Scimitar. It has become a symbol for a Grim Reaper, a harvester of souls, while also being used to protect the laborers across the lands from those who wish to oppress them.}"
-			]
-		},
-		{
 			"name": "Secret Keeper's Circlet",
 			"source": "AU",
 			"images": [
@@ -11194,38 +10834,6 @@
 					"height": 669
 				}
 			]
-		},
-		{
-			"name": "Seladrin Chain",
-			"source": "XPHB",
-			"entries": [
-				"{@i Seladrin Chain is a fighting chain that is a unique weapon for the Elven communities, although it is primarily used with Drow, Shadar-Kai, Eladrin, Wild Elves, Fey'ri, and other non-commonly known Elves. Many High Sun and Moon Elves as well as Wood Elves find the Seladrin Chain to be barbaric, although the amount of grace needed to wield such weapon is substantial.}",
-				"There are various types of Seladrin Chain, based on what is attached at the end. The standard chain has a small metal weight that is only slightly wider than the chain itself. The Brutal chain has a larger metal round weight, that appears like a mace head, for harder hits. The Spiked chain has various spikes near the chain's end and a Morningstar-style weight. The Vicious chain has a cleaving-like blade to slash through enemies."
-			]
-		},
-		{
-			"name": "Seladrin Chain, Brutal",
-			"source": "XPHB",
-			"_copy": {
-				"name": "Seladrin Chain",
-				"source": "XPHB"
-			}
-		},
-		{
-			"name": "Seladrin Chain, Spiked",
-			"source": "XPHB",
-			"_copy": {
-				"name": "Seladrin Chain",
-				"source": "XPHB"
-			}
-		},
-		{
-			"name": "Seladrin Chain, Vicious",
-			"source": "XPHB",
-			"_copy": {
-				"name": "Seladrin Chain",
-				"source": "XPHB"
-			}
 		},
 		{
 			"name": "Selesnya Guild Signet",
@@ -11394,13 +11002,6 @@
 			}
 		},
 		{
-			"name": "Shawm",
-			"source": "XPHB",
-			"entries": [
-				"A double-reed instrument similar to an oboe or a bassoon, popular with gnomes, who have developed some bellows-powered versions."
-			]
-		},
-		{
 			"name": "Shield",
 			"source": "XPHB",
 			"images": [
@@ -11525,9 +11126,6 @@
 		{
 			"name": "Shortsword",
 			"source": "XPHB",
-			"entries": [
-				"{@i Shortswords are considered the smallest of swords, compared to all sword-related weapons. Any smaller and you'll enter the {@item Dagger|XPHB|Daggers} and {@item Dart|XPHB|Darts} grouping of weapons. Their small size, with a one-handed hilt allows this weapon to be used dextriously as well as with another weapon, although this one is commonly used in the main-hand.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -11557,26 +11155,8 @@
 			]
 		},
 		{
-			"name": "Shuriken",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Shuriken is a flat throwing blade with 2 to 8 sharp points, each one with an equal distance from the weapon's center, where the wielder holds it with a pinch grip. Due to its expendable nature, it is often sold is packs but can be purchased individually. Lodging a group of shurikens in the ground can also act as {@item Caltrops|XPHB}.}"
-			]
-		},
-		{
-			"name": "Shuriken (20)",
-			"source": "XPHB",
-			"_copy": {
-				"name": "Shuriken",
-				"source": "XPHB"
-			}
-		},
-		{
 			"name": "Sickle",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Sickle looks like a light one-handed Scythe and has a similar history to it as well, with this weapon starting out as an agricultural tool. The curvature varies between slightly curved to almost like a hook.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -11695,9 +11275,6 @@
 		{
 			"name": "Sling",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Sling, not to be confused with a Slingshot, is an elastic band with a pocket, or pouch, that holds the ammunition. It requires the wielding to whirl it like a Bola or Lasso, and with a quick flick, using its double-pendulum kinetics, the ammunition is released from the pouch towards a target.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -11709,13 +11286,6 @@
 					"width": 361,
 					"height": 496
 				}
-			]
-		},
-		{
-			"name": "Slingshot",
-			"source": "XPHB",
-			"entries": [
-				"{@i Slingshots are simple ranged weapons comprising an elasticated material strung between a Y-frame brace. They operate similarly to Slings, however, the elastic material is significantly shorter, which reduces the range of the ammunition, which increases the amount of damage done.}"
 			]
 		},
 		{
@@ -11771,13 +11341,6 @@
 				"name": "Blossom Rod",
 				"source": "AU"
 			}
-		},
-		{
-			"name": "Songhorn",
-			"source": "XPHB",
-			"entries": [
-				"A recorder, a simple type of flute, usually carved from wood."
-			]
 		},
 		{
 			"name": "Soul Coin",
@@ -11842,10 +11405,6 @@
 		{
 			"name": "Spear",
 			"source": "XPHB",
-			"_copy": {
-				"name": "Glaive",
-				"source": "XPHB"
-			},
 			"images": [
 				{
 					"type": "image",
@@ -12039,13 +11598,6 @@
 					"width": 683,
 					"height": 1000
 				}
-			]
-		},
-		{
-			"name": "Spiked Net",
-			"source": "XPHB",
-			"entries": [
-				"A Spiked Net is like a {@item Basic Net|XPHB}, however, instead of the various knots and weights adding weight and bludgeoning damage, sharp spiked chains and other metal objects are incorporated into it, making it very difficult to escape without taking damage."
 			]
 		},
 		{
@@ -12583,13 +12135,6 @@
 			]
 		},
 		{
-			"name": "Stiletto",
-			"source": "XPHB",
-			"entries": [
-				"{@i A Stiletto is a specialized {@item Dagger|XPHB} with a longer and thinner blade, remininsent of a {@item Rapier|XPHB}. This allows the Stiletto puncture through chain and plated armor easier than standard {@item Dagger|XPHB}.}"
-			]
-		},
-		{
 			"name": "Stone of Controlling Earth Elementals",
 			"source": "DMG",
 			"images": [
@@ -13051,13 +12596,6 @@
 			]
 		},
 		{
-			"name": "Tantan",
-			"source": "XPHB",
-			"entries": [
-				"A tambourine-like instrument, a popular instrument with halflings and humans across various central and southern lands."
-			]
-		},
-		{
 			"name": "Tasha's Creeping Keelboat",
 			"source": "DitLCoT",
 			"images": [
@@ -13198,13 +12736,6 @@
 			]
 		},
 		{
-			"name": "Thelarr",
-			"source": "XPHB",
-			"entries": [
-				"Also known as a whistlecane, a simple and easy-to-make wind instrument cut from a reed. They are so simple, in fact, that skilled bards frequently make and give them away to children\u2014to the parents' delight or regret."
-			]
-		},
-		{
 			"name": "Thieves' Tools",
 			"source": "PHB",
 			"images": [
@@ -13294,13 +12825,6 @@
 					"width": 897,
 					"height": 1000
 				}
-			]
-		},
-		{
-			"name": "Tocken",
-			"source": "XPHB",
-			"entries": [
-				"A hanging set of carved oval bells, usually played with a pair of light wooden hammers (or open handed). They are most common in underground cultures, where the resonant tones can carry."
 			]
 		},
 		{
@@ -13442,9 +12966,6 @@
 		{
 			"name": "Trident",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Trident is a three-prong spear-like weapon. It is more often seen around and in sea-faring communities due to its use with fishing and symbolism with water deities.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -13625,13 +13146,6 @@
 					"width": 247,
 					"height": 1000
 				}
-			]
-		},
-		{
-			"name": "Urgrosh",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Urgrosh, also known as the Spear-Axe, is a specialized weapon for the Dwarven community. An Urgrosh appeared to be a Waraxe, with a slightly smaller axe head and longer haft, and at the end of the haft there is a iron point, much like a shortspear.}"
 			]
 		},
 		{
@@ -14140,9 +13654,6 @@
 		{
 			"name": "War Pick",
 			"source": "XPHB",
-			"entries": [
-				"{@i A War Pick, also known as an Horseman's Pick, is a weapon that resembles an axe, with a bludgeoning poll and instead of a bladed axe head, it is a curved spike. It has also been described as having a reverse hammer-head.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -14157,25 +13668,8 @@
 			]
 		},
 		{
-			"name": "Waraxe",
-			"source": "XPHB",
-			"entries": [
-				"{@i The Waraxe, also known as the Dwarven Waraxe, was a single-bladed, versatile axe, that is larger and heavier than a battleaxe, but only slightly less so than the double-bladed greataxe. While this weapon does not have reach abilities, its large blade makes it nearly unwieldy without the proper training.}"
-			]
-		},
-		{
-			"name": "Wargong",
-			"source": "XPHB",
-			"entries": [
-				"A metal gong, traditionally made from a shield, particularly the shield of an enemy. Both goblins and dwarves make and play wargongs, their sound echoing through tunnels in the Underdark, however wargongs are not just common across the Underdark, but across other communities who have a strong focus on military might."
-			]
-		},
-		{
 			"name": "Warhammer",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Warhammer is like a Maul but with a shorter handle and lighter hammer heads, however it is just as brutal.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -14320,9 +13814,6 @@
 		{
 			"name": "Whip",
 			"source": "XPHB",
-			"entries": [
-				"{@i A Whip is a flexible weapon with a sturdy handle to hold. It makes an iconic sound when it hits a creature or object. While a whip is commonly referred to as a Bullwhip, it can also relate to riding crops, chain whip, a cat o' nine tails, a hard whip, and many more.}"
-			],
 			"images": [
 				{
 					"type": "image",
@@ -14597,13 +14088,6 @@
 				"name": "Musical Instrument",
 				"source": "FRHoF"
 			}
-		},
-		{
-			"name": "Zulkoon",
-			"source": "XPHB",
-			"entries": [
-				"A complex pump organ that originated with the zulkirs of Thay, who use it in the casting of their spells. It is considered to have a dramatic, but sinister, sound."
-			]
 		}
 	]
 }
