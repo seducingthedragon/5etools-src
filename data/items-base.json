@@ -6,37 +6,6 @@
 	},
 	"baseitem": [
 		{
-			"name": "Agrogash",
-			"alias": [
-				"Hook-Bearded Battleaxe"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "COrc|XPHB",
-			"rarity": "none",
-			"weight": 4,
-			"value": 1200,
-			"weaponCategory": "specialized",
-			"property": [
-				"V|XPHB"
-			],
-			"mastery": [
-				"Chuck|XPHB",
-				"Sap|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "S",
-			"dmg2": "1d10",
-			"axe": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as a Hook-Bearded Battleaxe.}"
-			],
-			"hasFluff": true
-		},
-		{
 			"name": "Alchemist's Supplies",
 			"source": "PHB",
 			"page": 154,
@@ -72,7 +41,7 @@
 				"Alchemist's supplies enable a character to produce useful concoctions, such as acid or alchemist's fire.",
 				{
 					"type": "entries",
-					"name": "Components:",
+					"name": "Components",
 					"entries": [
 						"Alchemist's supplies include two glass beakers, a metal frame to hold a beaker in place over an open flame, a glass stirring rod, a small mortar and pestle, and a pouch of common alchemical ingredients, including salt, powdered iron, and purified water."
 					]
@@ -160,17 +129,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Identify a poison or substance ({@dc 15}), Start a fire ({@dc 15}), or Neutralize acid ({@dc 20})"
+								"Identify a substance ({@dc 15}), or start a fire ({@dc 15})"
 							]
 						},
 						{
@@ -178,13 +140,6 @@
 							"type": "item",
 							"entries": [
 								"{@item Acid|XPHB}, {@item Alchemist's Fire|XPHB}, {@item Component Pouch|XPHB}, {@item Oil|XPHB}, {@item Paper|XPHB}, {@item Perfume|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Alchemist's supplies may include two glass beakers, a metal frame to hold a beaker in place over an open flame, a glass stirring rod, a small mortar and pestle, and a pouch of common alchemical ingredients, including salt, powdered iron, and purified water."
 							]
 						}
 					]
@@ -246,29 +201,6 @@
 			"firearm": true,
 			"weapon": true,
 			"ammoType": "energy cell|xdmg"
-		},
-		{
-			"name": "Armored Gloves",
-			"group": [
-				"Gloves and Gauntlets"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 200,
-			"entries": [
-				"A pair of Armored Gloves has thickened and hardened knuckles. While you can wear these while wielding weapons and a shield, you may experience challenges with {@itemProperty F|XPHB|Finesse} weapons. They must be worn as a pair and with any set of armor in order to gain the following benefit.",
-				{
-					"type": "entries",
-					"name": "Strike Attack Bonus",
-					"entries": [
-						"When you make an {@action Attack|XPHB|Unarmed Strike Attack} while wearing these gloves, you gain a +2 damage bonus on a hit."
-					]
-				}
-			]
 		},
 		{
 			"name": "Arrow",
@@ -463,7 +395,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 6,
-			"value": 3000
+			"value": 3000,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Bandore",
@@ -475,48 +429,6 @@
 			"value": 6500,
 			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Basic Net",
-			"source": "XPHB",
-			"page": 213,
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 4,
-			"value": 100,
-			"weaponCategory": "simple",
-			"property": [
-				"RST|XPHB",
-				"T|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Topple|XPHB",
-				"Wing-Wrapped|XPHB"
-			],
-			"range": "10/40",
-			"dmg1": "2",
-			"dmgType": "B",
-			"net": true,
-			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Escaping",
-					"entries": [
-						"In order to escape a Basic Net, the target has the following options:",
-						{
-							"type": "list",
-							"items": [
-								"The target or a creature within 5 feet of it must take an action to make a {@dc 12} Strength ({@skill Athletics|XPHB}) check, escaping on a success",
-								"Attacking the Net: AC 10; 5 HP; {@variantrule Immunity|XPHB} to Bludgeoning, Poison, and Psychic damage"
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Battleaxe",
@@ -561,7 +473,6 @@
 				"V|XPHB"
 			],
 			"mastery": [
-				"Crush|XPHB",
 				"Topple|XPHB"
 			],
 			"dmg1": "1d8",
@@ -569,31 +480,17 @@
 			"dmg2": "1d10",
 			"axe": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
 			"name": "Birdpipes",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Birdpipes|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"Pan pipes or satyr pipes, also known as the shalm, these are sacred to {@deity Lliira|Faerûnian|scag} and popular with wood elf and wild elf bards."
 			]
-		},
-		{
-			"name": "Birdpipes",
-			"source": "XPHB",
-			"page": 221,
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 500,
-			"hasFluff": true
 		},
 		{
 			"name": "Blowgun",
@@ -634,11 +531,9 @@
 			"weaponCategory": "martial",
 			"property": [
 				"A|XPHB",
-				"LD|XPHB",
-				"S|XPHB"
+				"LD|XPHB"
 			],
 			"mastery": [
-				"Poisoner|XPHB",
 				"Vex|XPHB"
 			],
 			"range": "25/100",
@@ -646,16 +541,6 @@
 			"dmgType": "P",
 			"weapon": true,
 			"ammoType": "needle|xphb",
-			"entries": [
-				{
-					"type": "insetReadaloud",
-					"name": "This Weapon's Mastery Properties",
-					"entries": [
-						"This weapon's mastery properties require the use of a {@item Poisoner's Kit|XPHB} or access to a vial of poison. On a hit, the target always takes the 1 Piercing damage, plus your Attack Modifier, followed by the specific poison's guidelines."
-					]
-				}
-			],
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -697,115 +582,6 @@
 			]
 		},
 		{
-			"name": "Bokken",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 10,
-			"weaponCategory": "specialized",
-			"property": [
-				"V|XPHB"
-			],
-			"mastery": [
-				"Non-Lethal|XPHB",
-				"Sap|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "B",
-			"dmg2": "1d8",
-			"club": true,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Bolas",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 5,
-			"weaponCategory": "specialized",
-			"property": [
-				"GP|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"TP|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Sap|XPHB",
-				"Wing-Wrapped|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "B",
-			"range": "20/60",
-			"net": true,
-			"weapon": true,
-			"entries": [
-				{
-					"type": "variant",
-					"name": "Thrown Property",
-					"entries": [
-						"The use of the {@itemProperty TP|XPHB|Thrown (Partial)} property is meant to allow this weapon to be viewed as a Lasso, as both Bolas and Lassos operate very similarly when used, especially when Bolas have their extended corded tails. However, not all Bolas will have this.",
-						"With your DM's approval, you can replace this weapon's {@itemProperty TP|XPHB|Thrown (Partial)} property with the standard {@itemProperty T|XPHB|Thrown} property, in order for it to not have that extended tail. There are no other stat-related information that would be impacted by the change."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Special: Escaping",
-					"entries": [
-						"In order to escape a Bolas, the target has the following options:",
-						{
-							"type": "list",
-							"items": [
-								"The target or a creature within 5 feet of it must take an action to make a {@dc 12} Strength ({@skill Athletics|XPHB}) check, escaping on a success",
-								"Attacking the Bolas: AC 10; 5 HP; {@variantrule Immunity|XPHB} to Bludgeoning, Poison, and Psychic damage"
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Bologorash",
-			"alias": [
-				"Chained Throwing Axe"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "COrc",
-			"rarity": "none",
-			"weight": 4,
-			"value": 2500,
-			"weaponCategory": "specialized",
-			"property": [
-				"TP|XPHB",
-				"2H|XPHB"
-			],
-			"mastery": [
-				"Hooked|XPHB",
-				"Slow|XPHB"
-			],
-			"range": "20/60",
-			"dmg1": "1d6",
-			"dmgType": "S",
-			"axe": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as a Chained Throwing Axe.}"
-			],
-			"hasFluff": true
-		},
-		{
 			"name": "Bolt",
 			"source": "XPHB",
 			"page": 222,
@@ -842,71 +618,6 @@
 					"quantity": 20
 				}
 			]
-		},
-		{
-			"name": "Boomerang",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 3,
-			"value": 500,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB",
-				"T|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Non-Lethal|XPHB",
-				"Sap|XPHB",
-				"Windsweep|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "B",
-			"range": "100/400",
-			"club": true,
-			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Returning",
-					"entries": [
-						"This weapon, when thrown, will typically return to you, as long as the attack targets a creature within its normal range. If you target a creature within 50 feet of you (half of its normal range), the weapon will return by the end of that attack. If you target a creature between 50 feet and 100 feet (its remaining normal range), the weapon will return at the end of your turn. Any attack targeting a creature within its long-distance range will not return."
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Brass Knuckles",
-			"alias": [
-				"Knuckle Busters"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 50,
-			"weaponCategory": "simple",
-			"property": [
-				"C|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"UA|XPHB"
-			],
-			"mastery": [
-				"Nick|XPHB",
-				"Sap|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "B",
-			"weapon": true,
-			"hasFluff": true
 		},
 		{
 			"name": "Breastplate",
@@ -950,9 +661,6 @@
 			"value": 40000,
 			"ac": 14,
 			"armor": true,
-			"entries": [
-				"{@i A solid plate covering the chest and another on the back, linked with leather straps at the sides. This leaves the less-vital portions of the body unarmored but allows the wearer to retain a full range of motion and move about with little encumbrance.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -1066,54 +774,22 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Medicine|XPHB}, {@skill Persuasion|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Detect poisoned drink ({@dc 15}), or Identify alcohol ({@dc 10})"
+								"Detect poisoned drink ({@dc 15}), or identify alcohol ({@dc 10})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Antitoxin|XPHB}",
-								"As part of a long rest, you can purify up to 6 gallons of water, or 1 gallon as part of a short rest."
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Brewer's supplies may include a large glass jug, a quantity of hops, a siphon, and several feet of tubing."
+								"{@item Antitoxin|XPHB}"
 							]
 						}
 					]
 				}
 			]
-		},
-		{
-			"name": "Buckler",
-			"source": "XPHB",
-			"page": 219,
-			"srd52": true,
-			"basicRules2024": true,
-			"edition": "one",
-			"type": "S|XPHB",
-			"rarity": "none",
-			"weight": 3,
-			"value": 1500,
-			"ac": 1,
-			"entries": [
-				"{@i Due to its size, a Buckler does not benefit from the {@feat Shield Master|XPHB} feat.}"
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Calligrapher's Supplies",
@@ -1228,18 +904,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Write text with impressive flourishes that guard against forgery ({@dc 15}).",
-								"{@b Decipher Maps}. This {@variantrule Proficiency|XPHB|tool proficiency} grants you {@variantrule Expertise|XPHB} in examining maps to determine whether a map includes any hidden messages, or similar facts."
+								"Write text with impressive flourishes that guard against forgery ({@dc 15})"
 							]
 						},
 						{
@@ -1247,13 +915,6 @@
 							"type": "item",
 							"entries": [
 								"{@item Ink|XPHB}, {@item Spell Scroll|XDMG}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Calligrapher's supplies may include ink, a dozen sheets of parchment, and three quills."
 							]
 						}
 					]
@@ -1388,31 +1049,17 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Perception|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Build Temporary Shelter ({@dc 10}), Find weak points in walls or floors ({@dc 15}), or Seal or pry open a door or container ({@dc 20})"
+								"Seal or pry open a door or container ({@dc 20})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Bokken|XPHB}, {@item Boomerang|XPHB}, {@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}, {@item Barrel|XPHB}, {@item Chest|XPHB}, {@item Ladder|XPHB}, {@item Pole|XPHB}, {@item Portable Ram|XPHB}, {@item Torch|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Carpenter's tools may include a saw, a hammer, nails, a hatchet, a square, a ruler, an adze, a plane, and a chisel."
+								"{@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}, {@item Barrel|XPHB}, {@item Chest|XPHB}, {@item Ladder|XPHB}, {@item Pole|XPHB}, {@item Portable Ram|XPHB}, {@item Torch|XPHB}"
 							]
 						}
 					]
@@ -1536,17 +1183,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill History|XPHB}, {@skill Nature|XPHB}, {@skill Survival|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Determine a map's age and origin ({@dc 10}), Draft a map of a small area ({@dc 15}), Discern that a map is fake ({@dc 15}), or Fill in a missing part of a map ({@dc 20})"
+								"Draft a map of a small area ({@dc 15})"
 							]
 						},
 						{
@@ -1555,57 +1195,10 @@
 							"entries": [
 								"{@item Map|XPHB}"
 							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Cartographer's tools may consist of a quill, ink, parchment, a pair of compasses, calipers, and a ruler."
-							]
 						}
 					]
 				}
 			]
-		},
-		{
-			"name": "Cauv Agland",
-			"alias": [
-				"Estoc Sword"
-			],
-			"source": "XPHB",
-			"page": "215",
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CDwf|XPHB",
-			"rarity": "none",
-			"weight": 3,
-			"value": 4000,
-			"weaponCategory": "specialized",
-			"property": [
-				"V|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Piercer|XPHB",
-				"Slow|XPHB",
-				"Swift|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "P",
-			"dmg2": "1d8",
-			"rapier": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as a Dwarven Estoc.}",
-				{
-					"type": "entries",
-					"name": "Special: High AC Damage",
-					"entries": [
-						"This sword deals an additional {@dice 1d6} damage to creatures wearing Heavy armor, or to creatures with natural armor whose {@variantrule Armor Class|XPHB|AC} is 16 or higher."
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Chain Mail",
@@ -1654,9 +1247,6 @@
 			"strength": "13",
 			"armor": true,
 			"stealth": true,
-			"entries": [
-				"{@i A hauberk and short pants made of interlocking, riveted links. A suit of this type includes some sort of forearm protection and a mail coif. It also includes a padded layer of cloth underneath.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -1698,9 +1288,6 @@
 			"value": 5000,
 			"ac": 13,
 			"armor": true,
-			"entries": [
-				"{@i A suit of light chainmail that covers the torso, waist, and upper arms. This armor is often worn between layers of cloth or leather.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -1713,63 +1300,6 @@
 			"value": 6500,
 			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Chakram",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 700,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB",
-				"MD|XPHB",
-				"T|XPHB"
-			],
-			"mastery": [
-				"Slow|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "S",
-			"reload": 2,
-			"range": "80/320",
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Chakri",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 0.5,
-			"value": 500,
-			"weaponCategory": "specialized",
-			"property": [
-				"C|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"MD|XPHB",
-				"T|XPHB"
-			],
-			"mastery": [
-				"Barrage|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "S",
-			"range": "40/160",
-			"reload": 3,
-			"weapon": true,
-			"hasFluff": true
 		},
 		{
 			"name": "Club",
@@ -1816,15 +1346,12 @@
 				"L|XPHB"
 			],
 			"mastery": [
-				"Daze|XPHB",
-				"Non-Lethal|XPHB",
-				"Upclose|XPHB"
+				"Slow|XPHB"
 			],
 			"dmg1": "1d4",
 			"dmgType": "B",
 			"club": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -1933,67 +1460,22 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Modify footwear to give {@variantrule Advantage|XPHB} on the wearer's next Dexterity ({@skill Acrobatics|XPHB}) check ({@dc 10})",
-								"As part of a long rest, you can repair your companions' shoes. For the next 24 hours, up to six creatures of your choice who wear shoes you worked on can travel up to 10 hours a day without making {@variantrule Saving Throw|XPHB|Saving Throws} to avoid {@condition Exhaustion|XPHB}."
+								"Modify footwear to give {@variantrule Advantage|XPHB} on the wearer's next Dexterity ({@skill Acrobatics|XPHB}) check ({@dc 10})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Climber's Kit|XPHB}",
-								"{@b Craft Hidden Compartment.} With 8 hours of work, you can add a hidden compartment to a pair of shoes. Make an Intelligence check using your tool proficiency to determine the Intelligence ({@skill Investigation|XPHB}) check DC needed to find the compartment."
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Cobbler's tools may consist of a hammer, an awl, a knife, a shoe stand, a cutter, spare leather, and thread."
+								"{@item Climber's Kit|XPHB}"
 							]
 						}
 					]
 				}
 			]
-		},
-		{
-			"name": "Composite Bow",
-			"source": "XPHB",
-			"page": 215,
-			"ediiton": "one",
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 8,
-			"value": 10000,
-			"weaponCategory": "specialized",
-			"property": [
-				"A|XPHB",
-				"H|XPHB",
-				"SB|XPHB",
-				"2H|XPHB"
-			],
-			"mastery": [
-				"Pin|XPHB",
-				"Sap|XPHB",
-				"Stagger|XPHB"
-			],
-			"range": "250/500",
-			"dmg1": "1d12",
-			"dmgType": "P",
-			"bow": true,
-			"weapon": true,
-			"ammoType": "arrow|xphb",
-			"hasFluff": true
 		},
 		{
 			"name": "Cook's Utensils",
@@ -2109,31 +1591,17 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill History|XPHB}, {@skill Medicine|XPHB}, {@skill Survival|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Improve food's flavor ({@dc 10}), or Detect spoiled or poisoned food ({@dc 15})"
+								"Improve food's flavor ({@dc 10}), or detect spoiled or poisoned food ({@dc 15})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Rations|XPHB} as part of a short rest, you and up to 5 creatures of your choice regain 1 extra {@variantrule Hit Points|XPHB|Hit Point} per {@variantrule Hit Point Dice|XPHB|Hit Die} spent, access to resources dependent."
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Cook's utensils may include a metal pot, knives, forks, a stirring spoon, and a ladle."
+								"{@item Rations|XPHB}"
 							]
 						}
 					]
@@ -2224,10 +1692,7 @@
 			"scfType": "arcane",
 			"rarity": "none",
 			"weight": 1,
-			"value": 1000,
-			"entries": [
-				"{@i The crystals of this arcane focus come in many shapes and colors. The most popular crystal arcane focuses retain much of their natural shape and coloration.}"
-			]
+			"value": 1000
 		},
 		{
 			"name": "Dagger",
@@ -2292,16 +1757,13 @@
 				"T|XPHB"
 			],
 			"mastery": [
-				"Nick|XPHB",
-				"Pin|XPHB",
-				"Upclose|XPHB"
+				"Nick|XPHB"
 			],
 			"range": "20/60",
 			"dmg1": "1d4",
 			"dmgType": "P",
 			"dagger": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -2344,57 +1806,22 @@
 			"value": 5,
 			"weaponCategory": "simple",
 			"property": [
-				"C|XPHB",
 				"F|XPHB",
-				"L|XPHB",
 				"T|XPHB"
 			],
 			"mastery": [
-				"Pin|XPHB",
 				"Vex|XPHB"
 			],
 			"range": "20/60",
 			"dmg1": "1d4",
 			"dmgType": "P",
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Dikama",
-			"alias": [
-				"Fang Blade"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CBsf|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 1000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB"
-			],
-			"mastery": [
-				"Twist|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "S",
-			"dagger": true,
-			"weapon": true,
-			"hasFluff": true
 		},
 		{
 			"name": "Double-Bladed Scimitar",
 			"source": "ERLW",
 			"page": 21,
-			"reprintedAs": [
-				"Dual Scimitar|XPHB"
-			],
 			"type": "M",
 			"rarity": "none",
 			"weight": 6,
@@ -2417,33 +1844,6 @@
 					]
 				}
 			],
-			"hasFluff": true
-		},
-		{
-			"name": "Double Recursive Bow",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 2.25,
-			"value": 6000,
-			"weaponCategory": "martial",
-			"property": [
-				"2H|XPHB",
-				"A|XPHB"
-			],
-			"mastery": [
-				"Graze|XPHB",
-				"Pin|XPHB",
-				"Trick Shot|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "P",
-			"range": "100/400",
-			"ammoType": "arrow|xphb",
-			"bow": true,
-			"weapon": true,
 			"hasFluff": true
 		},
 		{
@@ -2478,33 +1878,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 3,
-			"value": 600
-		},
-		{
-			"name": "Dual Scimitar",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"rarity": "none",
-			"weight": 5,
-			"value": 10000,
-			"weaponCategory": "specialized",
-			"property": [
-				"2H|XPHB",
-				"D|XPHB"
-			],
-			"mastery": [
-				"Burst|XPHB",
-				"Set|XPHB"
-			],
-			"dmg1": "2d6",
-			"dmgType": "S",
-			"dmg2": "1d6",
-			"sword": true,
-			"weapon": true,
-			"hasFluff": true
+			"value": 600,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Dulcimer",
@@ -2534,7 +1930,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 10,
-			"value": 2500
+			"value": 2500,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Energy Cell",
@@ -2648,20 +2066,12 @@
 			"weight": 2,
 			"value": 1000,
 			"weaponCategory": "martial",
-			"property": [
-				"FL|XPHB"
-			],
 			"mastery": [
-				"Crush|XPHB",
-				"Sap|XPHB",
-				"Swift|XPHB",
-				"Un-Shield|XPHB"
+				"Sap|XPHB"
 			],
 			"dmg1": "1d8",
 			"dmgType": "B",
-			"mace": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -2696,44 +2106,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 1,
-			"value": 200
-		},
-		{
-			"name": "Garrote",
-			"alias": [
-				"Garrotte"
-			],
-			"source": "XPHB",
-			"page": 214,
-			"edition": "one",
-			"type": "M|XPHB",
-			"rarity": "none",
-			"weaponCategory": "specialized",
-			"weight": 0.5,
-			"value": 500,
-			"property": [
-				"2H|XPHB",
-				"F|XPHB",
-				"GP|XPHB",
-				"ST|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Sap|XPHB",
-				"Slow|XPHB"
-			],
-			"weapon": true,
+			"value": 200,
 			"entries": [
-				"If a target were to break this weapon, its AC is based on the {@object Generic Object|DMG|material} used to strangle. Your DM has the information.",
 				{
-					"type": "entries",
-					"name": "Special: Initial Attack Risk",
-					"entries": [
-						"Attacking with this weapon requires some level of planning. If a target can see you and the weapon, the target can use its {@variantrule Reaction|XPHB} to protect its neck, negating the {@itemProperty ST|XPHB|Strangulation} property, even if it fails to avoid a grapple, until the start of its turn."
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
 					]
 				}
-			],
-			"hasFluff": true
+			]
 		},
 		{
 			"name": "Glaive",
@@ -2766,9 +2161,6 @@
 		},
 		{
 			"name": "Glaive",
-			"alias": [
-				"Fauchard"
-			],
 			"source": "XPHB",
 			"page": 215,
 			"srd52": true,
@@ -2781,20 +2173,16 @@
 			"weaponCategory": "martial",
 			"property": [
 				"H|XPHB",
-				"P|XPHB",
 				"R|XPHB",
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Graze|XPHB",
-				"Topple|XPHB"
+				"Graze|XPHB"
 			],
 			"dmg1": "1d10",
 			"dmgType": "S",
-			"glaive": true,
 			"polearm": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -2899,13 +2287,6 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
@@ -2918,13 +2299,6 @@
 							"entries": [
 								"{@item Glass Bottle|XPHB}, {@item Magnifying Glass|XPHB}, {@item Spyglass|XPHB}, {@item Vial|XPHB}"
 							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"The possible tools include a blowpipe, a small marver, blocks, and tweezers. You need a source of heat to work glass."
-							]
 						}
 					]
 				}
@@ -2934,137 +2308,10 @@
 			"name": "Glaur",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Glaur|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"Short, curved horns like a cornucopia. Played with valves, glaur sound like trumpets, while those without valves, known as gloon, have a more mournful sound."
-			]
-		},
-		{
-			"name": "Glaur",
-			"source": "XPHB",
-			"page": 221,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight": 3,
-			"value": 200,
-			"hasFluff": true
-		},
-		{
-			"name": "Gnome Hooked Hammer",
-			"alias": [
-				"Hooked Hammer"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CSmf|XPHB",
-			"rarity": "none",
-			"weight": 6,
-			"value": 2000,
-			"weaponCategory": "specialized",
-			"property": [
-				"D|XPHB",
-				"2H|XPHB"
-			],
-			"mastery": [
-				"Topple|XPHB",
-				"Underdog|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "B",
-			"dmg2": "1d4 Piercing",
-			"hammer": true,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Gorgash",
-			"alias": [
-				"Double Double Battleaxe"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "COrc|XPHB",
-			"rarity": "none",
-			"weight": 15,
-			"value": 5000,
-			"weaponCategory": "specialized",
-			"property": [
-				"D|XPHB",
-				"2H|XPHB",
-				"VH|XPHB"
-			],
-			"mastery": [
-				"Burst|XPHB",
-				"Topple|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "S",
-			"dmg2": "1d6",
-			"axe": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as a Double Double Battleaxe.}"
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Granite Fists",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CDwf|XPHB",
-			"rarity": "none",
-			"weight": 10,
-			"value": 5000,
-			"weaponCategory": "specialized",
-			"property": [
-				"H|XPHB",
-				"UA|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Crush|XPHB",
-				"Slow|XPHB"
-			],
-			"dmg1": "2d6",
-			"dmgType": "B",
-			"dmg2": "1d6",
-			"weapon": true,
-			"entries": [
-				"{@i This weapon is sold as a pair, making its combined weight 10 lbs. Wielding only one fist, results in carrying 5 lbs.}",
-				{
-					"type": "entries",
-					"name": "Special: Heavy Dual Wield",
-					"entries": [
-						"When you wield this weapon as a pair, any attack made with your off-hand will deal Bludgeoning damage equal to the listed Alt. Damage of {@dice 1d6}. If your Strength score is at least a 15, wielding this weapon as a pair grants you access to {@action Two-Weapon Fighting|XPHB}."
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Great Helm",
-			"group": [
-				"Helms"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"type": "AP|XPHB",
-			"rarity": "none",
-			"weight": 5,
-			"value": 5000,
-			"entries": [
-				"A Great Helm is a full-head covering metal helmet that often has a visor, however it may not always be moveable. This helmet is worn with Heavy metal armor, requiring training in such in order to wear it properly. Even as a mundane helmet, it grants a +2 bonus to {@variantrule Saving Throw|XPHB|Saving Throws} from {@variantrule Area of Effect|XPHB} spells, however, you make {@skill Perception|XPHB} checks with {@variantrule Disadvantage|XPHB}."
 			]
 		},
 		{
@@ -3115,14 +2362,12 @@
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Bleeder|XPHB",
 				"Cleave|XPHB"
 			],
 			"dmg1": "1d12",
 			"dmgType": "S",
 			"axe": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -3164,19 +2409,15 @@
 			"value": 20,
 			"weaponCategory": "simple",
 			"property": [
-				"H|XPHB",
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Crush|XPHB",
-				"Push|XPHB",
-				"Sap|XPHB"
+				"Push|XPHB"
 			],
 			"dmg1": "1d8",
 			"dmgType": "B",
 			"club": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -3221,27 +2462,15 @@
 			"weaponCategory": "martial",
 			"property": [
 				"H|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
+				"2H|XPHB"
 			],
 			"mastery": [
-				"Cleave|XPHB",
 				"Graze|XPHB"
 			],
 			"dmg1": "2d6",
 			"dmgType": "S",
 			"sword": true,
 			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Grinding Halt Reaction",
-					"entries": [
-						"Whenever you make a Strength {@variantrule Saving Throw|XPHB} to avoid being moved against your will, you can use your {@variantrule Reaction|XPHB} to dig the Greatsword's blade into the ground in order to avoid being moved. Roll {@dice 1d6} and add the number to your Saving Throw total, as you hold on to your anchored Greatsword. If you fail, succeed, or there is no saving throw, you move 5 feel less than expected, if you move at all."
-					]
-				}
-			],
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -3288,20 +2517,16 @@
 			"weaponCategory": "martial",
 			"property": [
 				"H|XPHB",
-				"P|XPHB",
 				"R|XPHB",
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Cleave|XPHB",
-				"Push|XPHB"
+				"Cleave|XPHB"
 			],
 			"dmg1": "1d10",
 			"dmgType": "S",
-			"halberd": true,
 			"polearm": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -3331,9 +2556,6 @@
 		},
 		{
 			"name": "Half Plate Armor",
-			"alias": [
-				"Field Plate"
-			],
 			"source": "XPHB",
 			"page": 219,
 			"srd52": true,
@@ -3346,50 +2568,7 @@
 			"ac": 15,
 			"armor": true,
 			"stealth": true,
-			"entries": [
-				"{@i Sometimes called \"field plate,\" this is a lighter version of full plate armor. Most of the wearer's body is covered in connected metal plates. It tends to provide less protection at the joints and the extremities of the limbs than full plate armor.}"
-			],
 			"hasFluffImages": true
-		},
-		{
-			"name": "Halfling Skiprocks",
-			"alias": [
-				"Skiprock"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"typeAlt": "CSmf|XPHB",
-			"rarity": "none",
-			"weight": 0.25,
-			"value": 300,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB",
-				"T|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Sap|XPHB",
-				"Underdog|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "B",
-			"range": "10/40",
-			"weapon": true,
-			"entries": [
-				"Halfling Skiprocks are sold in packs of 20. While they can be used as Ammunition for {@item Sling|XPHB|Slings} or {@item Slingshot|XPHB|Slingshots}, they do not benefit from its Ricochet property.",
-				{
-					"type": "entries",
-					"name": "Special: Ricochet",
-					"entries": [
-						"When you hit a target with this weapon by throwing it, it will ricochet back to you. If you rolled an 18 or higher on the attack die, you can choose to have it return to you or it can ricochet to another target within 5 feet of its first target. Make another attack roll for the second target. On a hit, the skiprock will ricochet back to you. You do not add your ability modifier to the damage roll of the second target, unless the modifier is negative."
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Hand Crossbow",
@@ -3444,7 +2623,6 @@
 				"LD|XPHB"
 			],
 			"mastery": [
-				"Rapid Shot|XPHB",
 				"Vex|XPHB"
 			],
 			"range": "30/120",
@@ -3453,32 +2631,17 @@
 			"crossbow": true,
 			"weapon": true,
 			"ammoType": "bolt|xphb",
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
 			"name": "Hand Drum",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Hand Drum|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"A double-headed skin drum fitted with handles along its side."
 			]
-		},
-		{
-			"name": "Hand Drum",
-			"source": "XPHB",
-			"page": 221,
-			"weight": 1,
-			"value": 200,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"hasFluff": true
 		},
 		{
 			"name": "Handaxe",
@@ -3525,7 +2688,6 @@
 				"T|XPHB"
 			],
 			"mastery": [
-				"Pin|XPHB",
 				"Vex|XPHB"
 			],
 			"range": "20/60",
@@ -3533,19 +2695,7 @@
 			"dmgType": "S",
 			"axe": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Harp",
-			"source": "XPHB",
-			"page": 221,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight": 80,
-			"value": 50000,
-			"hasFluff": true
 		},
 		{
 			"name": "Heavy Crossbow",
@@ -3603,8 +2753,7 @@
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Push|XPHB",
-				"Snipe|XPHB"
+				"Push|XPHB"
 			],
 			"range": "100/400",
 			"dmg1": "1d10",
@@ -3650,35 +2799,7 @@
 			"value": 1000,
 			"ac": 12,
 			"armor": true,
-			"entries": [
-				"{@i These treated animal hides are fashioned into a protective suit of armor. Hide armor is often used in a variety of societies that are considered nomadic.}"
-			],
 			"hasFluffImages": true
-		},
-		{
-			"name": "Hokur Ball",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"typeAlt": "COrc|XPHB",
-			"rarity": "none",
-			"weight": 15,
-			"value": 500,
-			"weaponCategory": "specialized",
-			"property": [
-				"T|XPHB",
-				"VH|XPHB"
-			],
-			"mastery": [
-				"Sap|XPHB",
-				"Slow|XPHB"
-			],
-			"dmg1": "2d6",
-			"dmgType": "B",
-			"range": "20/50",
-			"weapon": true,
-			"hasFluff": true
 		},
 		{
 			"name": "Hooked Shortspear",
@@ -3693,7 +2814,6 @@
 			],
 			"dmg1": "1d4",
 			"dmgType": "P",
-			"spear": true,
 			"weapon": true,
 			"entries": [
 				"On a hit with this weapon, the wielder can forgo dealing damage and attempt to trip the target, in which case the target must succeed on a Strength saving throw or fall {@condition prone}. The DC is 8 + the wielder's Strength modifier + the wielder's proficiency bonus."
@@ -3703,9 +2823,6 @@
 			"name": "Hoopak",
 			"source": "DSotDQ",
 			"page": 188,
-			"reprintedAs": [
-				"Hoopak|XPHB"
-			],
 			"type": "M",
 			"rarity": "none",
 			"weight": 2,
@@ -3735,45 +2852,6 @@
 			"hasFluffImages": true
 		},
 		{
-			"name": "Hoopak",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "R|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 10,
-			"weaponCategory": "simple",
-			"property": [
-				"D|XPHB",
-				"2H|XPHB",
-				"A|XPHB",
-				"F|XPHB"
-			],
-			"mastery": [
-				"Sap|XPHB",
-				"Underdog|XPHB"
-			],
-			"range": "40/160",
-			"dmg1": "1d6",
-			"dmgType": "P",
-			"dmg2": "1d4 Bludgeoning",
-			"spear": true,
-			"weapon": true,
-			"ammoType": "sling bullets|xphb",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Regarding Double Property",
-					"entries": [
-						"Regardless of what side of this weapon is used, the {@itemMastery Sap|XPHB} weapon mastery can be applied to the attack. When making a {@action Attack|XPHB|Melee Attack} roll, this weapon deals {@damage 1d6} Piercing damage, using its spear-like end. When making a {@action Attack|XPHB|Ranged Attack} roll, this weapon deals {@damage 1d4} Bludgeoning damage, using its slingshot-like end. You can utilize the {@itemMastery Underdog|XPHB} weapon mastery for its Ranged attacks."
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
 			"name": "Horn",
 			"source": "PHB",
 			"page": 154,
@@ -3801,7 +2879,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 2,
-			"value": 300
+			"value": 300,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Hunting Rifle",
@@ -3857,33 +2957,6 @@
 			"ammoType": "firearm bullet|xphb"
 		},
 		{
-			"name": "Hurled Colpik",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CDwf|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 300,
-			"weaponCategory": "specialized",
-			"property": [
-				"B|XPHB",
-				"T|XPHB",
-				"V|XPHB"
-			],
-			"mastery": [
-				"Non-Lethal|XPHB",
-				"Topple|XPHB"
-			],
-			"range": "20/60",
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"dmg2": "1d6",
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
 			"name": "Javelin",
 			"source": "PHB",
 			"page": 149,
@@ -3929,16 +3002,13 @@
 				"T|XPHB"
 			],
 			"mastery": [
-				"Pin|XPHB",
 				"Slow|XPHB"
 			],
 			"range": "30/120",
 			"dmg1": "1d6",
 			"dmgType": "P",
 			"spear": true,
-			"polearm": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -4045,17 +3115,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Discern a gem's value or history ({@dc 15}), or Modify a gem's appearance ({@dc 15})"
+								"Discern a gem's value ({@dc 15})"
 							]
 						},
 						{
@@ -4064,114 +3127,10 @@
 							"entries": [
 								"{@item Arcane Focus|XPHB}, {@item Holy Symbol|XPHB}"
 							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Jeweler's tools may consist of a small saw and hammer, files, pliers, and tweezers."
-							]
 						}
 					]
 				}
 			]
-		},
-		{
-			"name": "Katana",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 3,
-			"value": 3000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"V|XPHB"
-			],
-			"mastery": [
-				"Bleeder|XPHB",
-				"Set|XPHB",
-				"Swift|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "S",
-			"dmg2": "1d10",
-			"sword": true,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Kunai",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 0.5,
-			"value": 50,
-			"weaponCategory": "specialized",
-			"property": [
-				"C|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"MD|XPHB",
-				"T|XPHB"
-			],
-			"mastery": [
-				"Barrage|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"range": "20/60",
-			"reload": 2,
-			"dagger": true,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Kyre Kerym",
-			"alias": [
-				"Elven Glaive"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"srd52": true,
-			"basicRules2024": true,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"rarity": "none",
-			"weight": 5,
-			"value": 5000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"FL|XPHB",
-				"P|XPHB",
-				"R|XPHB",
-				"2H|XPHB"
-			],
-			"mastery": [
-				"Bleeder|XPHB",
-				"Graze|XPHB",
-				"Push|XPHB",
-				"Swift|XPHB"
-			],
-			"dmg1": "1d10",
-			"dmgType": "S",
-			"glaive": true,
-			"polearm": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as an Elven Glaive.}"
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Lance",
@@ -4220,7 +3179,6 @@
 			"weaponCategory": "martial",
 			"property": [
 				"H|XPHB",
-				"P|XPHB",
 				"R|XPHB",
 				{
 					"uid": "2H|XPHB",
@@ -4228,18 +3186,15 @@
 				}
 			],
 			"mastery": [
-				"Piercer|XPHB",
 				"Topple|XPHB"
 			],
 			"dmg1": "1d10",
 			"dmgType": "P",
 			"lance": true,
-			"polearm": true,
 			"weapon": true,
 			"entries": [
 				"A Lance requires two hands to wield when you aren't mounted."
 			],
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -4391,26 +3346,7 @@
 			"value": 1000,
 			"ac": 11,
 			"armor": true,
-			"entries": [
-				"{@i The breastplate and shoulders of this armor are made of leather that has been stiffened by boiling it in oil. The rest of the armor is made of softer and more flexible materials.}"
-			],
 			"hasFluffImages": true
-		},
-		{
-			"name": "Leather Bracers",
-			"group": [
-				"Bracers"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 50,
-			"entries": [
-				"These simple Leather Bracers can be extremely helpful when worn. They must be worn as a pair and is often worn with Light Armor or any other fabric-based armor. If you have {@variantrule Armor Training|XPHB}, you can use a Parry reaction when you are targeted with an attack that deals Bludgeoning damage. If the attack hits, this reaction will reduce the damage dealt by 2."
-			]
 		},
 		{
 			"name": "Leatherworker's Tools",
@@ -4513,13 +3449,6 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
@@ -4530,14 +3459,7 @@
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Backpack|XPHB}, {@item Crossbow Bolt Case|XPHB}, {@item Hide Armor|XPHB}, {@item Leather Armor|XPHB}, {@item Leather Bracers|XPHB}, {@item Map or Scroll Case|XPHB}, {@item Parchment|XPHB}, {@item Pouch|XPHB}, {@item Quiver|XPHB}, {@item Sling|XPHB}, {@item Studded Leather Armor|XPHB}, {@item Waterskin|XPHB}, {@item Whip|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Leatherworker's tools may include a knife, a small mallet, an edger, a hole punch, thread, and leather scraps."
+								"{@item Sling|XPHB}, {@item Whip|XPHB}, {@item Hide Armor|XPHB}, {@item Leather Armor|XPHB}, {@item Studded Leather Armor|XPHB}, {@item Backpack|XPHB}, {@item Crossbow Bolt Case|XPHB}, {@item Map or Scroll Case|XPHB}, {@item Parchment|XPHB}, {@item Pouch|XPHB}, {@item Quiver|XPHB}, {@item Waterskin|XPHB}"
 							]
 						}
 					]
@@ -4601,8 +3523,7 @@
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Slow|XPHB",
-				"Snipe|XPHB"
+				"Slow|XPHB"
 			],
 			"range": "80/320",
 			"dmg1": "1d8",
@@ -4654,8 +3575,6 @@
 				"T|XPHB"
 			],
 			"mastery": [
-				"Crush|XPHB",
-				"Daze|XPHB",
 				"Nick|XPHB"
 			],
 			"range": "20/60",
@@ -4663,7 +3582,6 @@
 			"dmgType": "B",
 			"hammer": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -4687,21 +3605,6 @@
 				"This crossbow is fitted with a cartridge that can hold up to six crossbow bolts. It automatically reloads after firing until the cartridge runs out of ammunition. Reloading the cartridge takes an action."
 			],
 			"ammoType": "crossbow bolt|phb"
-		},
-		{
-			"name": "Locking Gauntlet",
-			"group": [
-				"Gloves and Gauntlets"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"type": "APS|XPHB",
-			"rarity": "none",
-			"weight": 5,
-			"value": 5000,
-			"entries": [
-				"A Locking Gauntlet is a metal gauntlet that, while sold as a pair, comes with one Locking Gauntlet and one plain metal gauntlet. A Locking Gauntlet, lets you use an {@variantrule Action|XPHB} to \"lock\" a weapon's hilt to it, making it difficult for you to be disarmed. It also takes an {@variantrule Action|XPHB} to release the weapon from this gauntlet's grasp. While a weapon is locked, any DC made to be disarmed increases by 3."
-			]
 		},
 		{
 			"name": "Longbow",
@@ -4746,7 +3649,7 @@
 			"type": "R|XPHB",
 			"rarity": "none",
 			"weight": 2,
-			"value": 4000,
+			"value": 5000,
 			"weaponCategory": "martial",
 			"property": [
 				"A|XPHB",
@@ -4754,8 +3657,6 @@
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Dual Shot|XPHB",
-				"Pin|XPHB",
 				"Slow|XPHB"
 			],
 			"range": "150/600",
@@ -4770,25 +3671,11 @@
 			"name": "Longhorn",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Longhorn|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"A Faerûnian flute of sophisticated make, found only in areas with skilled artisans, as in great cities or elven enclaves."
 			]
-		},
-		{
-			"name": "Longhorn",
-			"source": "XPHB",
-			"page": 221,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 4000,
-			"hasFluff": true
 		},
 		{
 			"name": "Longsword",
@@ -4851,7 +3738,6 @@
 				"V|XPHB"
 			],
 			"mastery": [
-				"Block|XPHB",
 				"Sap|XPHB"
 			],
 			"dmg1": "1d8",
@@ -4859,7 +3745,6 @@
 			"dmg2": "1d10",
 			"sword": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -4899,7 +3784,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 2,
-			"value": 3500
+			"value": 3500,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Lyre",
@@ -4931,7 +3838,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 2,
-			"value": 3000
+			"value": 3000,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Mace",
@@ -4970,53 +3899,13 @@
 			"value": 500,
 			"weaponCategory": "simple",
 			"mastery": [
-				"Bruiser|XPHB",
-				"Daze|XPHB",
 				"Sap|XPHB"
 			],
 			"dmg1": "1d6",
 			"dmgType": "B",
 			"mace": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Machete",
-			"source": "XPHB",
-			"page": 215,
-			"srd52": true,
-			"basicRules2024": true,
-			"edition": "one",
-			"type": "M|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 200,
-			"weaponCategory": "simple",
-			"property": [
-				"F|XPHB"
-			],
-			"mastery": [
-				"Bleeder|XPHB",
-				"Cleave|XPHB",
-				"Swift|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "S",
-			"sword": true,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Mandolin",
-			"source": "XPHB",
-			"page": 221,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 2500,
-			"hasFluff": true
 		},
 		{
 			"name": "Mason's Tools",
@@ -5135,32 +4024,17 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Perception|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Chisel a symbol or hole in stone ({@dc 10}), or Find a weak point in a stone wall ({@dc 15}).",
-								"{@b Demolition.} Additionally, you deal double damage to stone structures with your weapon attacks."
+								"Chisel a symbol or hole in stone ({@dc 10})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Block and Tackle|XPHB}, {@item Granite Fists|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Mason's tools may consist of a trowel, a hammer, a chisel, brushes, and a square."
+								"{@item Block and Tackle|XPHB}"
 							]
 						}
 					]
@@ -5215,32 +4089,13 @@
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Crush|XPHB",
-				"Push|XPHB",
-				"Sunder|XPHB"
+				"Topple|XPHB"
 			],
 			"dmg1": "2d6",
 			"dmgType": "B",
 			"hammer": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Metal Bracers",
-			"group": [
-				"Bracers"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"rarity": "none",
-			"weight": 3,
-			"value": 1000,
-			"entries": [
-				"Metal Bracers are similar to Leather Bracers, in their base form, however, they are often heavier and more costly to make and obtain. They must be worn as a pair and is often worn with Medium to Heavy metal-base armor. If you have {@variantrule Armor Training|XPHB} with either of these types of armor and are not wielding a {@item Shield|XPHB}, you can use a Parry reaction when you are targeted with an attack that deals Slashing damage. If the attack hits, this reaction will reduce the damage dealt by 2."
-			]
 		},
 		{
 			"name": "Modern Bullet",
@@ -5277,25 +4132,6 @@
 			],
 			"miscTags": [
 				"CNS"
-			]
-		},
-		{
-			"name": "Morion Helmet",
-			"alias": [
-				"Kettle Helmet"
-			],
-			"group": [
-				"Helms"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"rarity": "none",
-			"type": "AP|XPHB",
-			"value": 100,
-			"weight": 2,
-			"entries": [
-				"A Morion Helmet, also known as a Kettle Helmet, is a metal helm hat that covers only the top, back, and forehead of the head, without any face coverings. Some have leather chinstraps and some have coverings for ears. This helmet can be worn with any armor type, however it is most commonly worn with Medium metal armor. This helmet can be used as an improvised weapon, dealing 2 Bludgeoning damage on a hit."
 			]
 		},
 		{
@@ -5336,74 +4172,13 @@
 			"value": 1500,
 			"weaponCategory": "martial",
 			"mastery": [
-				"Crush|XPHB",
 				"Sap|XPHB"
 			],
 			"dmg1": "1d8",
 			"dmgType": "P",
 			"mace": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Multi-Saber",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"rarity": "none",
-			"weight": 6,
-			"value": 20000,
-			"weaponCategory": "specialized",
-			"property": [
-				"FL|XPHB",
-				"2H|XPHB",
-				"D|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Burst|XPHB",
-				"Shield|XPHB",
-				"Swift|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "2d6",
-			"dmgType": "S",
-			"dmg2": "1d6",
-			"sword": true,
-			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Two Forms",
-					"entries": [
-						"This weapon can be wielding in two different forms called {@u Joined} and {@u Split}. When this weapon goes from its Joined form to its Split form, it takes a {@action Free Object Interaction|XPHB|Free Object Action}. When this weapon goes from its Split form to its Joined form, it takes a {@action Bonus Action|XPHB}. Regardless of its form, it always has its {@itemProperty FL|XPHB|Flourish} weapon property and its {@itemMastery Shield|XPHB} mastery form.",
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"nameDot": false,
-									"name": "The {@u Joined} form",
-									"entry": "has a haft that is as long as two hilts followed by a Scimitar blade on each end. While joined, it has the following weapon properties: {@b {@itemProperty 2H|XPHB|Two-Handed}} and {@b {@itemProperty D|XPHB|Double}}. This form uses the {@itemMastery Burst|XPHB} mastery property."
-								},
-								{
-									"type": "item",
-									"nameDot": false,
-									"name": "The {@u Split} form",
-									"entry": "presents as two {@item Scimitar|XPHB|Scimitars}, dealing {@damage 1d6} Slashing damage on a hit and with the following {@item Scimitar|XPHB} weapon properties: {@b {@itemProperty L|XPHB|Light}} and {@b {@itemProperty F|XPHB|Finesse}}. This form uses the {@itemMastery Vex|XPHB} mastery property. While in this form, you exchange the Double property for the ability to engage in {@action Two-Weapon Fighting|XPHB}."
-								}
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Musket",
@@ -5512,7 +4287,10 @@
 				"TTP"
 			],
 			"reprintedAs": [
-				"Basic Net|XPHB"
+				{
+					"uid": "Net|XPHB",
+					"tag": "item"
+				}
 			],
 			"edition": "classic",
 			"type": "R",
@@ -5536,46 +4314,6 @@
 					]
 				}
 			]
-		},
-		{
-			"name": "Nunchaku",
-			"alias": [
-				"Nunchucks"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 50,
-			"weaponCategory": "specialized",
-			"property": [
-				"D|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Sap|XPHB",
-				"Shield|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "B",
-			"dmg2": "1d4",
-			"club": true,
-			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Indirectly Two-Handed",
-					"entries": [
-						"While this weapon is a One-Handed weapon to attack with, in order to utilize its {@itemProperty D|XPHB|Double} property, you would need to maneuver the weapon with and between both hands. Due to this, if your Dexterity score is at least a 13, you can take the {@action Free Object Interaction|XPHB} as part of each attack you make on your turn with this weapon as long as you do not use that free action for a different object interaction."
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Orb",
@@ -5612,45 +4350,7 @@
 			"scfType": "arcane",
 			"rarity": "none",
 			"weight": 3,
-			"value": 2000,
-			"entries": [
-				"{@i An orb is a smooth, polished sphere made of glass, crystal, quartz or another mineral substance. It is 3 to 5 inches in diameter, small enough to rest in a Medium humanoid's palm, however some can be quite large.}"
-			]
-		},
-		{
-			"name": "Oversized Longbow",
-			"source": "XPHB",
-			"page": 214,
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 4,
-			"value": 5000,
-			"weaponCategory": "martial",
-			"property": [
-				"A|XPHB",
-				"VH|XPHB",
-				"SB|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Dual Shot|XPHB",
-				"Pin|XPHB",
-				"Sap|XPHB"
-			],
-			"range": "240/800",
-			"dmg1": "2d6",
-			"dmgType": "P",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Extremely Strong",
-					"entries": [
-						"Due to its size, it can only be used by Medium or larger creatures. While you need a bare minimum of a 15 for your Strength score to wield this weapon, if your Strength is lower than an 18, the range of for this weapon is reduced by 25 feet per score difference."
-					]
-				}
-			],
-			"ammoType": "arrow|xphb"
+			"value": 2000
 		},
 		{
 			"name": "Padded Armor",
@@ -5687,9 +4387,6 @@
 			"ac": 11,
 			"armor": true,
 			"stealth": true,
-			"entries": [
-				"{@i Padded armor is a gambeson made of quilted layers of cloth and batting.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -5794,17 +4491,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Perception|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Paint a recognizable image of something you've seen ({@dc 10}), or Paint something with a hidden message ({@dc 20})"
+								"Paint a recognizable image of something you've seen ({@dc 10})"
 							]
 						},
 						{
@@ -5812,13 +4502,6 @@
 							"type": "item",
 							"entries": [
 								"{@item Druidic Focus|XPHB}, {@item Holy Symbol|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Painter's supplies may include an easel, canvas, paints, brushes, charcoal sticks, and a palette."
 							]
 						}
 					]
@@ -5850,56 +4533,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 2,
-			"value": 1200
-		},
-		{
-			"name": "Pavise",
-			"alias": [
-				"Archer Shield"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "S|XPHB",
-			"rarity": "none",
-			"weight": 7,
-			"value": 2000,
-			"ac": 2,
+			"value": 1200,
 			"entries": [
 				{
-					"type": "entries",
-					"name": "AC or Cover",
-					"entries": [
-						"It takes an {@variantrule Action|XPHB} to place a Pavise securely in the ground, and a {@variantrule Bonus Action|XPHB} to remove. When a Pavise is placed in this way, you no longer gain the AC bonus in exchange for {@variantrule Cover|XPHB|Half to Three-Quarters Cover} from ranged attacks. You can gain {@variantrule Cover|XPHB|Total Cover} from ranged attacks, however you must be {@condition Prone}."
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
 					]
 				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Piercing Sai",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 1000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB"
-			],
-			"mastery": [
-				"Disarm|XPHB",
-				"Piercer|XPHB",
-				"Vex|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"weapon": true,
-			"hasFluff": true
+			]
 		},
 		{
 			"name": "Pike",
@@ -5943,19 +4599,15 @@
 			"weaponCategory": "martial",
 			"property": [
 				"H|XPHB",
-				"P|XPHB",
 				"R|XPHB",
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Piercer|XPHB",
-				"Repel|XPHB"
+				"Push|XPHB"
 			],
 			"dmg1": "1d10",
 			"dmgType": "P",
-			"polearm": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -6046,9 +4698,6 @@
 		},
 		{
 			"name": "Plate Armor",
-			"alias": [
-				"Full Plate"
-			],
 			"source": "XPHB",
 			"page": 219,
 			"srd52": true,
@@ -6062,9 +4711,6 @@
 			"strength": "15",
 			"armor": true,
 			"stealth": true,
-			"entries": [
-				"{@i Sometimes called \"full plate,\" this armor's shaped, interlocking metal plates cover the wearer completely. Even the extremities are covered in interlocking plates, down to the individual joints over the backs of each finger. Plate armor is typically worn over an arming doublet, buckled to various parts of the garment to better distribute the carried weight across the wearer's body.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -6170,17 +4816,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Perception|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Discern what a ceramic object held in the past 24 hours ({@dc 15}), or Find a weak point in a ceramic object ({@dc 20})"
+								"Discern what a ceramic object held in the past 24 hours ({@dc 15})"
 							]
 						},
 						{
@@ -6189,119 +4828,10 @@
 							"entries": [
 								"{@item Jug|XPHB}, {@item Lamp|XPHB}"
 							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Potter's tools may include potter's needles, ribs, scrapers, a knife, and calipers."
-							]
 						}
 					]
 				}
 			]
-		},
-		{
-			"name": "Primal Bracers",
-			"group": [
-				"Bracers"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"srd52": true,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"typeAlt": "SCF|XPHB",
-			"focus": [
-				"Ranger"
-			],
-			"rarity": "none",
-			"weight": 0.5,
-			"value": 500,
-			"entries": [
-				"Primal Bracers are Archery Bracers that can be used as a {@variantrule Spellcasting Focus|XPHB} for {@class Ranger|XPHB|Rangers}. There are various runes stitched into them, in order to allow them to be used as a {@variantrule Spellcasting Focus|XPHB} and more are added after a Ranger joins their conclave."
-			]
-		},
-		{
-			"name": "Primeval Helm",
-			"group": [
-				"Helms"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 50,
-			"entries": [
-				"A Primeval Helm is a helmet commonly used by Druids, however it is often worn by nomadic warriors and those often with Natural Armor, are unarmored, or in Light armor. While this helm does not need to be paired with an armor set, being armored in some way is necessary in order to be able to maneuver and cast spells without it impeding such actions.",
-				"It is often crafted out of wood, bone, leather, or other hides. Sometimes it may even be the skull of a larger creature. This helm is considered \"cheap\" compared to other helms, however it is often considered the cost of materials used to craft it. Buying one already made is often more expensive. While wearing this helm, you gain a +1 bonus to {@skill Intimidation|XPHB} checks."
-			]
-		},
-		{
-			"name": "Punch Dagger",
-			"alias": [
-				"Katar"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 500,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB",
-				"UA|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Piercer|XPHB",
-				"Sap|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"dagger": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as a Katar.}",
-				{
-					"type": "entries",
-					"name": "Special: Unarmed Attacks",
-					"entries": [
-						"Due to how this weapon is made, you cannot use this weapon to make a {@action Shove [Unarmed Attack]|XPHB|Shove} attack with the hand that is wielding this weapon, unless you have a feat or feature, such as the {@feat Tavern Braweler|XPHB} feat, that allows you to use an {@action Attack|XPHB|Unarmed Strike Attack} and {@action Shove [Unarmed Attack]|XPHB|Shove} attack as part of the same {@action Attack|XPHB|Attack action}."
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Punching Sai",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 500,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"L|XPHB"
-			],
-			"mastery": [
-				"Crush|XPHB",
-				"Disarm|XPHB",
-				"Sap|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "B",
-			"weapon": true,
-			"hasFluff": true
 		},
 		{
 			"name": "Quarterstaff",
@@ -6345,30 +4875,15 @@
 			"value": 20,
 			"weaponCategory": "simple",
 			"property": [
-				"P|XPHB",
-				"V|XPHB",
-				"S|XPHB"
+				"V|XPHB"
 			],
 			"mastery": [
-				"Burst|XPHB",
-				"Push|XPHB",
 				"Topple|XPHB"
 			],
 			"dmg1": "1d6",
 			"dmgType": "B",
 			"dmg2": "1d8",
-			"polearm": true,
 			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Note for Monks",
-					"entries": [
-						"If you have, at least, 1 level in the Monk class, then this weapon also gains the {@itemProperty FL|XPHB|Flourish} weapon property while you wield this."
-					]
-				}
-			],
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -6418,31 +4933,16 @@
 			"value": 2500,
 			"weaponCategory": "martial",
 			"property": [
-				"F|XPHB",
-				"SL|XPHB",
-				"S|XPHB"
+				"F|XPHB"
 			],
 			"mastery": [
-				"Lunge|XPHB",
-				"Swift|XPHB",
 				"Vex|XPHB"
 			],
 			"dmg1": "1d8",
 			"dmgType": "P",
-			"dmg2": "2",
 			"rapier": true,
 			"sword": true,
 			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Revised Light",
-					"entries": [
-						"If you have a Strength and Dexterity score of at least a 13, you can treat a Rapier as if it had the {@itemProperty L|XPHB|Light} weapon property, for the purposes of {@action Two-Weapon Fighting|XPHB}, however, this weapon must remain in your main-hand only."
-					]
-				}
-			],
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -6579,9 +5079,6 @@
 			"ac": 14,
 			"armor": true,
 			"stealth": true,
-			"entries": [
-				"{@i Heavy rings sewn onto a leather covering, this armor is not as protective (or expensive) as a suit of chain mail, with its more complex, interlocking rings.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -6616,10 +5113,7 @@
 			"scfType": "arcane",
 			"rarity": "none",
 			"weight": 2,
-			"value": 1000,
-			"entries": [
-				"{@i This arcane focus is a short cylinder with runes and sigils or attaching a focusing crystal to the top.}"
-			]
+			"value": 1000
 		},
 		{
 			"name": "Scale Mail",
@@ -6665,9 +5159,6 @@
 			"ac": 14,
 			"armor": true,
 			"stealth": true,
-			"entries": [
-				"{@i This armor consists of a leather hauberk and leggings covered by overlapping metal scales and other reinforcements.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -6719,294 +5210,13 @@
 				"L|XPHB"
 			],
 			"mastery": [
-				"Bleeder|XPHB",
-				"Swift|XPHB",
-				"Vex|XPHB"
+				"Nick|XPHB"
 			],
 			"dmg1": "1d6",
 			"dmgType": "S",
 			"sword": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Scythe",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"rarity": "none",
-			"weight": 6,
-			"value": 500,
-			"weaponCategory": "simple",
-			"property": [
-				"2H|XPHB",
-				"H|XPHB",
-				"P|XPHB",
-				"R|XPHB"
-			],
-			"mastery": [
-				"Cleave|XPHB",
-				"Swift|XPHB",
-				"Topple|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "S",
-			"polearm": true,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Segmented Plate Armor",
-			"source": "XPHB",
-			"page": 219,
-			"srd52": true,
-			"basicRules2024": true,
-			"edition": "one",
-			"type": "MA|XPHB",
-			"rarity": "none",
-			"weight": 50,
-			"value": 50000,
-			"ac": 15,
-			"strength": 13,
-			"dexterityMax": 3,
-			"armor": true,
-			"stealth": true,
-			"entries": [
-				"{@i Between the Half Plate Armor and the Plate Armor, this armor consists of a fitted metal chest piece worn with supple leather along with any combination of helmet, pauldrons, gauntlets and/or greaves, leaving the joints relatively unprotected.}"
-			]
-		},
-		{
-			"name": "Seladrin Chain",
-			"source": "XPHB",
-			"page": 214,
-			"edition": "one",
-			"rarity": "none",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"weight": 2.5,
-			"value": 5000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"FL|XPHB",
-				"L|XPHB",
-				"R|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Disarm|XPHB",
-				"Shield|XPHB",
-				"Swift|XPHB",
-				"Topple|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "B",
-			"whip": true,
-			"weapon": true,
-			"entries": [
-				"{@i Each Seladrin Chain is approximately 15 feet long and sold in pairs. These chains can be wielded as two light weapons or a single chain can be wielded as a two-handed weapon.}",
-				{
-					"type": "entries",
-					"name": "Special: Two Forms",
-					"entries": [
-						"When wielding a Seladrin Chain, the form impacts what properties are available, however, regardless of what form you wield this weapon in, the {@itemProperty F|XPHB|Finesse} weapon property and are available at all times.",
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"name": "Dual Wield",
-									"entry": "When you wield this weapon as a pair, wielding two Seladrin Chains, the weapon can use its {@itemProperty L|XPHB|Light} and {@itemProperty FL|XPHB|Flourish} property. You hold the weapons by wrapping its excess chain around your wrist or detach its excess length. Although, if the excess chain is wrapped, then it is nearly impossible for you to become disarmed, shy of losing a limb."
-								},
-								{
-									"type": "item",
-									"name": "Chain Whip",
-									"entry": "When you wield only one Seladrin Chain, it gains its {@itemProperty 2H|XPHB|Two-Handed} and {@itemProperty R|XPHB|Reach} property. The {@itemProperty 2H|XPHB|Two-Handed} property works slightly different with this weapon. One hand holds on to no more than 5 feet of chain, and part of that can be wrapped around your wrist, while your other hand maneuvers the remaining chain."
-								}
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Seladrin Chain, Brutal",
-			"source": "XPHB",
-			"page": 214,
-			"edition": "one",
-			"rarity": "none",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"weight": 3,
-			"value": 7500,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"FL|XPHB",
-				"L|XPHB",
-				"R|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Halt|XPHB",
-				"Push|XPHB",
-				"Shield|XPHB",
-				"Swift|XPHB",
-				"Topple|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "B",
-			"whip": true,
-			"weapon": true,
-			"entries": [
-				"{@i Each Seladrin Chain is approximately 15 feet long and sold in pairs. These chains can be wielded as two light weapons or a single chain can be wielded as a two-handed weapon.}",
-				{
-					"type": "entries",
-					"name": "Special: Two Forms",
-					"entries": [
-						"When wielding a Seladrin Chain, the form impacts what properties are available, however, regardless of what form you wield this weapon in, the {@itemProperty F|XPHB|Finesse} weapon property and are available at all times.",
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"name": "Dual Wield",
-									"entry": "When you wield this weapon as a pair, wielding two Seladrin Chains, the weapon can use its {@itemProperty L|XPHB|Light} and {@itemProperty FL|XPHB|Flourish} property. You hold the weapons by wrapping its excess chain around your wrist or detach its excess length. Although, if the excess chain is wrapped, then it is nearly impossible for you to become disarmed, shy of losing a limb."
-								},
-								{
-									"type": "item",
-									"name": "Chain Whip",
-									"entry": "When you wield only one Seladrin Chain, it gains its {@itemProperty 2H|XPHB|Two-Handed} and {@itemProperty R|XPHB|Reach} property. The {@itemProperty 2H|XPHB|Two-Handed} property works slightly different with this weapon. One hand holds on to no more than 5 feet of chain, and part of that can be wrapped around your wrist, while your other hand maneuvers the remaining chain."
-								}
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Seladrin Chain, Spiked",
-			"source": "XPHB",
-			"page": 214,
-			"edition": "one",
-			"rarity": "none",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"weight": 3.5,
-			"value": 10000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"FL|XPHB",
-				"L|XPHB",
-				"R|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Crush|XPHB",
-				"Disarm|XPHB",
-				"Piercer|XPHB",
-				"Swift|XPHB",
-				"Un-Shield|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "P",
-			"whip": true,
-			"weapon": true,
-			"entries": [
-				"{@i Each Seladrin Chain is approximately 15 feet long and sold in pairs. These chains can be wielded as two light weapons or a single chain can be wielded as a two-handed weapon.}",
-				"The Spiked verison of the Seladrin Chain also includes spikes throughout 5 feet of chain starting from its weighted end, making it the most difficult to maneuver without getting hurt yourself.",
-				{
-					"type": "entries",
-					"name": "Special: Two Forms",
-					"entries": [
-						"When wielding a Seladrin Chain, the form impacts what properties are available, however, regardless of what form you wield this weapon in, the {@itemProperty F|XPHB|Finesse} weapon property and are available at all times.",
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"name": "Dual Wield",
-									"entry": "When you wield this weapon as a pair, wielding two Seladrin Chains, the weapon can use its {@itemProperty L|XPHB|Light} and {@itemProperty FL|XPHB|Flourish} property. You hold the weapons by wrapping its excess chain around your wrist or detach its excess length. Although, if the excess chain is wrapped, then it is nearly impossible for you to become disarmed, shy of losing a limb."
-								},
-								{
-									"type": "item",
-									"name": "Chain Whip",
-									"entry": "When you wield only one Seladrin Chain, it gains its {@itemProperty 2H|XPHB|Two-Handed} and {@itemProperty R|XPHB|Reach} property. The {@itemProperty 2H|XPHB|Two-Handed} property works slightly different with this weapon. One hand holds on to no more than 5 feet of chain, and part of that can be wrapped around your wrist, while your other hand maneuvers the remaining chain."
-								}
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
-		},
-		{
-			"name": "Seladrin Chain, Vicious",
-			"source": "XPHB",
-			"page": 214,
-			"edition": "one",
-			"rarity": "none",
-			"type": "M|XPHB",
-			"typeAlt": "CElf|XPHB",
-			"weight": 3,
-			"value": 10000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"FL|XPHB",
-				"L|XPHB",
-				"R|XPHB",
-				"2H|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Bleeder|XPHB",
-				"Graze|XPHB",
-				"Shield|XPHB",
-				"Topple|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "S",
-			"whip": true,
-			"weapon": true,
-			"entries": [
-				"{@i Each Seladrin Chain is approximately 15 feet long and sold in pairs. These chains can be wielded as two light weapons or a single chain can be wielded as a two-handed weapon.}",
-				{
-					"type": "entries",
-					"name": "Special: Two Forms",
-					"entries": [
-						"When wielding a Seladrin Chain, the form impacts what properties are available, however, regardless of what form you wield this weapon in, the {@itemProperty F|XPHB|Finesse} weapon property and are available at all times.",
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"name": "Dual Wield",
-									"entry": "When you wield this weapon as a pair, wielding two Seladrin Chains, the weapon can use its {@itemProperty L|XPHB|Light} and {@itemProperty FL|XPHB|Flourish} property. You hold the weapons by wrapping its excess chain around your wrist or detach its excess length. Although, if the excess chain is wrapped, then it is nearly impossible for you to become disarmed, shy of losing a limb."
-								},
-								{
-									"type": "item",
-									"name": "Chain Whip",
-									"entry": "When you wield only one Seladrin Chain, it gains its {@itemProperty 2H|XPHB|Two-Handed} and {@itemProperty R|XPHB|Reach} property. The {@itemProperty 2H|XPHB|Two-Handed} property works slightly different with this weapon. One hand holds on to no more than 5 feet of chain, and part of that can be wrapped around your wrist, while your other hand maneuvers the remaining chain."
-								}
-							]
-						}
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Semiautomatic Pistol",
@@ -7074,7 +5284,28 @@
 			"rarity": "none",
 			"weight": 1,
 			"value": 200,
-			"hasFluff": true
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Shield",
@@ -7110,9 +5341,6 @@
 		},
 		{
 			"name": "Shield",
-			"alias": [
-				"Tedate"
-			],
 			"source": "XPHB",
 			"page": 219,
 			"srd52": true,
@@ -7127,9 +5355,6 @@
 			"weight": 6,
 			"value": 1000,
 			"ac": 2,
-			"entries": [
-				"{@i A Shield is a one-handed protective device, this flat or curved plane covers a portion of the body and is actively wielded for blocking attacks.}"
-			],
 			"hasFluffImages": true
 		},
 		{
@@ -7175,15 +5400,13 @@
 			"type": "R|XPHB",
 			"rarity": "none",
 			"weight": 2,
-			"value": 2000,
+			"value": 2500,
 			"weaponCategory": "simple",
 			"property": [
 				"A|XPHB",
 				"2H|XPHB"
 			],
 			"mastery": [
-				"Pin|XPHB",
-				"Trick Shot|XPHB",
 				"Vex|XPHB"
 			],
 			"range": "80/320",
@@ -7249,14 +5472,12 @@
 				"L|XPHB"
 			],
 			"mastery": [
-				"Upclose|XPHB",
 				"Vex|XPHB"
 			],
 			"dmg1": "1d6",
 			"dmgType": "P",
 			"sword": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -7313,73 +5534,6 @@
 			"ammoType": "firearm bullet|xphb"
 		},
 		{
-			"name": "Shuriken",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 0.25,
-			"value": 50,
-			"weaponCategory": "specialized",
-			"property": [
-				"C|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"MD|XPHB",
-				"T|XPHB"
-			],
-			"mastery": [
-				"Barrage|XPHB",
-				"Hidden|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"range": "20/60",
-			"reload": 3,
-			"weapon": true,
-			"hasFluff": true
-		},
-		{
-			"name": "Shuriken (20)",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"typeAlt": "CMnk|XPHB",
-			"rarity": "none",
-			"weight": 5,
-			"value": 1000,
-			"weaponCategory": "specialized",
-			"property": [
-				"C|XPHB",
-				"F|XPHB",
-				"L|XPHB",
-				"MD|XPHB",
-				"T|XPHB"
-			],
-			"mastery": [
-				"Barrage|XPHB",
-				"Hidden|XPHB"
-			],
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"range": "20/60",
-			"reload": 3,
-			"weapon": true,
-			"entries": [
-				"{@i A single Shuriken is {@itemProperty C|XPHB|Concealable}. Trying to hide a whole pack of Shurikens is not.}"
-			],
-			"packContents": [
-				{
-					"item": "shuriken|xphb",
-					"quantity": 20
-				}
-			],
-			"hasFluff": true
-		},
-		{
 			"name": "Sickle",
 			"source": "PHB",
 			"page": 149,
@@ -7414,18 +5568,14 @@
 			"value": 100,
 			"weaponCategory": "simple",
 			"property": [
-				"F|XPHB",
 				"L|XPHB"
 			],
 			"mastery": [
-				"Bleeder|XPHB",
-				"Nick|XPHB",
-				"Upclose|XPHB"
+				"Nick|XPHB"
 			],
 			"dmg1": "1d4",
 			"dmgType": "S",
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -7461,23 +5611,18 @@
 			"type": "R|XPHB",
 			"rarity": "none",
 			"value": 10,
-			"weight": 0.25,
 			"weaponCategory": "simple",
 			"property": [
-				"A|XPHB",
-				"LD|XPHB"
+				"A|XPHB"
 			],
 			"mastery": [
-				"Daze|XPHB",
-				"Slow|XPHB",
-				"Underdog|XPHB"
+				"Slow|XPHB"
 			],
 			"range": "30/120",
 			"dmg1": "1d4",
 			"dmgType": "B",
 			"weapon": true,
 			"ammoType": "sling bullet|xphb",
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -7559,36 +5704,6 @@
 					"quantity": 20
 				}
 			]
-		},
-		{
-			"name": "Slingshot",
-			"source": "XPHB",
-			"page": 215,
-			"srd52": true,
-			"basicRules2024": true,
-			"edition": "one",
-			"type": "R|XPHB",
-			"rarity": "none",
-			"value": 50,
-			"weight": 1,
-			"weaponCategory": "simple",
-			"property": [
-				"A|XPHB",
-				"LD|XPHB",
-				"2H|XPHB"
-			],
-			"mastery": [
-				"Daze|XPHB",
-				"Trick Shot|XPHB",
-				"Underdog|XPHB"
-			],
-			"range": "20/60",
-			"dmg1": "1d6",
-			"dmgType": "B",
-			"weapon": true,
-			"ammoType": "sling bullet|xphb",
-			"hasFluff": true,
-			"hasFluffImages": true
 		},
 		{
 			"name": "Smith's Tools",
@@ -7700,32 +5815,17 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Sharpen a dull blade ({@dc 10}), or Pry open a door or container ({@dc 20}).",
-								"{@b Repair.} You can restore 10 hit points to a damaged metal object for each hour of work with the appropriate additional resources."
+								"Pry open a door or container ({@dc 20})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"Any Melee weapon (except {@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}, and {@item Whip|XPHB}), Medium armor (except {@item Hide Armor|XPHB|Hide}), Heavy armor, Metal-based Armor Parts, {@item Ball Bearings|XPHB}, {@item Bucket|XPHB}, {@item Caltrops|XPHB}, {@item Chain|XPHB}, {@item Crowbar|XPHB}, {@item Firearm Bullets (10)|XPHB|Firearm Bullets}, {@item Grappling Hook|XPHB}, {@item Iron Pot|XPHB}, {@item Iron Spikes|XPHB}, {@item Sling Bullets (20)|XPHB|Sling Bullets}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Smith's tools may include hammers, tongs, charcoal, rags, and a whetstone."
+								"Any Melee weapon (except {@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}, and {@item Whip|XPHB}), Medium armor (except {@item Hide Armor|XPHB|Hide}), Heavy armor, {@item Ball Bearings|XPHB}, {@item Bucket|XPHB}, {@item Caltrops|XPHB}, {@item Chain|XPHB}, {@item Crowbar|XPHB}, {@item Firearm Bullets (10)|XPHB|Firearm Bullets}, {@item Grappling Hook|XPHB}, {@item Iron Pot|XPHB}, {@item Iron Spikes|XPHB}, {@item Sling Bullets (20)|XPHB|Sling Bullets}"
 							]
 						}
 					]
@@ -7736,25 +5836,11 @@
 			"name": "Songhorn",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Songhorn|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"A recorder, a simple type of flute, usually carved from wood."
 			]
-		},
-		{
-			"name": "Songhorn",
-			"source": "XPHB",
-			"page": 221,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight":1,
-			"value": 50,
-			"hasFluff": true
 		},
 		{
 			"name": "Spear",
@@ -7810,13 +5896,11 @@
 			"value": 100,
 			"weaponCategory": "simple",
 			"property": [
-				"P|XPHB",
 				"T|XPHB",
 				"V|XPHB"
 			],
 			"mastery": [
-				"Lunge|XPHB",
-				"Pin|XPHB"
+				"Sap|XPHB"
 			],
 			"range": "20/60",
 			"dmg1": "1d6",
@@ -7824,30 +5908,12 @@
 			"dmg2": "1d8",
 			"spear": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Spellbook",
-			"source": "XPHB",
-			"page": 229,
-			"srd52": true,
-			"basicRules2024": true,
-			"type": "G",
-			"rarity": "none",
-			"weight": 3,
-			"value": 2500,
-			"entries": [
-				"Essential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells."
-			]
 		},
 		{
 			"name": "Spiked Armor",
 			"source": "SCAG",
 			"page": 121,
-			"reprintedAs": [
-				"Spiked Armor|XPHB"
-			],
 			"type": "MA",
 			"rarity": "unknown",
 			"weight": 45,
@@ -7858,84 +5924,6 @@
 			"entries": [
 				"Spiked armor is a rare type of medium armor made by dwarves. It consists of a leather coat and leggings covered with spikes that are usually made of metal."
 			]
-		},
-		{
-			"name": "Spiked Armor",
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "MA|XPHB",
-			"rarity": "unknown",
-			"weight": 45,
-			"value": 7500,
-			"ac": 14,
-			"armor": true,
-			"stealth": true,
-			"entries": [
-				"{@i Spiked armor is a rare type of medium armor made by dwarves. It consists of a leather coat and leggings covered with spikes that are usually made of metal.}"
-			]
-		},
-		{
-			"name": "Spiked Gauntlets",
-			"group": [
-				"Gloves and Gauntlets"
-			],
-			"source": "XPHB",
-			"page": 219,
-			"edition": "one",
-			"type": "AP|XPHB",
-			"rarity": "none",
-			"weight": 5,
-			"value": 2000,
-			"entries": [
-				"Spiked Gauntlets are metal gauntlets with various sharp and pointed edges. They are always worn as a pair and are worn with any Medium or Heavy metal armor. While wearing this gauntlets, any {@variantrule Unarmed Attack|XPHB} option you utilize that engages your hands, deals 2 Slashing damage on a hit or failed saving throw."
-			]
-		},
-		{
-			"name": "Spiked Net",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "R|XPHB",
-			"rarity": "none",
-			"weight": 6,
-			"value": 1000,
-			"weaponCategory": "martial",
-			"property": [
-				"RST|XPHB",
-				"O|XPHB",
-				"2H|XPHB",
-				"T|XPHB",
-				"S|XPHB"
-			],
-			"mastery": [
-				"Vex|XPHB",
-				"Wing-Wrapped|XPHB"
-			],
-			"dmg1": "1d6",
-			"dmgType": "P",
-			"dmg2": "1d4",
-			"range": "5/20",
-			"net": true,
-			"weapon": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Special: Escaping",
-					"entries": [
-						"In order to escape a Spiked Net, the target has the following options:",
-						{
-							"type": "list",
-							"items": [
-								"The target or a creature within 5 feet of it must take an action to make a {@dc 15} Strength ({@skill Athletics|XPHB}) check, escaping on a success",
-								"Attacking the Net: AC 10; 12 HP; {@variantrule Immunity|XPHB} to Poison, and Psychic damage"
-							]
-						},
-						"When a target escapes from this net, they take half of this weapon's damage ({@damage 1d6/2}), unless they roll a {@variantrule Critical Hit|XPHB|Nat 20}, then they take no damage on that successful escape."
-					]
-				}
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Splint Armor",
@@ -8028,52 +6016,15 @@
 			"value": 500,
 			"weaponCategory": "simple",
 			"property": [
-				"P|XPHB",
-				"V|XPHB"
+				"V"
 			],
 			"mastery": [
-				"Burst|XPHB",
-				"Push|XPHB",
 				"Topple|XPHB"
 			],
 			"dmg1": "1d6",
 			"dmgType": "B",
 			"dmg2": "1d8",
-			"staff": true,
-			"entries": [
-				"{@i This arcane focus is created by etching a quarterstaff-like object with runes and sigils or attaching a focusing crystal to the top.}"
-			]
-		},
-		{
-			"name": "Stiletto",
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"rarity": "none",
-			"weight": 1,
-			"value": 500,
-			"weaponCategory": "martial",
-			"property": [
-				"F|XPHB",
-				"L|XPHB",
-				"SL|XPHB",
-				"T|XPHB"
-			],
-			"mastery": [
-				"Piercer|XPHB",
-				"Vex|XPHB"
-			],
-			"range": "20/60",
-			"dmg1": "1d4",
-			"dmgType": "P",
-			"dmg2": "2",
-			"dagger": true,
-			"weapon": true,
-			"entries": [
-				"{@b {@i Note.}} When this weapon is thrown, it only deals Piercing damage."
-			],
-			"hasFluff": true
+			"staff": true
 		},
 		{
 			"name": "Studded Leather Armor",
@@ -8120,18 +6071,12 @@
 			"value": 4500,
 			"ac": 12,
 			"armor": true,
-			"entries": [
-				"{@i Made from tough but flexible leather, studded leather is reinforced with close-set rivets or studs.}"
-			],
 			"hasFluffImages": true
 		},
 		{
 			"name": "Tantan",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Tantan|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
@@ -8139,99 +6084,17 @@
 			]
 		},
 		{
-			"name": "Tantan",
-			"source": "XPHB",
-			"page": 221,
-			"weight": 0.75,
-			"value": 100,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"hasFluff": true
-		},
-		{
-			"name": "Tattooist's Kit",
-			"source": "AU",
-			"page": 151,
-			"type": "AT|XPHB",
-			"typeAlt": "T2T|AU",
-			"rarity": "none",
-			"weight": 5,
-			"value": 100,
-			"entries": [
-				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
-						{
-							"name": "Ability:",
-							"type": "item",
-							"entries": [
-								"Dexterity"
-							]
-						},
-						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Sleight of Hand|XPHB}"
-							]
-						},
-						{
-							"name": "Utilize:",
-							"type": "item",
-							"entries": [
-								"Sketch a design ({@dc 10}), Ink skin with mundane design ({@dc 15}), or Tattoo magically enhanced design ({@dc 20})"
-							]
-						},
-						{
-							"name": "Tattoo Types:",
-							"type": "item",
-							"entries": [
-								"Mundane design.",
-								"If this kit is upgraded with other components, magically enhanced tattoo designs can be done with this kit."
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Tattooist's Kit may consist of ink palette, clean bowl, medical supplies, manual needled chisel and tattoo hammer, sketchbook, and 20 pack of tattoo needles, either bone or steel. Upgraded components include enhanced ink, {@item Gnomish Tattooing Machine|AU}, an {@item Enchanted Sketchbook|AU}, and {@item Tattoo Needles, Gold|AU|Gold tattoo needles}."
-							]
-						}
-					]
-				}
-			]
-		},
-		{
 			"name": "Thelarr",
 			"alias": [
 				"Whistlecane"
 			],
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Thelarr|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"Also known as a whistlecane, a simple and easy-to-make wind instrument cut from a reed. They are so simple, in fact, that skilled bards frequently make and give them away to children\u2014to the parents' delight or regret."
 			]
-		},
-		{
-			"name": "Thelarr",
-			"alias": [
-				"Whistlecane"
-			],
-			"source": "XPHB",
-			"page": 221,
-			"weight": 0.25,
-			"value": 10,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"hasFluff": true
 		},
 		{
 			"name": "Tinker's Tools",
@@ -8346,32 +6209,17 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill History|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Assemble a Tiny item composed of scrap, which falls apart in 1 minute ({@dc 20}).",
-								"{@b Repair.} You can restore 10 hit points to a damaged object for each hour of work with the appropriate additional resources."
+								"Assemble a Tiny item composed of scrap, which falls apart in 1 minute ({@dc 20})"
 							]
 						},
 						{
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Garrote|XPHB}, {@item Musket|XPHB}, {@item Pistol|XPHB}, {@item Bell|XPHB}, {@item Bullseye Lantern|XPHB}, {@item Flask|XPHB}, {@item Hooded Lantern|XPHB}, {@item Hunting Trap|XPHB}, {@item Lock|XPHB}, {@item Manacles|XPHB}, {@item Mirror|XPHB}, {@item Shovel|XPHB}, {@item Signal Whistle|XPHB}, {@item Tinderbox|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Tinker's tools may include a variety of hand tools, thread, needles, a whetstone, scraps of cloth and leather, and a small pot of glue."
+								"{@item Musket|XPHB}, {@item Pistol|XPHB}, {@item Bell|XPHB}, {@item Bullseye Lantern|XPHB}, {@item Flask|XPHB}, {@item Hooded Lantern|XPHB}, {@item Hunting Trap|XPHB}, {@item Lock|XPHB}, {@item Manacles|XPHB}, {@item Mirror|XPHB}, {@item Shovel|XPHB}, {@item Signal Whistle|XPHB}, {@item Tinderbox|XPHB}"
 							]
 						}
 					]
@@ -8382,25 +6230,11 @@
 			"name": "Tocken",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Tocken|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"A hanging set of carved oval bells, usually played with a pair of light wooden hammers (or open handed). They are most common in underground cultures, where the resonant tones can carry."
 			]
-		},
-		{
-			"name": "Tocken",
-			"source": "XPHB",
-			"page": 221,
-			"type": "INS|XPHB",
-			"weight": 1,
-			"value": 500,
-			"rarity": "none",
-			"edition": "one",
-			"hasFluff": true
 		},
 		{
 			"name": "Trident",
@@ -8444,57 +6278,18 @@
 			"value": 500,
 			"weaponCategory": "martial",
 			"property": [
-				"P|XPHB",
 				"T|XPHB",
 				"V|XPHB"
 			],
 			"mastery": [
-				"Disarm|XPHB",
-				"Lunge|XPHB",
-				"Pin|XPHB"
+				"Topple|XPHB"
 			],
 			"range": "20/60",
 			"dmg1": "1d8",
 			"dmgType": "P",
 			"dmg2": "1d10",
-			"spear": true,
-			"polearm": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Urgrosh",
-			"alias": [
-				"Spear-Axe"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CDwf|XPHB",
-			"rarity": "none",
-			"weight": 12,
-			"value": 5000,
-			"weaponCategory": "specialized",
-			"property": [
-				"D|XPHB",
-				"VH|XPHB",
-				"2H|XPHB"
-			],
-			"mastery": [
-				"Cleave|XPHB",
-				"Topple|XPHB"
-			],
-			"dmg1": "1d8",
-			"dmgType": "S",
-			"dmg2": "1d6 Piercing",
-			"axe": true,
-			"weapon": true,
-			"entries": [
-				"{@i commonly known as a Dwarven Spear-Axe.}"
-			],
-			"hasFluff": true
 		},
 		{
 			"name": "Viol",
@@ -8528,7 +6323,29 @@
 			"type": "INS|XPHB",
 			"rarity": "none",
 			"weight": 1,
-			"value": 3000
+			"value": 3000,
+			"entries": [
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"name": "Ability:",
+							"type": "item",
+							"entries": [
+								"Charisma"
+							]
+						},
+						{
+							"name": "Utilize:",
+							"type": "item",
+							"entries": [
+								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Wand",
@@ -8565,10 +6382,7 @@
 			"scfType": "arcane",
 			"rarity": "none",
 			"weight": 1,
-			"value": 1000,
-			"entries": [
-				"{@i Wands are simple, lightweight arcane focuses, making them quite popular. A wand is typically shorter than the forearm of the user and is convenient to store in a sleeve.}"
-			]
+			"value": 1000
 		},
 		{
 			"name": "War Pick",
@@ -8594,9 +6408,6 @@
 		},
 		{
 			"name": "War Pick",
-			"alias": [
-				"Horseman's Pick"
-			],
 			"source": "XPHB",
 			"page": 215,
 			"srd52": true,
@@ -8608,73 +6419,26 @@
 			"value": 500,
 			"weaponCategory": "martial",
 			"property": [
-				"B|XPHB",
 				"V|XPHB"
 			],
 			"mastery": [
-				"Piercer|XPHB",
 				"Sap|XPHB"
 			],
 			"dmg1": "1d8",
 			"dmgType": "P",
 			"dmg2": "1d10",
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
-		},
-		{
-			"name": "Waraxe",
-			"alias": [
-				"Dwarven Waraxe"
-			],
-			"source": "XPHB",
-			"page": 215,
-			"edition": "one",
-			"type": "M|XPHB",
-			"typeAlt": "CDwf|XPHB",
-			"rarity": "none",
-			"weight": 7,
-			"value": 3000,
-			"weaponCategory": "specialized",
-			"property": [
-				"F|XPHB",
-				"H|XPHB",
-				"V|XPHB"
-			],
-			"mastery": [
-				"Cleave|XPHB",
-				"Graze|XPHB"
-			],
-			"dmg1": "1d10",
-			"dmgType": "S",
-			"dmg2": "1d12",
-			"axe": true,
-			"weapon": true,
-			"hasFluff": true
 		},
 		{
 			"name": "Wargong",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Wargong|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"A metal gong, traditionally made from a shield, particularly the shield of an enemy. Both goblins and dwarves make and play wargongs, their sound echoing through tunnels in the Underdark."
 			]
-		},
-		{
-			"name": "Wargong",
-			"source": "XPHB",
-			"page": 221,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"weight": 6,
-			"value": 1500,
-			"rarity": "none",
-			"hasFluff": true
 		},
 		{
 			"name": "Warhammer",
@@ -8719,20 +6483,16 @@
 			"value": 1500,
 			"weaponCategory": "martial",
 			"property": [
-				"H|XPHB",
 				"V|XPHB"
 			],
 			"mastery": [
-				"Bruiser|XPHB",
-				"Push|XPHB",
-				"Sunder|XPHB"
+				"Push|XPHB"
 			],
 			"dmg1": "1d8",
 			"dmgType": "B",
 			"dmg2": "1d10",
 			"hammer": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -8845,17 +6605,10 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Investigation|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
-								"Mend a tear in clothing ({@dc 10}), Sew a Tiny design ({@dc 10}), or Tailor an outfit ({@dc 15})"
+								"Mend a tear in clothing ({@dc 10}), or sew a Tiny design ({@dc 10})"
 							]
 						},
 						{
@@ -8863,13 +6616,6 @@
 							"type": "item",
 							"entries": [
 								"{@item Padded Armor|XPHB}, {@item Basket|XPHB}, {@item Bedroll|XPHB}, {@item Blanket|XPHB}, {@item Fine Clothes|XPHB}, {@item Net|XPHB}, {@item Robe|XPHB}, {@item Rope|XPHB}, {@item Sack|XPHB}, {@item String|XPHB}, {@item Tent|XPHB}, {@item Traveler's Clothes|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Weaver's tools may include thread, needles, and scraps of cloth. You know how to work a loom, but such equipment is too large to transport."
 							]
 						}
 					]
@@ -8912,20 +6658,15 @@
 			"value": 200,
 			"weaponCategory": "martial",
 			"property": [
-				"L|XPHB",
 				"F|XPHB",
 				"R|XPHB"
 			],
 			"mastery": [
-				"Bleeder|XPHB",
-				"Halt|XPHB",
-				"Topple|XPHB"
+				"Slow|XPHB"
 			],
 			"dmg1": "1d4",
 			"dmgType": "S",
-			"whip": true,
 			"weapon": true,
-			"hasFluff": true,
 			"hasFluffImages": true
 		},
 		{
@@ -9039,13 +6780,6 @@
 							]
 						},
 						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Nature|XPHB}"
-							]
-						},
-						{
 							"name": "Utilize:",
 							"type": "item",
 							"entries": [
@@ -9056,14 +6790,7 @@
 							"name": "Craft:",
 							"type": "item",
 							"entries": [
-								"{@item Bokken|XPHB}, {@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}, Ranged weapons (except {@item Pistol|XPHB}, {@item Musket|XPHB}, and {@item Sling|XPHB}), {@item Arcane Focus|XPHB}, {@item Arrows (20)|XPHB|Arrows} {@i (5 on a short rest, 20 on a long rest)}, {@item Bolts (20)|XPHB|Bolts}, {@item Druidic Focus|XPHB}, {@item Ink Pen|XPHB}, {@item Needles (50)|XPHB|Needles}, {@item Primeval Helm|XPHB}"
-							]
-						},
-						{
-							"name": "Components:",
-							"type": "item",
-							"entries": [
-								"Woodcarver's tools may consist of a knife, a gouge, and a small saw."
+								"{@item Club|XPHB}, {@item Greatclub|XPHB}, {@item Quarterstaff|XPHB}, Ranged weapons (except {@item Pistol|XPHB}, {@item Musket|XPHB}, and {@item Sling|XPHB}), {@item Arcane Focus|XPHB}, {@item Arrows (20)|XPHB|Arrows}, {@item Bolts (20)|XPHB|Bolts}, {@item Druidic Focus|XPHB}, {@item Ink Pen|XPHB}, {@item Needles (50)|XPHB|Needles}"
 							]
 						}
 					]
@@ -9112,21 +6839,25 @@
 			"value": 500,
 			"weaponCategory": "simple",
 			"property": [
-				"P|XPHB",
-				"V|XPHB"
+				"V"
 			],
 			"mastery": [
-				"Burst|XPHB",
-				"Push|XPHB",
 				"Topple|XPHB"
 			],
 			"dmg1": "1d6",
 			"dmgType": "B",
-			"dmg2": "1d8",
-			"staff": true,
-			"entries": [
-				"{@i This arcane focus is created by etching a quarterstaff-like object with runes and sigils, that may have an encased focusing crystal to the top, but does not necessarily need it. It is primarily wood and is oftem not a \"smooth\" staff form, but maintains the curves and notches of a tree branch.}"
-			]
+			"dmg2": "1d8"
+		},
+		{
+			"name": "Yarting",
+			"source": "FRHoF",
+			"page": 132,
+			"type": "INS|XPHB",
+			"rarity": "none",
+			"weight": 2,
+			"value": 4000,
+			"hasFluff": true,
+			"hasFluffImages": true
 		},
 		{
 			"name": "Yarting",
@@ -9140,17 +6871,6 @@
 			"entries": [
 				"A southern instrument from Amn and Calimshan that is a Faerûnian analog to the guitar. Numerous variations have spread across the continent."
 			]
-		},
-		{
-			"name": "Yarting",
-			"source": "FRHoF",
-			"page": 132,
-			"type": "INS|XPHB",
-			"rarity": "none",
-			"weight": 2,
-			"value": 4000,
-			"hasFluff": true,
-			"hasFluffImages": true
 		},
 		{
 			"name": "Yklwa",
@@ -9176,43 +6896,14 @@
 			"name": "Zulkoon",
 			"source": "SCAG",
 			"page": 124,
-			"reprintedAs": [
-				"Zulkoon|XPHB"
-			],
 			"type": "INS",
 			"rarity": "none",
 			"entries": [
 				"A complex pump organ that originated with the zulkirs of Thay, who use it in the casting of their spells. It is considered to have a dramatic, but sinister, sound."
 			]
-		},
-		{
-			"name": "Zulkoon",
-			"source": "XPHB",
-			"page": 124,
-			"edition": "one",
-			"type": "INS|XPHB",
-			"weight": 50,
-			"value": 10000,
-			"rarity": "none",
-			"hasFluff": true
 		}
 	],
 	"itemProperty": [
-		{
-			"abbreviation": "2F",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Two Forms",
-					"entries": [
-						"This weapon can change its form. A weapon with two forms may not have all of its listed weapon properties, or mastery properties, all the time. See the weapon's specific details for confirmation on which weapon properties are related to which form. Most commonly, a weapon with two forms can be separated from one weapon into two. Splitting a weapon takes a {@action Free Object Interaction|XPHB} while rejoining them takes a {@variantrule Bonus Action|XPHB}. If a two-formed weapon does not follow this general rule, it will be specified with its paired properties."
-					]
-				}
-			]
-		},
 		{
 			"abbreviation": "2H",
 			"source": "PHB",
@@ -9260,8 +6951,8 @@
 					"type": "entries",
 					"name": "Ammunition",
 					"entries": [
-						"You can use a weapon that has the Ammunition property to make a ranged attack if you have ammunition to fire from it, expending one piece of ammunition with each attack. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.",
-						"If you use a weapon that has the ammunition property to make a melee attack that is not a Melee Weapon, you treat the weapon as an improvised weapon. A sling must be loaded to deal any damage when used in this way."
+						"You can use a weapon that has the ammunition property to make a ranged attack only if you have ammunition to fire from the weapon. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a quiver, case, or other container is part of the attack. Loading a one-handed weapon requires a free hand. At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.",
+						"If you use a weapon that has the ammunition property to make a melee attack, you treat the weapon as an improvised weapon. A sling must be loaded to deal any damage when used in this way."
 					]
 				}
 			]
@@ -9277,26 +6968,7 @@
 					"type": "entries",
 					"name": "Ammunition",
 					"entries": [
-						"A weapon with the Ammunition property requires the specified ammunition list, to be available in order to make a Ranged {@variantrule Weapon Attack|XPHB}. Additionally, this weapon can fire that ammunition within its listed normal range, and even to its long-distance range. Making an attack within this weapon's long-distance range is made with {@variantrule Disadvantage|XPHB}. This weapon cannot target a creature beyond its long-distance range.",
-						"You expend one piece of ammunition with each attack, drawing the ammunition from its containiner with each attack. A one-handed weapon with this property still requires a free-hand to load it. At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.",
-						"Melee attacks makes this weapon an improvised weapon. A sling must be loaded to deal any damage when used in this way."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "ACT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Armored Tattoo",
-					"entries": [
-						"This tattoo grants you with an increased Natural Armor AC, however, you cannot wear any armor in order to benefit from this. You can only have one Armored Tattoo, however, you can add on to it, in order to increase its AC benefit to the next tier without having to get a whole new one.",
-						"This tattoo is considered a Light, Medium, or Heavy Armor, even though it is a tattoo. This is done to allow for the AC formula to be listed properly. You do not need {@variantrule Armor Training|XPHB} to get this tattoo. Additionally, the lack of Armor Training with this tattoo will not cause {@variantrule Disadvantage|XPHB} on spellcasting and other actions.",
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
+						"You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon's range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost."
 					]
 				}
 			]
@@ -9336,53 +7008,6 @@
 			]
 		},
 		{
-			"abbreviation": "AP",
-			"source": "XDMG",
-			"page": 217,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Ammo Provided",
-					"entries": [
-						"If a magic weapon has this property, it means that the weapon will produce its own ammunition, without needing any piece loaded in. It will usually maintain its range from its base item, or will list its range within the item's description."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "AT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Absorbing Tattoo",
-					"entries": [
-						"This magical tattoo does not require Attunement, however, it is required to gain access to its added benefit.",
-						"Regardless of Attunement Status, you can have a maximum of 3 Absorbing Tattoos. If a 4th one is attempted, you will either lose access to the benefits of the oldest Absorbing Tattoo you have or gain no benefits from the newest one.",
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "B",
-			"source": "XPHB",
-			"page": 213,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Bludgeon",
-					"entries": [
-						"Bludgeon weapons are weapon that have either, Piercing or Slashing, listed as its primary damage type, but can also do Bludgeoning damage, without being a Double weapon. When you make an attack with this weapon, you can choose between its listed damage type or Bludgeoning damage, using the list damage die size."
-					]
-				}
-			]
-		},
-		{
 			"abbreviation": "BF",
 			"source": "DMG",
 			"page": 267,
@@ -9416,156 +7041,6 @@
 			]
 		},
 		{
-			"abbreviation": "BT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Branded Tattoo",
-					"entries": [
-						"You can only have one Branded Tattoo. Any attempts to gain a second one will not provide any benefits without the destruction of the first one.",
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "C",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Concealable",
-					"entries": [
-						"This weapon can be easily hidden from sight. You have {@variantrule Advantage|XPHB} on Dexterity ({@skill Sleight of Hand|XPHB}) checks made to conceal/hide this weapon."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "CT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Class Tattoo",
-					"entries": [
-						"These are magical tattoos often used to mark those of a particular station. While they are typically used to announce that role to others without verbal interactions, they do provide the individual with benefits relating to the specified class.",
-						"These tattoos do not require {@variantrule Attunement|XPHB} so long as it is your class. You can only have one without Attunement, plus one additional Class Tattoo with Attunement. Any additional Class Tattoos added will not provide any benefit, even if you were to attempt to attune to it.",
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "D",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}} ({{item.dmg2}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Double",
-					"entries": [
-						"A Double weapon has two points of attack on a singular weapon. It is often a weapon with a melee weapon that can attack from either end of a long haft, hilt, or pole. When you take the Attack action, regardless of it hits or not, you can immediately use your {@variantrule Bonus Action|XPHB} to make an Attack roll targeting a different creature within the weapon's range, using the weapon's other attack side. This attack's damage value is in parentheses, appearing next to this property.",
-						"If a Double weapon can make a ranged attack, the item will list a special note, in order to determine what damage is ranged and which one is for melee."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "EMT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Elemental Tattoo",
-					"entries": [
-						"These tattoos requires the use of its related {@item Elemental Inks|AU|Elemental Ink Type}. Once you have an Elemental Tattoo, even without attunement, you are bound to that primary Element type {@i (air, earth, fire, or water)} and its two para-elements. If your first Elemental Tattoo relates to one of the para-elements, your next Elemental Tattoo is limited to one of its primary elements or a para-element that shares a primary element. Use the Table below for those relations, linking the related {@item Elemental Inks|AU|Elemental Ink}.",
-						{
-							"type": "table",
-							"caption": "Primary Elements and their related Para-Elements",
-							"colLabels": [
-								"Primary",
-								"Para-1",
-								"Para-2"
-							],
-							"colStyles": [
-								"col-4 text-center",
-								"col-4 text-center",
-								"col-4 text-center"
-							],
-							"rows": [
-								[
-									"{@item Elemental Ink, Air|AU|Air}",
-									"{@item Elemental Ink, Ash|AU|Ash}",
-									"{@item Elemental Ink, Ice|AU|Ice}"
-								],
-								[
-									"{@item Elemental Ink, Earth|AU|Earth}",
-									"{@item Elemental Ink, Magma|AU|Magma}",
-									"{@item Elemental Ink, Ooze|AU|Ooze}"
-								],
-								[
-									"{@item Elemental Ink, Fire|AU|Fire}",
-									"{@item Elemental Ink, Ash|AU|Ash}",
-									"{@item Elemental Ink, Magma|AU|Magma}"
-								],
-								[
-									"{@item Elemental Ink, Water|AU|Water}",
-									"{@item Elemental Ink, Ice|AU|Ice}",
-									"{@item Elemental Ink, Ooze|AU|Ooze}"
-								]
-							]
-						},
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "EsT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Enspelled Tattoo",
-					"entries": [
-						"This magical tattoo does not require Attunement, however, it is required if you want to increase your uses of its benefit and/or use your preferred Ability Modifier {@i (between Intelligence, Wisdom, and Charisma)} for its Spell Save DC and Spell Attack Bonus.",
-						"Regardless of Attunement Status, you can have a maximum of 3 Enspelled Tattoos. If a 4th one is attempted, you will either lose access to the benefits of the oldest Enspelled Tattoo you have or gain no benefits from the newest one.",
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "ET2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Enchanted Tattoo",
-					"entries": [
-						"This magical tattoo may not require Attunement. This magical tattoo is based purely on the enhancing the effects of the Enchanted Ink itself. If the Enhancement increases the rarity to Rare or higher, Attunement may be required.",
-						"There is no limit to the amount of Common Enchanted Tattoos one may have, due to there being no additional enhancements included. Regarding Uncommon and higher rarity Enchanted Tattoos, it is dependent on cost, resources, world, DM, and effects.",
-						"{@i Attuning to a magical tattoo must take place during the tattooing process. If you choose not to attune during that time, you will not be able to attune to it later.}"
-					]
-				}
-			]
-		},
-		{
 			"abbreviation": "Evo",
 			"source": "AU",
 			"page": 0,
@@ -9593,7 +7068,7 @@
 					"type": "entries",
 					"name": "Finesse",
 					"entries": [
-						"When making an attack with a Finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls."
+						"When making an attack with a finesse weapon, you use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls."
 					]
 				}
 			]
@@ -9609,39 +7084,7 @@
 					"type": "entries",
 					"name": "Finesse",
 					"entries": [
-						"A Finesse weapon is a melee weapon that lets you choose between using your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "FL",
-			"source": "XPHB",
-			"page": 213,
-			"basicRules2024": true,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Flourish",
-					"entries": [
-						"While you wield this weapon, you gain a +1 bonus to your {@variantrule Armor Class|XPHB} while not in motion. If you are targeted with a {@variantrule Weapon Attack|XPHB} and it hits, you can use your {@variantrule Reaction|XPHB} to take only half damage."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "GP",
-			"source": "XPHB",
-			"page": 213,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Grappling",
-					"entries": [
-						"A Grappling weapon is a weapon that may, or may not, deal damage. It will, however, deal the {@condition Grappled|XPHB} condition when the target fails a Dexterity {@variantrule Saving Throw|XPHB}. If this weapon has a damage listed, then the damage is dealt only if your attack roll hits but the target succeeds on its Dexterity {@variantrule Saving Throw|XPHB}. If the weapon has no damage listed, then you skip the attack roll. The DC for this weapon is {@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} plus your Strength or Dexterity modifier (your choice). Huge and larger creatures, and formless creatures, automatically succeed on the save, unless specified.",
-						"At the DM's discretion, you and/or the DM may determine how the {@condition Grappled|XPHB} condition varies or changes based on where this weapon grapples the target, such as whether or not the grappled target actually loses their movement speed. Once you attack with this weapon, you can only attack with it again when the target is freed. See the item's specific details for this information."
+						"When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls."
 					]
 				}
 			]
@@ -9675,7 +7118,7 @@
 					"type": "entries",
 					"name": "Heavy",
 					"entries": [
-						"A Heavy weapon is a weapon that requires a minimum ability score. You have {@variantrule Disadvantage|XPHB} on attack rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your Dexterity score isn't at least 13."
+						"You have {@variantrule Disadvantage|XPHB} on attack rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your Dexterity score isn't at least 13."
 					]
 				}
 			]
@@ -9709,7 +7152,7 @@
 					"type": "entries",
 					"name": "Light",
 					"entries": [
-						"Light Weapons are small and easy to handle in either your main-hand or your off-hand, making it ideal for wielding with another weapon and engaging in {@action Two-Weapon Fighting|XPHB}. You can also make attacks with these weapons while you are {@condition Prone|XPHB}, ignoring {@variantrule Disadvantage|XPHB}, so long as you are proficient with the weapon."
+						"When you take the {@action Attack|XPHB} action on your turn and attack with a Light weapon, you can make one extra attack as a {@variantrule Bonus Action|XPHB} later on the same turn. That extra attack must be made with a different Light weapon, and you don't add your ability modifier to the extra attack's damage unless that modifier is negative. For example, you can attack with a {@item Shortsword|XPHB} in one hand and a {@item Dagger|XPHB} in the other using the {@action Attack|XPHB} action and a {@variantrule Bonus Action|XPHB}, but you don't add your Strength or Dexterity modifier to the damage roll of the {@variantrule Bonus Action|XPHB} unless that modifier is negative."
 					]
 				}
 			]
@@ -9743,69 +7186,7 @@
 					"type": "entries",
 					"name": "Loading",
 					"entries": [
-						"A Loading weapon is a Ranged weapon that requires you to load ammunition before you make an attack roll. You can fire only one piece of ammunition from a Loading weapon when you use an {@variantrule Action|XPHB}, a {@variantrule Bonus Action|XPHB}, or a {@variantrule Reaction|XPHB} to fire it, regardless of the number of attacks you can normally make. Loading ammunition uses your {@variantrule Bonus Action|XPHB}."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "MD",
-			"source": "XPHB",
-			"page": 215,
-			"basicRules2024": true,
-			"template": "{{prop_name}} ({{item.reload}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Multi-Draw",
-					"entries": [
-						"A Multi-Draw weapon is a Thrown weapon that is sleak and thin, allowing for multiple weapons of its type to be drawn at once as part of your {@action Attack|XPHB} action. That amount is listed in parentheses next to this property name. For a typical ranged attack, you will still throw one item at a time, making an attack roll for each one."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "O",
-			"source": "XPHB",
-			"page": 215,
-			"template": "{{prop_name}} ({{item.dmg2}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Ongoing",
-					"entries": [
-						"An Ongoing weapon is a weapon that deals damage at the start of the target's turn, so long as they are still contained by the weapon or embedded with it. The damage value will be listed in parentheses next to this property. Most Ongoing weapons are {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} weapons, but not always."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "P",
-			"source": "XPHB",
-			"page": 214,
-			"basicRules2024": true,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Polearm",
-					"entries": [
-						"A Polearm weapon is typically a weapon with a long shaft that may or may not have a blade at the end of one side. The purpose of this property is to label which weapons are benefitted by the {@feat Polearm Master|XPHB} feat."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "PHT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Placeholder Tattoo",
-					"entries": [
-						"A Placeholder Tattoo is a narrative tool. It can be used as an actual magical tattoo with the use of any enchanted ink that makes sense or an arcane mark that just appears. This mark or tattoo represents a feature that you have gained access to as part of your class, feat, etc. Meaning, this item does not grant any benefits that you don't already have access to. Upon your DM's approval, this tattoo can be used as a narrative tool for the feature it is representing."
+						"You can fire only one piece of ammunition from a Loading weapon when you use an action, a {@variantrule Bonus Action|XPHB}, or a {@variantrule Reaction|XPHB} to fire it, regardless of the number of attacks you can normally make."
 					]
 				}
 			]
@@ -9839,7 +7220,7 @@
 					"type": "entries",
 					"name": "Reach",
 					"entries": [
-						"A Reach weapon is a melee weapon that adds 5 feet to your reach when you attack with it. This reach is also used for your {@action Opportunity Attack|XPHB|Opportunity Attacks} with it."
+						"A Reach weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for {@action Opportunity Attack|XPHB|Opportunity Attacks} with it."
 					]
 				}
 			]
@@ -9872,22 +7253,7 @@
 					"type": "entries",
 					"name": "Reload",
 					"entries": [
-						"You can make a limited number of shots with a Reload weapon. You must then reload the weapon as an action or a Bonus Action."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "RST",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Restraining",
-					"entries": [
-						"A Restraining weapon is a weapon that may, or may not, deal damage. It will, however, deal the {@condition Restrained|XPHB} condition when the target fails a Dexterity {@variantrule Saving Throw|XPHB}. The DC for this weapon is {@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} plus your Strength or Dexterity modifier (your choice). If this weapon deals damage, it will only deal damage on a failed save, unless it also has the {@itemProperty O|XPHB|Ongoing} property. Huge and larger creatures, and formless creatures, automatically succeed on the save, unless specified. Once you attack with this weapon, you can only attack with it again when the target is freed. See the item's specific details for this information."
+						"You can make a limited number of shots with a Reload weapon. You must then reload the weapon as an action or a {@variantrule Bonus Action|XPHB}."
 					]
 				}
 			]
@@ -9896,65 +7262,8 @@
 			"name": "special",
 			"abbreviation": "S",
 			"source": "PHB",
-			"reprintedAs": [
-				"S|XPHB"
-			],
 			"page": 147,
 			"template": "{{prop_name_lower}}"
-		},
-		{
-			"name": "special",
-			"abbreviation": "S",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}}"
-		},
-		{
-			"abbreviation": "SB",
-			"source": "XPHB",
-			"page": 215,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Strongbow",
-					"entries": [
-						"This ranged weapon uses Strength as its Attack and Damage ability, instead of Dexterity. If you choose to use Dexterity at the weapon's ability, then you will make the attack with {@variantrule Disadvantage|XPHB}, dealing half the die size in damage."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "SL",
-			"source": "XPHB",
-			"page": 215,
-			"template": "{{prop_name}} ({{item.dmg2}})",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Slashing",
-					"entries": [
-						"This Piercing weapon can also deal Slashing damage. On a hit, this weapon deals Slashing damage equal to the amount listed in parentheses next to this property."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "ST",
-			"source": "XPHB",
-			"page": 215,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Strangulation",
-					"entries": [
-						"A Strangulation weapon is a {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} weapon that chokes the target, as long as you maintain the attack. The target does not need to have the {@status Surprised|XPHB} condition in order for this weapon to work properly, however, they cannot be aware of your intent to strangle, or risk anticipated preparation. If this property is on a {@itemProperty GP|XPHB|Grappling} weapon, the target has {@variantrule Disadvantage|XPHB} on attack rolls against you while grappled by the weapon.",
-						"The first time the target fails its {@variantrule Saving Throw|XPHB} against the {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} and it fails use its next turn to successfully escape, it gains 1 round of {@hazard Suffocation|XPHB}, with each subsequent round counted at the end of your turn, as long as you use your {@variantrule Action|XPHB} to maintain your attack. When you maintain your attack, you can also apply its mastery property, if applicable.",
-						"A creature that suffers a number of consecutive rounds of suffocation equal to its Constitution modifier + 1 (minimum of 2 rounds), drops to 0 {@variantrule Hit Points|XPHB} and is dying. It can't regain {@variantrule Hit Points|XPHB} or be {@variantrule Stable|XPHB|Stabilized} until it can breathe again."
-					]
-				}
-			]
 		},
 		{
 			"abbreviation": "T",
@@ -9985,38 +7294,7 @@
 					"type": "entries",
 					"name": "Thrown",
 					"entries": [
-						"A Thrown weapon is a melee or ranged weapon that you throw in order to make a ranged attack. The range of this weapon, listed next to this property, describes its normal range, followed by its long-distance range. Making an attack within this weapon's long-distance range is made with disadvantage. This weapon cannot target a creature beyond its long-distance range. You can draw that weapon as part of the attack, however you must retrieve it before you can attack with it again. If you throw a melee weapon, you use your melee Ability modifier for your attack and damage rolls."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "TP",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}} ({{item.range}}\u00A0ft.)",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Thrown (Partial)",
-					"entries": [
-						"A Thrown (Partial) weapon is a {@itemProperty T|XPHB|Thrown} weapon that is attached to a chain, rope, or other similar material that remains in your hand. All Thrown (Partial) weapons are considered {@itemProperty V|XPHB|Versatile}, in the idea that you can wield it one-handed or with two, however you do not gain the damage change benefit. If this is a Melee weapon, and you want to make a Melee {@variantrule Weapon Attack|XPHB}, you must wield it as a {@itemProperty 2H|XPHB|Two-Handed}, unless it has the {@itemProperty L|XPHB|Light} property.",
-						"When you attack with a Thrown (Partial) weapon and it hits a creature, the weapon is lodged within or entangled around the target. If this weapon deals damage only, you can use a {@variantrule Bonus Action|XPHB} or a {@action Free Object Interaction|XPHB|Free Action} to dislodge {@i (\"yank\")} and retrieve this weapon (your choice). If the weapon is a {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} weapon, it does not gain this benefit."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "UA",
-			"source": "XPHB",
-			"page": 214,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "\"Unarmed\"",
-					"entries": [
-						"An \"Unarmed\" weapon is typically a weapon that is worn, yet still requires you to grip part of the weapon itself. You can wield this weapon and use any {@variantrule Unarmed Attack|XPHB} option, unless specified. Making an {@action Attack|XPHB|Unarmed Strike Attack} while wielding this weapon uses the weapon's damage instead of the normal {@action Attack|XPHB|Unarmed Strike damage}."
+						"If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon."
 					]
 				}
 			]
@@ -10050,23 +7328,7 @@
 					"type": "entries",
 					"name": "Versatile",
 					"entries": [
-						"A Versatile weapon is a melee weapon that can be used with one or two hands. A damage value in parentheses appears with the property is the damage used when making a melee attack with two hands."
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "VH",
-			"source": "XPHB",
-			"page": 213,
-			"basicRules2024": true,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Very Heavy",
-					"entries": [
-						"You have {@variantrule Disadvantage|XPHB} on attack rolls with a Very Heavy weapon if your attack ability score isn't at least a 15."
+						"A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack."
 					]
 				}
 			]
@@ -10083,22 +7345,6 @@
 					"page": 200,
 					"entries": [
 						"{@note This item is a Vestige of Divergence, see {@book Vestiges of Divergence|EGW|7|Vestiges of Divergence} for more information.}"
-					]
-				}
-			]
-		},
-		{
-			"abbreviation": "VT2",
-			"source": "AU",
-			"page": 151,
-			"template": "{{prop_name}}",
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Variant Spell Tattoo",
-					"entries": [
-						"This magical tattoo property is a secondary property, as it can apply to any magical tattoo, even if it already has a property type, excluding {@itemProperty EsT2|AU|Enspelled Tattoo}. This is because the purpose of this property is to notate the differences between these tattoos that grant some form of spellcasting and the {@itemProperty EsT2|AU|Enspelled Tattoos}, which also grants some form of spellcasting. The difference between the two is that {@itemProperty EsT2|AU|Enspelled Tattoos} do not change the use of the spell itself, operating closer to that of a Spell Scroll with daily charges instead of being consumed. These tattoos will either alter the spell itself or has a spell as a secondary part of its benefits, instead of its main purpose of the tattoo.",
-						"Regarding the max tattoo count for these spells, follow the guidelines for the other tattoo property attacted to this specific tattoo for those guidelines as those take priority."
 					]
 				}
 			]
@@ -10241,38 +7487,6 @@
 			}
 		},
 		{
-			"name": "Armor Parts",
-			"abbreviation": "AP",
-			"source": "XPHB",
-			"page": 219,
-			"basicRules2024": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Armor Parts",
-					"entries": [
-						"Armor Parts are individual mundane portions, or parts, of an armor that are sold separately for the purpose of repair, replacement, and/or custom enhancements."
-					]
-				}
-			]
-		},
-		{
-			"name": "Armor Parts (Specialized)",
-			"abbreviation": "APS",
-			"source": "XPHB",
-			"page": 219,
-			"basicRules2024": true,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Armor Parts (Specialized)",
-					"entries": [
-						"Specialized Armor Parts are mundane Armor Parts that are equivalent to an Uncommon to Rare rarity."
-					]
-				}
-			]
-		},
-		{
 			"name": "Artisan's Tools",
 			"abbreviation": "AT",
 			"source": "PHB",
@@ -10301,98 +7515,8 @@
 					"type": "entries",
 					"name": "Artisan's Tool",
 					"entries": [
-						"Artisan's Tools are each focused on crafting items and pursuing a trade. Each Artisan's Tool lists its primary ability, commonly used skills, uses, crafts, and its components, which you are not limited to, at the discretion of the DM.",
-						"Each type of Artisan's Tools tools requires a separate proficiency. If you have proficiency with a tool, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cultural (Beastfolk)",
-			"abbreviation": "CBsf",
-			"source": "XPHB",
-			"page": 214,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Specialized Cultural Weapon",
-					"entries": [
-						"A Cultural Weapon is a Specialized Weapon that is less uncommon within a specified group of people. While individuals outside of the specified culture can be seen utilizing this weapon, it is extremely rare. These weapons are significant to any number of Beastfolk communities."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cultural (Dwarven)",
-			"abbreviation": "CDwf",
-			"source": "XPHB",
-			"page": 214,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Specialized Cultural Weapon",
-					"entries": [
-						"A Cultural Weapon is a Specialized Weapon that is less uncommon within a specified group of people. While individuals outside of the specified culture can be seen utilizing this weapon, it is extremely rare. These weapons are significant to the Dwarven community."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cultural (Elven)",
-			"abbreviation": "CElf",
-			"source": "XPHB",
-			"page": 214,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Specialized Cultural Weapon",
-					"entries": [
-						"A Cultural Weapon is a Specialized Weapon that is less uncommon within a specified group of people. While individuals outside of the specified culture can be seen utilizing this weapon, it is extremely rare. These weapons are significant to the Elven community."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cultural (Monks)",
-			"abbreviation": "CMnk",
-			"source": "XPHB",
-			"page": 214,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Specialized Cultural Weapon",
-					"entries": [
-						"A Cultural Weapon is a Specialized Weapon that is less uncommon within a specified group of people. While individuals outside of the specified culture can be seen utilizing this weapon, it is extremely rare. These weapons are significant to the Monk class."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cultural (Orcish)",
-			"abbreviation": "COrc",
-			"source": "XPHB",
-			"page": 214,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Specialized Cultural Weapon",
-					"entries": [
-						"A Cultural Weapon is a Specialized Weapon that is less uncommon within a specified group of people. While individuals outside of the specified culture can be seen utilizing this weapon, it is extremely rare. These weapons are significant to the Orc and some Goblinoid communities, such as the Bugbears and Hobgoblins."
-					]
-				}
-			]
-		},
-		{
-			"name": "Cultural (Smallfolk)",
-			"abbreviation": "CSmf",
-			"source": "XPHB",
-			"page": 214,
-			"entries": [
-				{
-					"type": "entries",
-					"name": "Specialized Cultural Weapon",
-					"entries": [
-						"A Cultural Weapon is a Specialized Weapon that is less uncommon within a specified group of people. While individuals outside of the specified culture can be seen utilizing this weapon, it is extremely rare. These weapons are significant to the various Smallfolk communities, such as Gnomes and Halflings."
+						"Artisan's Tools are each focused on crafting items and pursuing a trade. Each type of Artisan's Tools tools requires a separate proficiency.",
+						"If you have proficiency with a tool, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
 					]
 				}
 			]
@@ -10470,38 +7594,10 @@
 			"basicRules2024": true,
 			"entries": [
 				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
-						{
-							"name": "Ability:",
-							"type": "item",
-							"entries": [
-								"Wisdom"
-							]
-						},
-						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Insight|XPHB}, {@skill Sleight of Hand|XPHB}"
-							]
-						},
-						{
-							"name": "Utilize:",
-							"type": "item",
-							"entries": [
-								"Discern whether someone is cheating ({@dc 10}), or win the game ({@dc 20})"
-							]
-						}
-					]
-				},
-				{
 					"type": "entries",
 					"name": "Tool (Gaming Set)",
 					"entries": [
-						"Gaming Sets are each focused on social interactions through play with others. Each Gaming Set lists its primary ability, commonly used skills, and uses, which you are not limited to, at the discretion of the DM.",
-						"Each type of gaming set requires a separate proficiency. If you have proficiency with a specific gaming set, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses that specific gaming set. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
+						"If you have proficiency with a tool, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
 					]
 				}
 			]
@@ -10560,39 +7656,10 @@
 			"basicRules2024": true,
 			"entries": [
 				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
-						{
-							"name": "Ability:",
-							"type": "item",
-							"entries": [
-								"Charisma"
-							]
-						},
-						{
-							"name": "Skills:",
-							"type": "item",
-							"entries": [
-								"{@skill Performance|XPHB}, {@skill Sleight of Hand|XPHB}"
-							]
-						},
-						{
-							"name": "Utilize:",
-							"type": "item",
-							"entries": [
-								"Play a known tune ({@dc 10}), or improvise a song ({@dc 15})"
-							]
-						}
-					]
-				},
-				{
 					"type": "entries",
 					"name": "Tool (Musical Instrument)",
 					"entries": [
-						"Musical Instruments are each different types of instruments to play and perform with. Each Musical Instrument lists its primary ability, commonly used skills, and uses, which you are not limited to, at the discretion of the DM.",
-						"Each type of musical instrument requires a separate proficiency. If you have proficiency with a specific musical instrument, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses that specific instrument. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too.",
-						"Bards can use this musical instrument as a {@variantrule Spellcasting Focus|XPHB}."
+						"If you have proficiency with a tool, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
 					]
 				}
 			]
@@ -10712,7 +7779,16 @@
 			"abbreviation": "R",
 			"source": "XPHB",
 			"page": 214,
-			"basicRules2024": true
+			"basicRules2024": true,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Range",
+					"entries": [
+						"A Range weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second is the weapon's long range. When attacking a target beyond normal range, you have {@variantrule Disadvantage|XPHB} on the attack roll. You can't attack a target beyond the long range."
+					]
+				}
+			]
 		},
 		{
 			"name": "Rod",
@@ -10911,7 +7987,7 @@
 					"type": "entries",
 					"name": "Tool",
 					"entries": [
-						"Each Tool lists its primary ability, commonly used skills, uses, crafts, and its components, which you are not limited to, at the discretion of the DM. If you have proficiency with a specific tool, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses that tool. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
+						"If you have proficiency with a tool, add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have {@variantrule Advantage|XPHB} on the check too."
 					]
 				}
 			]
@@ -10980,12 +8056,6 @@
 					]
 				}
 			]
-		},
-		{
-			"name": "Tattoo Tools",
-			"abbreviation": "T2T",
-			"source": "AU",
-			"page": 151
 		},
 		{
 			"name": "Vehicle (Land)",
@@ -11133,47 +8203,6 @@
 	"itemEntry": [
 		{
 			"name": "Absorbing Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				"You have {@variantrule Resistance|XPHB} to {{item.resist}} damage, regardless of {@variantrule Attunement|XPHB} status.",
-				{
-					"type": "entries",
-					"name": "Attunement Required Benefit",
-					"entries": [
-						"You gain the following benefit only if you Attune to this tattoo at the time of the tattooing process.",
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"name": "Damage Absorption: Once per Dawn",
-									"entry": "When you take {{item.resist}} damage, you can use your {@variantrule Reaction|XPHB} to gain {@variantrule Immunity|XPHB} against that instance of the damage, and then immediately regain {@variantrule Hit Points|XPHB} equal to at least half that that damage amount up to all of that damage amount. If you choose to not to absorb all of the {{item.resist}} damage as HP, you can deal bonus {{item.resist}} damage equal to the remainding amount on your next {@action Attack|XPHB} roll that hits. Once this reaction is used, it can't be used again until the next dawn."
-								}
-							]
-						}
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Planning and Creating this Tattoo",
-					"entries": [
-						"Below is a list of Recommendations and Requirements for creating and planning this tattoo.",
-						{
-							"type": "list",
-							"items": [
-								"{@b Placement Recommendations:} Anywhere on self",
-								"{@b Required Ink:} {{item.detail2}}",
-								"{@b Recommended Iconography and/or Size:} {{item.detail1}} of Medium and larger size",
-								"{@b Required Visibility:} No"
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"name": "Absorbing Tattoo",
 			"source": "TCE",
 			"entriesTemplate": [
 				"Produced by a special needle, this magic tattoo features designs that emphasize one color ({{item.detail1}}).",
@@ -11194,10 +8223,9 @@
 				},
 				{
 					"type": "entries",
-					"name": "Damage Absorption: Once per Dawn",
+					"name": "Damage Absorption",
 					"entries": [
-						"When you take {{item.resist}} damage, you can use your reaction to gain immunity against that instance of the damage, and you regain a number of hit points equal to half the damage you would have taken.",
-						"Once this reaction is used, it can't be used again until the next dawn."
+						"When you take {{item.resist}} damage, you can use your reaction to gain immunity against that instance of the damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can't be used again until the next dawn."
 					]
 				}
 			]
@@ -11217,75 +8245,6 @@
 			]
 		},
 		{
-			"name": "Armored Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				{
-					"type": "entries",
-					"name": "Unarmored Protection",
-					"entries": [
-						"When you are not wearing any armor, your {@variantrule Armor Class|XPHB} is {{item.detail1}}. You can use a {@item Shield|XPHB} and still maintain this benefit.",
-						{
-							"type": "list",
-							"name": "Complications",
-							"style": "list-hang-notitle",
-							"items": [
-								{
-									"type": "item",
-									"name": "Innate Natural Armor",
-									"entry": "If you have a lineage-related feature that provides Natural Armor, you may not gain any benefits from this tattoo. In order to do so, you will need {@variantrule Armor Training|XPHB} in any one type of armor and follow the rules in your Natural Armor feature about its use with worn Armor."
-								},
-								{
-									"type": "item",
-									"name": "Unarmored Defense",
-									"entry": "If you have an Unarmored Defense feature, you may not gain any benefits from this tattoo. In order to do so, you will need {@variantrule Armor Training|XPHB} in any one type of armor in order to gain this tattoos benefit without losing your Unarmored Defense. If this tattoo grants the ability to add your Dexterity Modifier, then you can use this tattoo by adding your second Ability Modifier from the feature to this tattoo's AC for your tatted {@variantrule Armor Class|XPHB}. If Dexterity is not added to this tattoo's AC formula, then you cannot add anything else to it as well."
-								}
-							]
-						}
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Planning and Creating this Tattoo",
-					"entries": [
-						"Below is a list of Recommendations and Requirements for creating and planning this tattoo.",
-						{
-							"type": "list",
-							"items": [
-								"{@b Placement Recommendations:} Chest, Stomach, Back, Both Upperarms plus Shoulders, maybe legs, overall wherever armor typically covers.",
-								"{@b Required Ink:} {{item.detail2}}",
-								"{@b Recommended Iconography and/or Size:} Armor, Chain, rock solid, etc., often representing the armor type that the tattoo is meant to represent, in a Medium or larger size tattoo.",
-								"{@b Required Visibility:} No, as long as not covered by actual armor."
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"name": "Branded Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				"If you have a lineage, a specific creature type, or a Warlock Patron with ties to {{item.detail1}} or obtain this specific branded tattoo while in {{item.detail1}}, {@variantrule Attunement|XPHB} is not required for you to gain access to the benefits of this tattoo.",
-				{
-					"type": "entries",
-					"name": "Planning and Creating this Tattoo",
-					"entries": [
-						"Below is a list of Recommendations and Requirements for creating and planning this tattoo.",
-						{
-							"type": "list",
-							"items": [
-								"{@b Placement Recommendations:} Anywhere on self",
-								"{@b Required Ink:} {{item.detail2}}",
-								"{@b Recommended Iconography and/or Size:} Relating to Plane of Medium and larger size",
-								"{@b Required Visibility:} No"
-							]
-						}
-					]
-				}
-			]
-		},
-		{
 			"name": "Chromatic Rose",
 			"source": "WBtW",
 			"entriesTemplate": [
@@ -11300,115 +8259,7 @@
 			"entriesTemplate": [
 				"Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.",
 				"While wearing this armor, you gain a +1 bonus to {@variantrule Armor Class|XPHB}, you have {@variantrule Advantage|XPHB} on saving throws against the breath weapons of Dragons, and you have {@variantrule Resistance|XPHB} to {{getFullImmRes item.resist}} damage.",
-				{
-					"type": "entries",
-					"name": "Dragon Sense: Once per Dawn",
-					"entries": [
-						"Additionally, you can focus your senses as a {@action Magic|XPHB} action to discern the distance and direction to the closest {{item.detail1}} dragon within 30 miles of yourself. This action can't be used again until the next dawn."
-					]
-				}
-			]
-		},
-		{
-			"name": "Elemental Ink",
-			"source": "AU",
-			"entriesTemplate": [
-				{
-					"type": "entries",
-					"name": "Elemental Tattoo Ink",
-					"entries": [
-						"{@item Elemental Inks|AU} are a subgroup of {@item Enchanted Inks|AU}. Enchanted Inks are used as the building blocks of magically enhanced tattoos. Each Enchanted Ink can be found in any tattoo ink color available, however this specific ink is commonly found in {{item.detail1}}. Within the ink vial, this specific Enchanted Ink has the following appearance changes: {{item.detail2}}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Elemental Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				"While this tattoo has benefits and aethetic-related ties to the {{item.detail1}}, you are not branded with that specific plane's power in the way that a {@itemProperty BT2|AU|Branded Tattoo} is. {@itemProperty BT2|AU|Branded Tattoos} with ties to an Elemental Plane takes priority. Regardless of your current attunement status or present Elemental Tattoo, once you have an Elemental Plane Branded Tattoo, you are bound to that specific primary element. You may still benefit from Elemental Tattoos that relate to that primarily element and its para-elements, however if you have any other primary Elemental Tattoo, its enchantment is destroyed, even if you were attuned to it. See the tattoo property below for a table providing information on the elemental groupings.",
-				{
-					"type": "entries",
-					"name": "Planning and Creating this Tattoo",
-					"entries": [
-						"Below is a list of Recommendations and Requirements for creating and planning this tattoo.",
-						{
-							"type": "list",
-							"items": [
-								"{@b Placement Recommendations:} Anywhere on self, although common for Chest",
-								"{@b Required Ink:} {{item.detail2}}",
-								"{@b Recommended Iconography and/or Size:} Relating to its Element. Small size for Common rarity, increasing size for increased rarity.",
-								"{@b Required Visibility:} No"
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"name": "Enchanted Ink",
-			"source": "AU",
-			"entriesTemplate": [
-				{
-					"type": "entries",
-					"name": "Enchanted Tattoo Ink",
-					"entries": [
-						"{@item Enchanted Inks|AU} are used as the building blocks of magically enhanced tattoos. Each Enchanted Ink can be found in any tattoo ink color available, however this specific ink is commonly found in {{item.detail1}}. Within the ink vial, this specific Enchanted Ink has the following appearance changes: {{item.detail2}}."
-					]
-				}
-			]
-		},
-		{
-			"name": "Enchanted Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				"This tattoo uses {{item.detail1}} as the base for its Enchantment. {{item.detail2}}"
-			]
-		},
-		{
-			"name": "Enspelled Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				{
-					"type": "entries",
-					"name": "About the Spell",
-					"entries": [
-						"The spell must be choosen prior to the start of the tattooing process. The choosen spell must meet the following restrictions:",
-						{
-							"type": "list",
-							"items": [
-								"Must have a Casting Time of Action, Bonus Action, or Reaction",
-								"Cannot require {@status Concentration|XPHB}",
-								"Cannot have a Duration of \"Until Dispelled\""
-							]
-						}
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Optional Attunement",
-					"entries": [
-						"If you choose to attune to this tattoo, you gain the following benefits:",
-						{
-							"type": "list",
-							"items": [
-								"You can cast the choosen spell {{item.detail1}} without Material Components.",
-								"If you want a spell that does not follow the listed restrictions, you can choose that spell with Attunement.",
-								"If you have access to spell slots, you can use your own spell slots to cast this spell following standard spellcasting rules",
-								"You can choose between Intelligence, Wisdom, or Charisma as your Spellcasting Ability, potentially increasing the spell save DC and spell attack bonus."
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"name": "Figurine of Wondrous Power",
-			"source": "XDMG",
-			"entriesTemplate": [
-				"A {@item Figurine of Wondrous Power|XDMG} is a statuette small enough to fit in a pocket. If you take a {@action Magic|XPHB} action to throw the figurine to a point on the ground within 60 feet of yourself, the figurine becomes a living creature specified in the figurine's description below. If the space where the creature would appear is occupied by other creatures or objects, or if there isn't enough space for the creature, the figurine doesn't become a creature.",
-				"The creature is {@variantrule Friendly [Attitude]|XPHB|Friendly} to you and your allies. It understands your languages, obeys your commands, and takes its turn immediately after you on your {@variantrule Initiative|XPHB} count. If you issue no commands, the creature defends itself but takes no other actions.",
-				"The creature exists for a duration specific to each figurine. At the end of the duration, the creature reverts to its figurine form. It reverts to a figurine early if its creature form drops to 0 {@variantrule Hit Points|XPHB} or if you take a {@action Magic|XPHB} action while touching the creature to make it revert to figurine form. When the creature becomes a figurine again, its property can't be used again until a certain amount of time has passed, as specified below."
+				"Additionally, you can focus your senses as a {@action Magic|XPHB} action to discern the distance and direction to the closest {{item.detail1}} dragon within 30 miles of yourself. This action can't be used again until the next dawn."
 			]
 		},
 		{
@@ -11426,21 +8277,6 @@
 			]
 		},
 		{
-			"name": "Horn of Valhalla",
-			"source": "XDMG",
-			"entriesTemplate": [
-				"You can take a {@action Magic|XPHB} action to blow this horn. In response, warrior spirits from the plane of Ysgard appear in unoccupied spaces within 60 feet of you. Each spirit uses the {@creature Berserker|XMM} stat block and returns to Ysgard after 1 hour or when it drops to 0 {@variantrule Hit Points|XPHB}. The spirits look like living, breathing warriors, and they have {@variantrule Immunity|XPHB} to the {@condition Charmed|XPHB} and {@condition Frightened|XPHB} conditions.",
-				"Once you use the horn, it can't be used again until 7 days have passed."
-			]
-		},
-		{
-			"name": "Instrument of the Bards",
-			"source": "XDMG",
-			"entriesTemplate": [
-				"An {@i Instrument of the Bards} is superior to an ordinary instrument in every way. Seven types of these instruments exist, each named after a legendary bard from one of the seven predominent bardic colleges. A creature that attempts to play the instrument without being attuned to it must succeed on a {@dc 15} Wisdom saving throw or take {@damage 2d4} Psychic damage."
-			]
-		},
-		{
 			"name": "Ioun Stone",
 			"source": "XDMG",
 			"entriesTemplate": [
@@ -11448,38 +8284,6 @@
 				"When you take a {@action Magic|XPHB} action to toss an {@i Ioun Stone} into the air, the stone orbits your head at a distance of {@dice 1d3} feet, conferring its benefit to you while doing so. You can have up to three {@i Ioun Stones} orbiting your head at the same time.",
 				"Each {@i Ioun Stone} orbiting your head is considered to be an object you are wearing. The orbiting stone avoids contact with other creatures and objects, adjusting its orbit to avoid collisions and thwarting all attempts by other creatures to attack or snatch it.",
 				"As a {@action Utilize|XPHB} action, you can seize and stow any number of {@i Ioun Stones} orbiting your head. If your {@variantrule Attunement|XPHB} to an Ioun Stone ends while it's orbiting your head, the stone falls as though you had dropped it."
-			]
-		},
-		{
-			"name": "Magic Gem",
-			"source": "AU",
-			"entriesTemplate": [
-				"These Magic Gems are treasured gems that have been imbued with magical properties tied to a specific school of magic. They can be used as a {@variantrule Spellcasting Focus|XPHB} for its related school of magic spells, regardless of who is casting it, and they can be used as other forms of material components for other magic-related purposes, such as crafting scrolls, items, rituals, etc.",
-				"The most common way these gems are used are for spell-storing. You can expend a spell slot to cast a spell on it that matches its school of magic and it will retain the effects, allowing you to cast that spell from it at a later time. The spell must have a casting time no longer than an {@variantrule Action|XPHB} and cannot be a {@status Concentration|XPHB} spell.",
-				"This specific gem is {{item.detail1}} and it is tied to the magic school of {{item.detail2}}."
-			]
-		},
-		{
-			"name": "Necklace of the Beastly Familiar",
-			"source": "AU",
-			"entriesTemplate": [
-				"This bejeweled necklace is set with {{item.detail1}} and comes with a matching charm that can be worn by your familiar.",
-				{
-					"type": "entries",
-					"name": "Familiar: Once per Dawn",
-					"entries": [
-						"While wearing this necklace, you can cast the {@spell Find Familiar|XPHB} spell from it. Once the necklace has been used to cast this spell, it can't be used to cast it again until the next dawn."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Beast Transformation",
-					"entries": [
-						"While your familiar is within 60 feet of you, you can take a {@action Magic|XPHB} action to activate the necklace. Your familiar shape-shifts into a {{item.detail2}} for 10 minutes.",
-						"While your familiar is transformed, its stat block is replaced by the stat block of the Beast form, but it retains its alignment, personality, creature type, {@variantrule Hit Points|XPHB}, and {@variantrule Hit Point Dice|XPHB}. Equipment the familiar is wearing or carrying doesn't change size or shape to match the Beast form, and any equipment that the Beast form can't wear or carry falls to the ground.",
-						"Your familiar gains a number of {@variantrule Temporary Hit Points|XPHB} equal to the {@variantrule Hit Points|XPHB} of the Beast form. These {@variantrule Temporary Hit Points|XPHB} vanish if any remain when the transformation ends. The transformation ends early on your familiar if it has no {@variantrule Temporary Hit Points|XPHB} left."
-					]
-				}
 			]
 		},
 		{
@@ -11497,39 +8301,6 @@
 			]
 		},
 		{
-			"name": "Placeholder Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				"This tattoo is a placeholder for a {{item.detail1}}. This specific tattoo can only be used for the player/character who has access to the feature it's referencing."
-		]
-		},
-		{
-			"name": "Ring of Elemental Command",
-			"source": "XDMG",
-			"entriesTemplate": [
-				"The Ring of Elemental Command {{item.detail1}} is linked to the Elemental Plane of {{item.detail2}}. Every Ring of Elemental Command has the following two properties:",
-				{
-					"type": "list",
-					"items": [
-						{
-							"type": "item",
-							"name": "Elemental Bane",
-							"entries": [
-								"While wearing the ring, you have {@variantrule Advantage|XPHB} on attack rolls against Elementals and they have {@variantrule Disadvantage|XPHB} on attack rolls against you."
-							]
-						},
-						{
-							"type": "item",
-							"name": "Elemental Compulsion",
-							"entries": [
-								"While wearing the ring, you can take a {@action Magic|XPHB} action to try to compel an Elemental you see within 60 feet of yourself. The Elemental makes a {@dc 18} Wisdom saving throw. On a failed save, the Elemental has the {@condition Charmed|XPHB} condition until the start your next turn, and you determine what it does with its move and action on its next turn."
-							]
-						}
-					]
-				}
-			]
-		},
-		{
 			"name": "Ring of Resistance",
 			"source": "DMG",
 			"entriesTemplate": [
@@ -11544,418 +8315,93 @@
 			]
 		},
 		{
-			"name": "School of Magic Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				"This magical tattoo is a unique {@itemProperty EsT2|AU|Enspelled Tattoo}. While it is still leveled base, it focuses primarily on a School of Magic. With this tattoo, you gain one Cantrip and one Level {{item.detail1}} spell of a choosen School of Magic. You can cast the Cantrip at will, while the attached leveled spell can only be cast once per {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}. The only requirement for which spells are available for this tattoo is that it cannot have a Material Component that has a cost, cannot have a Material Component be consumed, and it can only have a range of yourself, centered on yourself, or touch.",
-				"This tattoo does not require Attunement. Without Attunement, {{item.detail2}}. With Attunement, your attached spells ability is Intelligence, Wisdom, or Charisma (your choice), which determines your Spell Save DC and Spell Attach Bonus.",
-				{
-					"type": "list",
-					"name": "Planning and Creating this Tattoo",
-					"items": [
-						"{@b Placement Recommendations:} Anywhere on self",
-						"{@b Recommended Size:} Small or Larger size.",
-						"{@b Required Visibility:} Recommended visibility, however it is Required if any attached spell has a Material Component, which is now this tattoo."
-					]
-				}
-			]
-		},
-		{
 			"name": "Scroll of Protection",
 			"source": "XDMG",
 			"entriesTemplate": [
 				"Using a {@action Magic|XPHB} action to read the scroll creates a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you. For 5 minutes, {{item.detail2}} can't enter or affect anything in the area. However, if you move in such a way that an {{item.detail1}} would be inside the area, the effect ends.",
 				"As a {@action Magic|XPHB} action, a creature within 5 feet of the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} can attempt to overcome it, which forces the creature to make a {@dc 15} Charisma saving throw. On a successful save, the creature ceases to be affected by the {@variantrule Emanation [Area of Effect]|XPHB|Emanation}."
 			]
-		},
-		{
-			"name": "Thick Skin Tattoo",
-			"source": "AU",
-			"entriesTemplate": [
-				{
-					"type": "entries",
-					"name": "Your Flat AC and Formula",
-					"entries": [
-						"This tattoo grants a bonus to your Flat {@variantrule Armor Class|XPHB}. This is your AC when you are not wearing any armor, which is typically 10 + your Dexterity Mod. If you have Natural Armor or Unarmored Defense, this bonus can be added to those formulas to determine your AC. For everyone else, with this tattoo, your new Flat AC formula becomes the following:",
-						{
-							"type": "abilityGeneric",
-							"name": "Flat Armor Class",
-							"text": "10 + {{item.detail1}} + your ",
-							"attributes": [
-								"dex"
-							]
-						},
-						"While this AC will always be active, you do not gain its benefit while wearing mundane armor. Magical Armor, however, may be used, however your AC will be determined by which one grants the highest level of protection. This bonus does not get applied to any worn AC formula. You can use a shield and maintain this benefit."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Stackable",
-					"entries": [
-						"These tattoos can be obtained repeatedly in order to stack benefits without necessarily increasing cost, time, or resources, depending on the shop's costs. This means if you get a +1 Thick Skin Tattoo, you can add on to it with a +2 Thick Skin Tattoo in order to increase your Flat AC by a +3, however your bonus cannot become higher than a +7, regardless of how much you choose to expand."
-					]
-				}
-			]
 		}
 	],
 	"itemMastery": [
 		{
-			"name": "Barrage",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, use this weapon's Multi-Draw and throw them all drawn weapons at once. Choose one target in range to get hit by all three or throw in a 15-foot cone area. The target, or targets, must make a Dexterity {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and attack modifier) or take {@damage 4d4} weapon damage plus your attack modifier, disperse between all targets. If you choose one target and they make the save, they take half damage. If you choose the 15-foot cone and a target makes the save, they do not take any damage."
-			]
-		},
-		{
-			"name": "Bleeder",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} This weapon makes a {@variantrule Critical Hit|XPHB} on a roll of 19 or 20. When this weapon {@variantrule Critical Hit|XPHB|Crits}, you cause the wound to constantly bleed out. At the start of each of its turn, it takes the weapon damage type equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus} until the target is healed ({@variantrule Temporary Hit Points|XPHB|Temp HP} not included) or it uses its Action to make a {@dc 12} Wisdom ({@skill Medicine}) check."
-			]
-		},
-		{
-			"name": "Block",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} Similarly to {@itemMastery Disarm|XPHB}, when a creature targets you with a weapon attack, you may use your {@variantrule Reaction|XPHB} to attempt to lock blades to block the attack. Make a contested Attack roll with this weapon. If your roll meets or exceeds their attack roll, their attack misses."
-			]
-		},
-		{
-			"name": "Bruiser",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, make a single attack roll with this weapon against a creature. On a hit, it deals normal weapon damage and the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency Bonus} and your attack modifier). On a failed save, the target does not add its Dexterity modifier to its {@variantrule Armor Class|XPHB|AC} until the end of your next turn or until it is treated with a DC 10 Wisdom ({@skill Medicine}) check."
-			]
-		},
-		{
-			"name": "Burst",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can force all adjacent creatures to make a Dexterity {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your weapon's Ability modifier). On a failed save, a target takes the weapon's damage plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and attack modifier. On a save, a target takes half damage."
-			]
-		},
-		{
 			"name": "Cleave",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Maneuver.} If you target a creature with this weapon for an attack and there is another creature within 5 feet of your target and in range of your weapon, you can make one {@action Attack} roll apply to both targets. On a hit, you roll for each target individually. The first target (your choice), takes the normal damage (with your ability modifier included) while the second target does not gain your ability modifier on the damage roll, unless it is negative. You can make this extra attack only once per turn."
-			]
-		},
-		{
-			"name": "Chuck",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} In order to use this mastery property, you must first hit a creature of your size or smaller with two melee attacks with this weapon. Then, on a subsequent turn, you can use your {@variantrule Action|XPHB} to make another melee weapon attack, wielding this weapon with two-hands. On a hit, the target takes damage and must make a Strength or Dexterity {@variantrule Saving Throw|XPHB} (their choice), against a {@dc 8} plus your {@variantrule Proficiency Bonus} and your attack modifier. On a fail, the weapon is lodged and they are temporarily grappled. Make a Strength ({@skill Athletics|XPHB}) check ({@dc 10}). As part of this maneuver and {@variantrule Action|XPHB}, you throw the target a number of feet equal to your check, rounded down to the nearest 5 foot space."
-			]
-		},
-		{
-			"name": "Crush",
-			"source": "XPHB",
-			"page": 216,
-			"srd52": true,
-			"basicRules2024": true,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make a single {@variantrule Weapon Attack|XPHB} roll against an armored or naturally armored creature. If the attack hits, the target's AC is permanently reduced by 1 until its armor is repaired. It cannot be reduced below 10 plus the target's Dexterity modifier. This attack has no effect on creatures with magical armor unless this weapon is also magical."
-			]
-		},
-		{
-			"name": "Daze",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} Once per turn, when you hit a target with this weapon and deal damage, you can force the target to make a Constitution {@variantrule Saving Throw|XPHB} or become {@condition Incapacitated|XPHB} until the end of their next turn ({@dc 8} plus {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier)."
-			]
-		},
-		{
-			"name": "Disarm",
-			"source": "XPHB",
-			"page": 216,
-			"srd52": true,
-			"basicRules2024": true,
-			"entries": [
-				"{@i Maneuver.} Similarly to {@itemMastery Block|XPHB}, when a creature attacks you with a weapon, you can use your {@variantrule Reaction|XPHB} to \"catch\" and disarm your opponent. Make a {@variantrule Weapon Attack|XPHB} roll with this weapon. If your attack meets or exceeds your opponent's attack, their attack misses and must succeed on a Strength {@variantrule Saving Throw|XPHB} or drop their weapon. The DC is {@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your Attack modifier."
-			]
-		},
-		{
-			"name": "Dual Shot",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} Once per turn when you take the {@action Attack|XPHB} action, you can replace one of your attacks with a Dual Shot. You target two creatures within half of this weapon's normal range that are within 25 feet of each other. Make a separate attack roll for each target. You roll damage for this weapon as normal but only once. On a hit, a target takes half of that damage. Any bonus damage or other effects will only apply to one target of your choosing."
+				"If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn."
 			]
 		},
 		{
 			"name": "Graze",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Buff.} If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier. If you miss with a Nat 1, this property is not applied."
-			]
-		},
-		{
-			"name": "Halt",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} When you use this weapon for an {@action Opportunity Attack|XPHB} and the weapon hits, you can force the target to make a Dexterity {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier). On a failed save, the target is {@condition Grappled|XPHB} however you do not deal damage. On a save, you deal normal weapon damage only."
-			]
-		},
-		{
-			"name": "Hidden",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make one ranged attack roll with this weapon against that you can see but cannot see you. The range of this attack is doubled and does not reveal your location to your target. On a hit, you deal normal weapon damage and the target can make a {@dc 15} Wisdom ({@skill Perception}) check in order to find the weapon or ammunition that hit it."
-			]
-		},
-		{
-			"name": "Hooked",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make one ranged weapon attack targeting a creature 20 feet away from you. On a hit, you deal damage and the axe gets lodged into your target. You force the target to make a Strength {@variantrule Saving Throw}, ({@dc 8} plus your {@variantrule Proficiency Bonus and Attack modifier}), or the target is dragged 10 feet closer to you and is {@condition Grappled} by the weapon via you."
-			]
-		},
-		{
-			"name": "Lunge",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} Once per turn when you take the {@action Attack|XPHB} action with this weapon, you can position yourself into a Lunge stance in your space as part of the {@action Attack|XPHB} action, in order to extend the reach of this weapon by an additional 5 feet. You can make all of your attacks from this position until the end of your turn."
+				"If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier."
 			]
 		},
 		{
 			"name": "Nick",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Maneuver.} This property only works on {@itemProperty L|XPHB|Light} weapons and regarding its off-hand extra attack benefit with {@action Two-Weapon Fighting}. You can make this extra attack as part of the {@action Attack|XPHB} action instead of as a {@variantrule Bonus Action|XPHB}. You can make this extra attack only once per turn."
-			]
-		},
-		{
-			"name": "Non-Lethal",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} When you drop a target down to 0 {@variantrule Hit Points|XPHB} with this weapon dealing Bludgeoning damage, the target falls {@condition Unconscious|XPHB} yet {@variantrule Stable|XPHB}."
-			]
-		},
-		{
-			"name": "Piercer",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} When targeting a creature wearing Medium or Heavy metal armor, their {@variantrule Armor Class|XPHB} is reduced by half of your {@variantrule Proficiency|XPHB|Proficiency Bonus} (round down) when you target them with this weapon for an attack roll. This does not work on magical armor, unless this weapon is also magical."
-			]
-		},
-		{
-			"name": "Pin",
-			"source": "XPHB",
-			"page": 216,
-			"srd52": true,
-			"basicRules2024": true,
-			"entries": [
-				"{@i Maneuver.} When you make an attack roll with this weapon and hit a Large or smaller creature, you can attempt to pin them to a nearby (5 feet) surface. On a hit, the target must make a Strength or Dexterity {@variantrule Saving Throw|XPHB} (the target's choice), The DC is {@dc 8} plus {@variantrule Proficiency|XPHB|Proficiency Bonus} and your Attack Modifier. On a failed save, the target is pinned, via {@condition Restrained|XPHB} condition, until the weapon, or ammunition, is removed. The target can use an {@variantrule Action|XPHB} on their turn to attempt to remove the weapon."
-			]
-		},
-		{
-			"name": "Poisoner",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} You can apply poisons to this weapon's ammunition, as long as the poison type is on contact or injury, or is a {@item Basic Poison|XPHB}. When you use your {@variantrule Bonus Action|XPHB} to apply the poison to this weapon's ammunition, you can load the ammunition using the same {@variantrule Bonus Action|XPHB}. Additionally, when you have a vial of poison, each vial has 30 uses with a Blowgun's ammunition and you can use 3 uses on a single {@variantrule Bonus Action|XPHB} with 3 {@item Needle|XPHB|Blowgun Needles}."
-			]
-		},
-		{
-			"name": "Punch",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} Anytime you use an {@variantrule Unarmed Attack|XPHB} effect utilizing a body part where this weapon is hidden within, you deal an extra {@damage 1d4} Piercing damage when the weapon is revealed."
+				"When you make the extra attack of the Light property, you can make it as part of the {@action Attack|XPHB} action instead of as a {@variantrule Bonus Action|XPHB}. You can make this extra attack only once per turn."
 			]
 		},
 		{
 			"name": "Push",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Maneuver.} If you hit a creature with this weapon, you deal weapon damage and can immediately push the creature up to 10 feet straight away from yourself if it is Large or smaller. If this weapon is a {@itemProperty P|XPHB|Polearm} weapon or a weapon with a long haft, you can use your {@variantrule Action|XPHB} to target two creatures within 5 feet of eachother with a single Attack roll. On a hit, the target is pushed up to 10 feet straight away from you but you do not deal damage."
-			]
-		},
-		{
-			"name": "Rapid Shot",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} After you have used your {@variantrule Action|XPHB} to make attacks with this weapon, you can use your {@variantrule Bonus Action|XPHB} to rapidly reload this weapon and make another attack, targeting a creature within range, risking accuracy. You make this attack with {@variantrule Disadvantage|XPHB} but gain a bonus to your damage roll equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus} on a hit."
-			]
-		},
-		{
-			"name": "Repel",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} You can use your {@variantrule Action|XPHB} to set your weapon against any incoming creatures as a {@action Ready|XPHB|Readied} action. If a creature moves at least 10 feet in a straight line towards you to attack you, you may use your {@variantrule Reaction|XPHB} to make an attack roll against the creature before they do. If your attack hits, it is an automatic {@variantrule Critical Hit|XPHB} and the target has {@variantrule Disadvantage|XPHB} on its attack roll."
+				"If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller."
 			]
 		},
 		{
 			"name": "Sap",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Buff.} If you hit a creature with this weapon, that creature has {@variantrule Disadvantage|XPHB} on its next attack roll before the start of your next turn."
-			]
-		},
-		{
-			"name": "Set",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} For non-Polearm weapons. You can use your {@variantrule Reaction|XPHB} to make an {@action Opportunity Attack|XPHB} when a creature enters your reach."
-			]
-		},
-		{
-			"name": "Shield",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} When you take the {@action Dodge|XPHB} action while wielding this weapon, you also gain {@variantrule Cover|XPHB|Half Cover} against {@variantrule Weapon Attack|XPHB|Ranged Weapon attacks}. If this weapon is magical, this also applies to {@variantrule Spell Attack|XPHB|Ranged Spell attacks}."
+				"If you hit a creature with this weapon, that creature has {@variantrule Disadvantage|XPHB} on its next attack roll before the start of your next turn."
 			]
 		},
 		{
 			"name": "Slow",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Buff.} If you hit a creature with this weapon and deal damage to it, you can reduce its {@variantrule Speed|XPHB} by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the {@variantrule Speed|XPHB} reduction doesn't exceed 10 feet."
-			]
-		},
-		{
-			"name": "Snipe",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} At the end of a turn where you did not move, you can use your {@variantrule Bonus Action|XPHB} to focus your aim on one target within range, as if you were {@status Concentration|XPHB|Concentrating} on a spell. You gain {@variantrule Advantage|XPHB} on your next attack roll on your next turn against that target. If the target moves 5 feet out from their spot up until the end of their turn, you can forgo the {@variantrule Advantage|XPHB} to use your {@variantrule Reaction|XPHB} and make a Ranged {@action Opportunity Attack|XPHB}. On a hit, regardless of how you attack, you deal damage as if it were a {@variantrule Critical Hit|XPHB}. If you are hit with an attack and lose {@status Concentration|XPHB}, you lose out on these benefits."
-			]
-		},
-		{
-			"name": "Stagger",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make a single ranged weapon attack. On a hit, the targt takes full weapon damage and must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier). On a failed save, the target's speed is reduced to 0 until the end of its turn."
-			]
-		},
-		{
-			"name": "Sunder",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} Once per turn when you take the {@action Attack|XPHB} action, targeting a creature wielding a weapon, you can attempt to destroy the weapon. The attack roll targets the creature, however, on a hit, it does not deal damage. Instead, it causes the weapon that creature is wielding to be considered damaged, resulting in all attacks made with that weapon to have {@variantrule Disadvantage|XPHB}. On a second hit with this maneuver, the weapon is destroyed. This attack has no effect on magical weapons unless this weapon is also magical."
-			]
-		},
-		{
-			"name": "Swift",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} When you miss on an attack roll with a Swift weapon, you gain {@variantrule Advantage|XPHB} on your next attack roll against the same target before the end of your next turn. When you hit with this {@variantrule Advantage|XPHB}, you gain a bonus to your damage roll equal to {@dice 1d4}."
+				"If you hit a creature with this weapon and deal damage to it, you can reduce its {@variantrule Speed|XPHB} by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the {@variantrule Speed|XPHB} reduction doesn't exceed 10 feet."
 			]
 		},
 		{
 			"name": "Topple",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Maneuver.} If you hit a creature with this weapon, you can force the creature to make a Strength or Dexterity {@variantrule Saving Throw|XPHB} (the target's choice). The DC is {@dc 8} plus your Proficiency Bonus and your Attack modifier. On a failed save, the creature has the {@condition Prone|XPHB} condition."
-			]
-		},
-		{
-			"name": "Trick Shot",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make a single attack roll with {@variantrule Disadvantage|XPHB}. If you miss, you \"Distract\" your target, allowing the next attack roll by anyone against the target, has {@variantrule Advantage|XPHB}. On a hit, it becomes an automatic {@variantrule Critical Hit|XPHB}."
-			]
-		},
-		{
-			"name": "Twist",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Buff.} When you hit a creature with this weapon, you can \"twist\" the weapon as part of your attack. The creature must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and attack modifier) or you add one additional damage dice to the damage total."
-			]
-		},
-		{
-			"name": "Un-Shield",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make a single attack against a target carrying a shield or similar defensive tool. This attack ignores any bonus to AC granted by the shield, dealing normal weapon damage on a hit. On a hit, the target must also make a Strength or Dexterity {@variantrule Saving Throw|XPHB} (their choice) against a {@dc 8} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus} and your attack modifier. On a failed save, the shield is pulled from its grip and landing on the ground."
-			]
-		},
-		{
-			"name": "Underdog",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an {@variantrule Action|XPHB}, you can make a single weapon attack against a creature at least 1 size category larger than you. On a hit, this attack deals the normal weapon damage plus an additional {@damage 1d4} Bludgeoning damage per size category difference."
-			]
-		},
-		{
-			"name": "Upclose",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} When you successfully {@action Grapple [Unarmed Attack]|XPHB|Grapple} a creature or {@action Escape a Grapple|XPHB}, you can use your {@variantrule Bonus Action|XPHB} to make one attack with this weapon. Additionally, whenever a creature fails to {@action Escape a Grapple|XPHB} from you, you may use your {@variantrule Reaction|XPHB} to make one attack with this weapon."
+				"If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw ({@dc 8} plus the ability modifier used to make the attack roll and your {@variantrule Proficiency|XPHB|Proficiency Bonus}). On a failed save, the creature has the {@condition Prone|XPHB} condition."
 			]
 		},
 		{
 			"name": "Vex",
 			"source": "XPHB",
-			"page": 216,
+			"page": 214,
 			"srd52": true,
 			"basicRules2024": true,
 			"entries": [
-				"{@i Buff.} If you hit a creature with this weapon and deal damage to the creature, you have {@variantrule Advantage|XPHB} on your next attack roll against that creature before the end of your next turn."
-			]
-		},
-		{
-			"name": "Windsweep",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} As an action, you make one ranged attack roll and target two creatures within its normal range. If the weapon hits both targets, it ends its run and falls to the ground. If the weapon only hits one out of the two targets or neither targets, you can choose a third target who is also in range. If the attack misses, the weapon will return to you by the end of your action. All attacks made with this property use the same attack roll. All attacks that hit uses the same damage roll."
-			]
-		},
-		{
-			"name": "Wing-Wrapped",
-			"source": "XPHB",
-			"page": 216,
-			"entries": [
-				"{@i Maneuver.} This Mastery property applies only to net-like weapons that have the {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property.",
-				"When you use this weapon's {@itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property on an attack, you can forgo the condition when you target a Huge or smaller winged creature with a Fly speed. When that creature fails its saving throw, this weapon gets entangled in its wings only and its Fly speed drops to 0 until its freed. The escape DC and Armor class of the weapon increases by 5 due to the lack of accessibility the creature will have with its wings, however this increase is not applied when another creature helps by making the checks themselves. This mastery property still allows for any weapon damage to be applied per the rules of the @itemProperty GP|XPHB|Grappling} or {@itemProperty RST|XPHB|Restraining} property."
+				"If you hit a creature with this weapon and deal damage to the creature, you have {@variantrule Advantage|XPHB} on your next attack roll against that creature before the end of your next turn."
 			]
 		}
 	]

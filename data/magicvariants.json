@@ -60,16 +60,8 @@
 			],
 			"ammo": true,
 			"entries": [
-				"This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity {@note ({@table Magic Item Values by Rarity; Magic Item Rarities and Values|XDMG|200 GP})}.",
-				"You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition.",
-				{
-					"type": "entries",
-					"name": "Ranged Weapons",
-					"entries": [
-						"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-						"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-					]
-				}
+				"You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.",
+				"This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity {@note ({@table Magic Item Values by Rarity; Magic Item Rarities and Values|XDMG|200 GP})}."
 			],
 			"inherits": {
 				"namePrefix": "+1 ",
@@ -80,15 +72,7 @@
 				"rarity": "uncommon",
 				"bonusWeapon": "+1",
 				"entries": [
-					"You have a {=bonusWeapon} bonus to attack and damage rolls made with this piece of magic ammunition.",
-					{
-						"type": "entries",
-						"name": "Ranged Weapons",
-						"entries": [
-							"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-							"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-						]
-					}
+					"You have a {=bonusWeapon} bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical."
 				],
 				"lootTables": [
 					"Armaments - Uncommon|XDMG",
@@ -147,7 +131,7 @@
 				"page": 230,
 				"srd52": true,
 				"basicRules2024": true,
-				"rarity": "uncommon",
+				"rarity": "rare",
 				"bonusAc": "+1",
 				"entries": [
 					"You have a {=bonusAc} bonus to AC while wearing this armor."
@@ -156,52 +140,8 @@
 					"replicate magic item|artificer|efa|2|efa"
 				],
 				"lootTables": [
-					"Armaments - Uncommon|XDMG",
-					"Relics - Uncommon|XDMG"
-				]
-			}
-		},
-		{
-			"name": "+1 Dragonkin Weapon",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "M|XPHB"
-				},
-				{
-					"type": "R|XPHB",
-					"property": "T|XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "+1 Dragonkin ",
-				"source": "XDMG",
-				"page": 254,
-				"srd52": true,
-				"basicRules2024": true,
-				"rarity": "uncommon",
-				"reqAttune": "by a Dragonborn",
-				"reqAttuneTags": [
-					{
-						"race": "dragonborn|xphb"
-					}
-				],
-				"bonusWeapon": "+1",
-				"recharge": "dawn",
-				"rechargeAmount": "{@dice 1d4 + 1}",
-				"charge": 5,
-				"entries": [
-					"These weapons are made of a scaly metal that radiates draconic elements. Once you attune to it, the color of the weapon's metal changes to reflect your Dragonborn scales. You gain a {=bonusWeapon} bonus to attack rolls and damage rolls made with this magic weapon and a +1 bonus to your Breath Weapon's save DC.",
-					{
-						"type": "entries",
-						"name": "Charges and Regaining",
-						"entries": [
-							"This weapon has 5 charges. You can expend 1 charge to deal an additional {@damage 1d6} damage of the same type as your Dragonborn Breath Weapon trait. This weapon regains {@dice 1d4 + 1} charges at dawn."
-						]
-					}
-				],
-				"lootTables": [
-					"Armaments - Uncommon|XDMG"
+					"Armaments - Rare|XDMG",
+					"Relics - Rare|XDMG"
 				]
 			}
 		},
@@ -317,19 +257,13 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"weaponCategory": "simple"
-				},
-				{
-					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
+					"weapon": true
 				}
 			],
 			"inherits": {
 				"namePrefix": "+1 ",
 				"source": "XDMG",
-				"page": 323,
+				"page": 324,
 				"srd52": true,
 				"basicRules2024": true,
 				"rarity": "uncommon",
@@ -416,16 +350,8 @@
 			],
 			"ammo": true,
 			"entries": [
-				"This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity {@note ({@table Magic Item Values by Rarity; Magic Item Rarities and Values|XDMG|2,000 GP})}.",
-				"You have a +2 bonus to attack and damage rolls made with this piece of magic ammunition.",
-				{
-					"type": "entries",
-					"name": "Ranged Weapons",
-					"entries": [
-						"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-						"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-					]
-				}
+				"You have a +2 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.",
+				"This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity {@note ({@table Magic Item Values by Rarity; Magic Item Rarities and Values|XDMG|2,000 GP})}."
 			],
 			"inherits": {
 				"namePrefix": "+2 ",
@@ -436,15 +362,7 @@
 				"rarity": "rare",
 				"bonusWeapon": "+2",
 				"entries": [
-					"You have a {=bonusWeapon} bonus to attack and damage rolls made with this piece of magic ammunition.",
-					{
-						"type": "entries",
-						"name": "Ranged Weapons",
-						"entries": [
-							"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-							"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-						]
-					}
+					"You have a {=bonusWeapon} bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical."
 				],
 				"lootTables": [
 					"Armaments - Rare|XDMG",
@@ -502,7 +420,7 @@
 				"page": 230,
 				"srd52": true,
 				"basicRules2024": true,
-				"rarity": "rare",
+				"rarity": "very rare",
 				"bonusAc": "+2",
 				"entries": [
 					"You have a {=bonusAc} bonus to AC while wearing this armor."
@@ -511,52 +429,8 @@
 					"replicate magic item|artificer|efa|2|efa"
 				],
 				"lootTables": [
-					"Armaments - Rare|XDMG",
-					"Relics - Rare|XDMG"
-				]
-			}
-		},
-		{
-			"name": "+2 Dragonkin Weapon",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "M|XPHB"
-				},
-				{
-					"type": "R|XPHB",
-					"property": "T|XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "+2 Dragonkin ",
-				"source": "XDMG",
-				"page": 254,
-				"srd52": true,
-				"basicRules2024": true,
-				"rarity": "rare",
-				"reqAttune": "by a Dragonborn",
-				"reqAttuneTags": [
-					{
-						"race": "dragonborn|xphb"
-					}
-				],
-				"bonusWeapon": "+2",
-				"recharge": "dawn",
-				"rechargeAmount": "{@dice 1d5 + 1}",
-				"charge": 6,
-				"entries": [
-					"These weapons are made of a scaly metal that radiates draconic elements. Once you attune to it, the color of the weapon's metal changes to reflect your Dragonborn scales. You gain a {=bonusWeapon} bonus to attack rolls and damage rolls made with this magic weapon and a +2 bonus to your Breath Weapon's save DC.",
-					{
-						"type": "entries",
-						"name": "Charges and Regaining",
-						"entries": [
-							"This weapon has 6 charges. You can expend 1 charge to deal an additional {@damage 1d6} damage of the same type as your Dragonborn Breath Weapon trait. This weapon regains {@dice 1d5 + 1} charges at dawn."
-						]
-					}
-				],
-				"lootTables": [
-					"Armaments - Rare|XDMG"
+					"Armaments - Very Rare|XDMG",
+					"Relics - Very Rare|XDMG"
 				]
 			}
 		},
@@ -664,19 +538,13 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"weaponCategory": "simple"
-				},
-				{
-					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
+					"weapon": true
 				}
 			],
 			"inherits": {
 				"namePrefix": "+2 ",
 				"source": "XDMG",
-				"page": 323,
+				"page": 324,
 				"srd52": true,
 				"basicRules2024": true,
 				"rarity": "rare",
@@ -763,16 +631,8 @@
 			],
 			"ammo": true,
 			"entries": [
-				"This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity {@note ({@table Magic Item Values by Rarity; Magic Item Rarities and Values|XDMG|20,000 GP})}.",
-				"You have a +3 bonus to attack and damage rolls made with this piece of magic ammunition.",
-				{
-					"type": "entries",
-					"name": "Ranged Weapons",
-					"entries": [
-						"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-						"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-					]
-				}
+				"You have a +3 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.",
+				"This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this ammunition are equivalent in value to a potion of the same rarity {@note ({@table Magic Item Values by Rarity; Magic Item Rarities and Values|XDMG|20,000 GP})}."
 			],
 			"inherits": {
 				"namePrefix": "+3 ",
@@ -783,15 +643,7 @@
 				"rarity": "very rare",
 				"bonusWeapon": "+3",
 				"entries": [
-					"You have a {=bonusWeapon} bonus to attack and damage rolls made with this piece of magic ammunition.",
-					{
-						"type": "entries",
-						"name": "Ranged Weapons",
-						"entries": [
-							"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-							"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-						]
-					}
+					"You have a {=bonusWeapon} bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical."
 				],
 				"lootTables": [
 					"Armaments - Very Rare|XDMG",
@@ -845,58 +697,14 @@
 				"page": 230,
 				"srd52": true,
 				"basicRules2024": true,
-				"rarity": "very rare",
+				"rarity": "legendary",
 				"bonusAc": "+3",
 				"entries": [
 					"You have a {=bonusAc} bonus to AC while wearing this armor."
 				],
 				"lootTables": [
-					"Armaments - Very Rare|XDMG",
-					"Relics - Very Rare|XDMG"
-				]
-			}
-		},
-		{
-			"name": "+3 Dragonkin Weapon",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "M|XPHB"
-				},
-				{
-					"type": "R|XPHB",
-					"property": "T|XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "+3 Dragonkin ",
-				"source": "XDMG",
-				"page": 254,
-				"srd52": true,
-				"basicRules2024": true,
-				"rarity": "very rare",
-				"reqAttune": "by a Dragonborn",
-				"reqAttuneTags": [
-					{
-						"race": "dragonborn|xphb"
-					}
-				],
-				"bonusWeapon": "+3",
-				"recharge": "dawn",
-				"rechargeAmount": "{@dice 1d6 + 1}",
-				"charge": 7,
-				"entries": [
-					"These weapons are made of a scaly metal that radiates draconic elements. Once you attune to it, the color of the weapon's metal changes to reflect your Dragonborn scales. You gain a {=bonusWeapon} bonus to attack rolls and damage rolls made with this magic weapon and a +3 bonus to your Breath Weapon's save DC.",
-					{
-						"type": "entries",
-						"name": "Charges and Regaining",
-						"entries": [
-							"This weapon has 7 charges. You can expend 1 charge to deal an additional {@damage 1d6} damage of the same type as your Dragonborn Breath Weapon trait. This weapon regains {@dice 1d6 + 1} charges at dawn."
-						]
-					}
-				],
-				"lootTables": [
-					"Armaments - Very Rare|XDMG"
+					"Armaments - Legendary|XDMG",
+					"Relics - Legendary|XDMG"
 				]
 			}
 		},
@@ -997,19 +805,13 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"weaponCategory": "simple"
-				},
-				{
-					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
+					"weapon": true
 				}
 			],
 			"inherits": {
 				"namePrefix": "+3 ",
 				"source": "XDMG",
-				"page": 323,
+				"page": 324,
 				"srd52": true,
 				"basicRules2024": true,
 				"rarity": "very rare",
@@ -1105,47 +907,10 @@
 				"namePrefix": "Adamantine ",
 				"source": "XGE",
 				"page": 78,
-				"reprintedAs": [
-					"Adamantine Ammunition|XDMG"
-				],
 				"tier": "minor",
 				"rarity": "unknown",
 				"entries": [
 					"Whenever you hit an object using this ammunition, the hit is a critical hit."
-				]
-			}
-		},
-		{
-			"name": "Adamantine Ammunition",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "A"
-				},
-				{
-					"type": "AF|DMG"
-				},
-				{
-					"type": "A|XPHB"
-				},
-				{
-					"type": "AF|XDMG"
-				}
-			],
-			"excludes": {
-				"cellEnergy": true
-			},
-			"ammo": true,
-			"inherits": {
-				"namePrefix": "Adamantine ",
-				"source": "XDMG",
-				"page": 227,
-				"rarity": "rare",
-				"entries": [
-					"This piece of ammunition is made of adamantine, one of the hardest substances in existence. Whenever this piece of ammunition hits an object, the hit is a {@variantrule Critical Hit|XPHB}."
-				],
-				"lootTables": [
-					"Armaments - Rare|XDMG"
 				]
 			}
 		},
@@ -1194,9 +959,6 @@
 				},
 				{
 					"type": "HA|XPHB"
-				},
-				{
-					"type": "S|XPHB"
 				}
 			],
 			"excludes": {
@@ -1208,12 +970,12 @@
 				"page": 227,
 				"srd52": true,
 				"basicRules2024": true,
-				"rarity": "rare",
+				"rarity": "uncommon",
 				"entries": [
-					"This suit of armor, or shield, is reinforced with adamantine, one of the hardest substances in existence. While you're wearing it, any {@variantrule Critical Hit|XPHB} against you becomes a normal hit."
+					"This suit of armor is reinforced with adamantine, one of the hardest substances in existence. While you're wearing it, any {@variantrule Critical Hit|XPHB} against you becomes a normal hit."
 				],
 				"lootTables": [
-					"Armaments - Rare|XDMG"
+					"Armaments - Uncommon|XDMG"
 				]
 			}
 		},
@@ -1253,25 +1015,25 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"weaponCategory": "simple"
+					"type": "A|XPHB"
 				},
 				{
-					"weaponCategory": "martial"
+					"type": "AF|XDMG"
 				},
 				{
-					"weaponCategory": "specialized"
+					"type": "M|XPHB"
 				}
 			],
 			"inherits": {
 				"namePrefix": "Adamantine ",
 				"source": "XDMG",
 				"page": 227,
-				"rarity": "rare",
+				"rarity": "uncommon",
 				"entries": [
-					"This weapon is made of adamantine, one of the hardest substances in existence. Whenever this weapon hits an object, the hit is a {@variantrule Critical Hit|XPHB}."
+					"This weapon or piece of ammunition is made of adamantine, one of the hardest substances in existence. Whenever this weapon or piece of ammunition hits an object, the hit is a {@variantrule Critical Hit|XPHB}."
 				],
 				"lootTables": [
-					"Armaments - Rare|XDMG"
+					"Armaments - Uncommon|XDMG"
 				]
 			}
 		},
@@ -1312,10 +1074,6 @@
 				},
 				{
 					"type": "AF|XDMG"
-				},
-				{
-					"name": "Halfling Skiprocks",
-					"source": "XPHB"
 				}
 			],
 			"ammo": true,
@@ -1327,22 +1085,8 @@
 				"basicRules2024": true,
 				"rarity": "very rare",
 				"entries": [
-					"This magic ammunition is meant to slay creatures of a particular type, which the DM chooses or determines randomly by rolling on the table below. If a creature of that type takes damage from the ammunition, the creature makes a {@dc 17} Constitution {@variantrule Saving Throw|XPHB}, taking an extra {@damage 6d10} Force damage on a failed save or half as much extra damage on a successful one.",
-					{
-						"type": "entries",
-						"name": "Once per Dawn",
-						"entries": [
-							"Once this piece of ammunition deals its extra damage, it cannot be used as a magical piece of ammunition until the following dawn."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Ranged Weapons",
-						"entries": [
-							"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-							"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-						]
-					},
+					"This magic ammunition is meant to slay creatures of a particular type, which the DM chooses or determines randomly by rolling on the table below. If a creature of that type takes damage from the ammunition, the creature makes a {@dc 17} Constitution saving throw, taking an extra {@damage 6d10} Force damage on a failed save or half as much extra damage on a successful one.",
+					"After dealing its extra damage to a creature, the ammunition becomes nonmagical.",
 					{
 						"type": "table",
 						"colStyles": [
@@ -1449,20 +1193,8 @@
 				"rarity": "very rare",
 				"reqAttune": true,
 				"entries": [
-					{
-						"type": "entries",
-						"name": "Reaction Advantage: Once per Dawn",
-						"entries": [
-							"While wearing this armor, you can use your reaction to give yourself advantage on a saving throw you make against a spell. Once this property is used, it can't be used again until the next dawn."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Cast Spell: Once per Dawn",
-						"entries": [
-							"In addition, while you wear this armor, you can use it to cast {@spell Antimagic Field}, requiring no spell components. Once this property is used, it can't be used again until the next dawn."
-						]
-					}
+					"While wearing this armor, you can use your reaction to give yourself advantage on a saving throw you make against a spell. Once this property is used, it can't be used again until the next dawn.",
+					"In addition, while you wear this armor, you can use it to cast {@spell Antimagic Field}, requiring no spell components. Once this property is used, it can't be used again until the next dawn."
 				],
 				"attachedSpells": {
 					"daily": {
@@ -1478,21 +1210,26 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"spear": true
+					"name": "Longsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
-			"excludes": {
-				"name": [
-					"Hoopak",
-					"Javelin"
-				]
-			},
 			"inherits": {
 				"namePrefix": "Aquatic Wave-Swept ",
 				"source": "AU",
@@ -1509,7 +1246,7 @@
 					}
 				},
 				"entries": [
-					"This weapon is covered in oceanic motifs, from wavelike etchings on its blade to stylized sea monsters embroidered onto its leather hilt or embossed into its haft.",
+					"This weapon is covered in oceanic motifs, from wavelike etchings on its blade to stylized sea monsters embroidered onto its leather hilt.",
 					{
 						"type": "entries",
 						"name": "Barnacled",
@@ -1829,12 +1566,8 @@
 				"source": "BMT",
 				"page": 65,
 				"rarity": "uncommon",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
-					"While wearing this armor, you can take a bonus action to make the armor emit poisonous spores, which fill a 10-foot-radius sphere centered on yourself. Each creature in that area must succeed on a {@dc 15} Constitution saving throw or have the poisoned condition until the end of your next turn.",
-					"Once this property is used, it can't be used again until the next dawn."
+					"While wearing this armor, you can take a bonus action to make the armor emit poisonous spores, which fill a 10-foot-radius sphere centered on yourself. Each creature in that area must succeed on a {@dc 15} Constitution saving throw or have the poisoned condition until the end of your next turn. Once this property is used, it can't be used again until the next dawn."
 				]
 			},
 			"hasFluffImages": true
@@ -2214,19 +1947,15 @@
 				"source": "BGG",
 				"page": 111,
 				"rarity": "very rare",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"reqAttune": true,
 				"entries": [
 					"Set in the center of this armor's chest is a citrine engraved with the shield rune.",
 					"While wearing this armor, your hit point maximum increases by an amount equal to 10 + your level.",
 					{
 						"type": "entries",
-						"name": "Invoking the Rune: Once per Dawn",
+						"name": "Invoking the Rune",
 						"entries": [
-							"As an action, you can invoke the armor's rune to cast the {@spell beacon of hope} spell with it; the spell has a duration of 1 minute and doesn't require {@status concentration}.",
-							"Once the rune has been invoked, it can't be invoked again until the next dawn."
+							"As an action, you can invoke the armor's rune to cast the {@spell beacon of hope} spell with it; the spell has a duration of 1 minute and doesn't require {@status concentration}. Once the rune has been invoked, it can't be invoked again until the next dawn."
 						]
 					}
 				],
@@ -2261,28 +1990,11 @@
 				"source": "BMT",
 				"page": 65,
 				"rarity": "uncommon",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"reqAttune": true,
 				"entries": [
-					"Your soul keeps this armor together. If you die while you are attuned to the armor, the armor is destroyed.",
-					{
-						"type": "entries",
-						"name": "Spells: Once per Dawn",
-						"entries": [
-							"While wearing this armor, you can use it to cast either {@spell Speak with Dead} or {@spell Animate Dead}. Once the armor has cast a spell in this way, it can't cast either spell until the next dawn."
-						]
-					}
-				],
-				"attachedSpells": {
-					"daily": {
-						"1e": [
-							"animate dead",
-							"speak with dead"
-						]
-					}
-				}
+					"While wearing this armor, you can use it to cast either {@spell Speak with Dead} or {@spell Animate Dead}. Once the armor has cast a spell in this way, it can't cast either spell until the next dawn.",
+					"Your soul keeps this armor together. If you die while you are attuned to the armor, the armor is destroyed."
+				]
 			},
 			"hasFluffImages": true
 		},
@@ -2506,13 +2218,7 @@
 				"charges": 5,
 				"entries": [
 					"This armor has 5 charges. While you wear it, you can use a bonus action to expend 1 or more charges to cast one of the following spells from the armor, targeting yourself: {@spell Jump} (1 charge) or {@spell Levitate} (2 charges).",
-					{
-						"type": "entries",
-						"name": "Regaining Charges",
-						"entries": [
-							"This armor regains {@dice 1d4 + 1} expended charges daily at dawn."
-						]
-					}
+					"This armor regains {@dice 1d4 + 1} expended charges daily at dawn."
 				],
 				"attachedSpells": {
 					"charges": {
@@ -2524,33 +2230,6 @@
 						]
 					}
 				}
-			}
-		},
-		{
-			"name": "Armor Parts of Gleaming",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "AP|XPHB"
-				}
-			],
-			"excludes": {
-				"name": [
-					"Primal Bracers",
-					"Primeval Helm"
-				]
-			},
-			"inherits": {
-				"nameSuffix": " of Gleaming",
-				"source": "XDMG",
-				"page": 230,
-				"rarity": "common",
-				"entries": [
-					"This armor part never gets dirty."
-				],
-				"lootTables": [
-					"Armaments - Common|XDMG"
-				]
 			}
 		},
 		{
@@ -2610,28 +2289,9 @@
 				"bonusWeapon": "+3",
 				"entries": [
 					"This weapon is decorated with dragon heads, claws, wings, scales, or Draconic letters. When it steeps in a dragon's hoard, it absorbs the energy of the dragon's breath weapon and deals damage of that type with its special properties.",
-					{
-						"type": "entries",
-						"name": "Slumbering",
-						"entries": [
-							"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Stirring",
-						"entries": [
-							"You gain a {=bonusWeapon} bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 3d6} damage of the type dealt by the dragon's breath weapon."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Ascendant: Once per Dawn",
-						"entries": [
-							"As an action, you can unleash a 60-foot cone of destructive energy from the weapon. Each creature in that area must make a {@dc 18} Dexterity saving throw, taking {@damage 12d6} damage of the type dealt by the dragon's breath weapon on a failed save, or half as much damage on a successful one. Once this action is used, it can't be used again until the next dawn.",
-							"{@i This property is an upgraded version of the Wakened property within the {@item Wakened Dragon's Wrath Weapon|FTD|Wakened weapon}.}"
-						]
-					}
+					"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon.",
+					"You gain a {=bonusWeapon} bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 3d6} damage of the type dealt by the dragon's breath weapon.",
+					"As an action, you can unleash a 60-foot cone of destructive energy from the weapon. Each creature in that area must make a {@dc 18} Dexterity saving throw, taking {@damage 12d6} damage of the type dealt by the dragon's breath weapon on a failed save, or half as much damage on a successful one. Once this action is used, it can't be used again until the next dawn."
 				]
 			}
 		},
@@ -2640,21 +2300,26 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"spear": true
+					"name": "Longsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
-			"excludes": {
-				"name": [
-					"Hoopak",
-					"Javelin"
-				]
-			},
 			"inherits": {
 				"namePrefix": "Ascendant Wave-Swept ",
 				"source": "AU",
@@ -2672,7 +2337,7 @@
 					}
 				},
 				"entries": [
-					"This weapon is covered in oceanic motifs, from wavelike etchings on its blade to stylized sea monsters embroidered onto its leather hilt or embossed into its haft.",
+					"This weapon is covered in oceanic motifs, from wavelike etchings on its blade to stylized sea monsters embroidered onto its leather hilt.",
 					{
 						"type": "entries",
 						"name": "Barnacled",
@@ -2739,21 +2404,26 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"spear": true
+					"name": "Longsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
-			"excludes": {
-				"name": [
-					"Hoopak",
-					"Javelin"
-				]
-			},
 			"inherits": {
 				"namePrefix": "Barnacled Wave-Swept ",
 				"source": "AU",
@@ -2765,7 +2435,7 @@
 				],
 				"bonusWeapon": "+1",
 				"entries": [
-					"This weapon is covered in oceanic motifs, from wavelike etchings on its blade to stylized sea monsters embroidered onto its leather hilt or embossed into its haft.",
+					"This weapon is covered in oceanic motifs, from wavelike etchings on its blade to stylized sea monsters embroidered onto its leather hilt.",
 					{
 						"type": "entries",
 						"name": "Barnacled",
@@ -2834,7 +2504,12 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"axe": true
+					"name": "Battleaxe",
+					"source": "XPHB"
+				},
+				{
+					"name": "Greataxe",
+					"source": "XPHB"
 				},
 				{
 					"name": "Halberd",
@@ -2920,51 +2595,8 @@
 				"source": "BMT",
 				"page": 66,
 				"rarity": "very rare",
-				"reprintedAs": [
-					"Bloodseeker Ammunition|XDMG"
-				],
 				"entries": [
 					"Ranged attack rolls made with this ammunition have advantage against any creature that doesn't have all its hit points."
-				]
-			}
-		},
-		{
-			"name": "Bloodseeker Ammunition",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "A|XPHB"
-				},
-				{
-					"type": "AF|XDMG"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Bloodseeker ",
-				"source": "XDMG",
-				"page": 237,
-				"rarity": "very rare",
-				"entries": [
-					"Ranged attack rolls made with this ammunition have {@variantrule Advantage|XPHB} against any creature that doesn't have all its {@variantrule Hit Points|XPHB}."
-				]
-			}
-		},
-		{
-			"name": "Bloodseeking Weapon",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "R|XPHB",
-					"property": "T|XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Bloodseeking ",
-				"source": "XDMG",
-				"page": 237,
-				"rarity": "very rare",
-				"entries": [
-					"Ranged attack rolls made with this ranged {@itemProperty T|XPHB|Thrown} weapon have {@variantrule Advantage|XPHB} against any creature that doesn't have all its {@variantrule Hit Points|XPHB}."
 				]
 			}
 		},
@@ -2983,42 +2615,18 @@
 				"rarity": "very rare",
 				"reqAttune": true,
 				"bonusWeaponDamage": "+1",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"The hilt of this sword bears a carnelian engraved with the blood rune.",
 					"You can add your Constitution modifier (minimum of {=bonusWeaponDamage}) to the damage rolls of attacks made with this weapon.",
 					{
 						"type": "entries",
-						"name": "Invoking the Rune: Once per Dawn",
+						"name": "Invoking the Rune",
 						"entries": [
 							"When you target a creature with an attack using this weapon, you can invoke the sword's rune, causing it to flare with crimson light and infusing your attack with bloodthirsty precision. You then spend and roll one of your unspent Hit Dice and add the number rolled to the attack roll. You can choose to invoke the rune after rolling the {@dice d20}.",
 							"If this attack hits, you can also spend and roll any number of your unspent Hit Dice and add the total rolled to the weapon's damage.",
 							"Once the rune has been invoked, it can't be invoked again until the next dawn."
 						]
 					}
-				]
-			}
-		},
-		{
-			"name": "Bow of Accuracy",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"bow": true
-				}
-			],
-			"inherits": {
-				"nameSuffix": " of Accuracy",
-				"source": "XDMG",
-				"page": 240,
-				"rarity": "uncommon",
-				"entries": [
-					"The normal range of this bow is doubled, but its long range remains the same."
-				],
-				"lootTables": [
-					"Armaments - Uncommon|XDMG"
 				]
 			}
 		},
@@ -3148,95 +2756,7 @@
 				"charges": 4,
 				"entries": [
 					"The outside surface and internal joints of this armor whir with interlocking gears, drawing on the orderly magic of the plane of Mechanus.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 4 charges. If you make a {@dice d20} roll while wearing this armor, you can expend 1 charge to change the number rolled to a 10. The armor regains {@dice 1d4} expended charges daily at dawn."
-						]
-					}
-				]
-			}
-		},
-		{
-			"name": "Cold Iron Ammunition",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "A|XPHB"
-				},
-				{
-					"type": "AF|XDMG"
-				}
-			],
-			"excludes": {
-				"cellEnergy": true
-			},
-			"ammo": true,
-			"inherits": {
-				"namePrefix": "Cold Iron ",
-				"source": "XDMG",
-				"page": 245,
-				"rarity": "rare",
-				"entries": [
-					"This ammunition is made of Cold Iron, a magical material that is poisonous to Fey creatures. Whenever this weapon hits a Fey creature, the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 15}). On a failed save, the target is {@condition Poisoned|XPHB} and takes bonus damage equal to {@damage 2d6} Poison damage. On a success, the target takes half the damage amount only."
-				],
-				"lootTables": [
-					"Armaments - Rare|XDMG"
-				]
-			}
-		},
-		{
-			"name": "Cold Iron Armor",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "MA|XPHB"
-				},
-				{
-					"type": "HA|XPHB"
-				}
-			],
-			"excludes": {
-				"name": "Hide Armor"
-			},
-			"inherits": {
-				"namePrefix": "Cold Iron ",
-				"source": "XDMG",
-				"page": 245,
-				"rarity": "rare",
-				"entries": [
-					"This armor is made of Cold Iron, a magical material that protects the wearer against fey magic. While wearing it, you have {@variantrule Advantage|XPHB} on {@variantrule Saving Throw|XPHB|Saving Throws} against the spells and other magical effects of fey creatures, as well as planar effects caused by the Feywild. Additionally, if you are targetted with an {@variantrule Unarmed Attack|XPHB} by a Fey creature, the attacker must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 15}) if their bareskin touches your armor. On a failed save, the attacker takes {@damage 1d6} Poison damage."
-				],
-				"lootTables": [
-					"Armaments - Rare|XDMG"
-				]
-			}
-		},
-		{
-			"name": "Cold Iron Weapon",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"weaponCategory": "simple"
-				},
-				{
-					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Cold Iron ",
-				"source": "XDMG",
-				"page": 245,
-				"rarity": "rare",
-				"entries": [
-					"This weapon is made of Cold Iron, a magical material that is poisonous to Fey creatures. Whenever this weapon hits a Fey creature, the target must make a Constitution {@variantrule Saving Throw|XPHB} ({@dc 15}). On a failed save, the target is {@condition Poisoned|XPHB} and takes bonus damage equal to {@damage 2d6} Poison damage. On a success, the target takes half the damage amount only."
-				],
-				"lootTables": [
-					"Armaments - Rare|XDMG"
+					"The armor has 4 charges. If you make a {@dice d20} roll while wearing this armor, you can expend 1 charge to change the number rolled to a 10. The armor regains {@dice 1d4} expended charges daily at dawn."
 				]
 			}
 		},
@@ -3279,15 +2799,9 @@
 				"rechargeAmount": "{@dice 1d3}",
 				"charges": 3,
 				"entries": [
-					"This magic sword's blade is fashioned from a horn or spine from a crystal dragon. While you're holding the sword, you can use a bonus action to cause it to shed bright light in a 30-foot radius and dim light for an additional 30 feet, to cause it to shed dim light in a 10-foot radius, or to douse the light.",
-					"When you hit with an attack roll using this sword, the target takes an extra {@damage 1d8} radiant damage.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The sword has 3 charges and regains {@dice 1d3} expended charges daily at dawn. When you hit a creature with an attack roll using the sword, you can expend 1 charge to regain a number of hit points equal to the extra radiant damage the sword dealt."
-						]
-					}
+					"This magic sword's blade is fashioned from a horn or spine from a crystal dragon. When you hit with an attack roll using this sword, the target takes an extra {@damage 1d8} radiant damage.",
+					"The sword has 3 charges and regains {@dice 1d3} expended charges daily at dawn. When you hit a creature with an attack roll using the sword, you can expend 1 charge to regain a number of hit points equal to the extra radiant damage the sword dealt.",
+					"While you're holding the sword, you can use a bonus action to cause it to shed bright light in a 30-foot radius and dim light for an additional 30 feet, to cause it to shed dim light in a 10-foot radius, or to douse the light."
 				],
 				"light": [
 					{
@@ -3336,12 +2850,6 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"dagger": true
-				},
-				{
-					"rapier": true
-				},
-				{
 					"sword": true
 				}
 			],
@@ -3366,49 +2874,6 @@
 			"hasFluffImages": true
 		},
 		{
-			"name": "Dao Chain",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"name": "Chain Mail",
-					"source": "XPHB"
-				},
-				{
-					"name": "Chain Shirt",
-					"source": "XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Dao ",
-				"source": "XDMG",
-				"page": 264,
-				"basicRules2024": true,
-				"resistance": [
-					"bludgeoning",
-					"piercing",
-					"slashing"
-				],
-				"rarity": "legendary",
-				"reqAttune": true,
-				"grantsLanguage": true,
-				"bonusAc": "+3",
-				"entries": [
-					"While attuned to this armor, you know Primordial. While wearing this armor, you gain a {=bonusAc} bonus to {@variantrule Armor Class|XPHB} and the following benefits.",
-					{
-						"type": "list",
-						"items": [
-							"You have {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage",
-							"You have {@variantrule Advantage|XPHB} on {@variantrule Saving Throws|XPHB} to avoid the {@condition Petrified|XPHB} condition"
-						]
-					},
-					"In addition, moving across non-magical difficult terrain does not cost you extra movement and you don't disturb the material as you move through."
-				],
-				"lootTables": [
-					"Armaments - Legendary|XDMG"
-				]
-			}
-		},
-		{
 			"name": "Dazzling Weapon",
 			"type": "GV|XDMG",
 			"requires": [
@@ -3417,9 +2882,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -3434,13 +2896,7 @@
 				"charges": 4,
 				"entries": [
 					"This magic weapon grants a {=bonusWeapon} bonus to attack and damage rolls made with it. While holding it, you can take a {@variantrule Bonus Action|XPHB} to cause it to shed {@variantrule Bright Light|XPHB} in a 30-foot radius and {@variantrule Dim Light|XPHB} for an additional 30 feet. You can extinguish the light as a {@variantrule Bonus Action|XPHB}.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 4 charges. You can take a {@variantrule Reaction|XPHB} immediately after being hit by an attack roll to expend 1 of the weapon's charges and force the attacker to make a DC 15 Constitution saving throw. On a failed save, the attacker has the {@condition Blinded|XPHB} condition until the end of its next turn. The weapon regains {@dice 1d4} expended charges daily at dawn."
-						]
-					}
+					"The weapon has 4 charges. You can take a {@variantrule Reaction|XPHB} immediately after being hit by an attack roll to expend 1 of the weapon's charges and force the attacker to make a DC 15 Constitution saving throw. On a failed save, the attacker has the {@condition Blinded|XPHB} condition until the end of its next turn. The weapon regains {@dice 1d4} expended charges daily at dawn."
 				],
 				"light": [
 					{
@@ -3632,10 +3088,6 @@
 				},
 				{
 					"type": "AF|XDMG"
-				},
-				{
-					"name": "Halfling Skiprocks",
-					"source": "XPHB"
 				}
 			],
 			"ammo": true,
@@ -3645,64 +3097,7 @@
 				"page": 118,
 				"rarity": "uncommon",
 				"entries": [
-					"When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends.",
-					{
-						"type": "entries",
-						"name": "Once per Dawn",
-						"entries": [
-							"Once this ammunition dispells a spell, it cannot be used as a piece of magical ammunition until the following dawn."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Ranged Weapons",
-						"entries": [
-							"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-							"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-						]
-					}
-				]
-			}
-		},
-		{
-			"name": "Djinni Chain",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"name": "Chain Mail",
-					"source": "XPHB"
-				},
-				{
-					"name": "Chain Shirt",
-					"source": "XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Djinni ",
-				"source": "XDMG",
-				"page": 264,
-				"basicRules2024": true,
-				"immune": [
-					"lightning",
-					"thunder"
-				],
-				"rarity": "legendary",
-				"reqAttune": true,
-				"grantsLanguage": true,
-				"bonusAc": "+3",
-				"entries": [
-					"While attuned to this armor, you know Primordial. While wearing this armor, you gain a {=bonusAc} bonus to {@variantrule Armor Class|XPHB} and the following benefits.",
-					{
-						"type": "list",
-						"items": [
-							"You have {@variantrule Immunity|XPHB} to {@variantrule Damage Types|XPHB|Lightning and Thunder} damage",
-							"You can take the {@action Dash|XPHB} action as a {@variantrule Bonus Action|XPHB}"
-						]
-					},
-					"In addition, any time you fall more than 10 feet, you are under the effects of the {@spell Feather Fall|XPHB} spell."
-				],
-				"lootTables": [
-					"Armaments - Legendary|XDMG"
+					"When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical."
 				]
 			}
 		},
@@ -3750,9 +3145,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -3987,19 +3379,11 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"name": "Breastplate",
-					"source": "XPHB"
-				},
-				{
 					"name": "Half Plate Armor",
 					"source": "XPHB"
 				},
 				{
 					"name": "Plate Armor",
-					"source": "XPHB"
-				},
-				{
-					"name": "Segmented Plate Armor",
 					"source": "XPHB"
 				}
 			],
@@ -4036,7 +3420,7 @@
 			"inherits": {
 				"namePrefix": "Efreeti ",
 				"source": "XDMG",
-				"page": 264,
+				"page": 257,
 				"basicRules2024": true,
 				"immune": [
 					"fire"
@@ -4045,21 +3429,8 @@
 				"reqAttune": true,
 				"grantsLanguage": true,
 				"bonusAc": "+3",
-				"modifySpeed": {
-					"bonus": {
-						"*": 10
-					}
-				},
 				"entries": [
-					"While attuned to this armor, you know Primordial. While wearing this armor, you gain a {=bonusAc} bonus to {@variantrule Armor Class|XPHB} and following benefits.",
-					{
-						"type": "list",
-						"items": [
-							"You have {@variantrule Immunity|XPHB} to Fire damage",
-							"Your movement speed increases by 10 feet"
-						]
-					},
-					"In addition, you can stand on and move across molten rock as if it were solid ground."
+					"While wearing this armor, you gain a {=bonusAc} bonus to {@variantrule Armor Class|XPHB}, you have {@variantrule Immunity|XPHB} to Fire damage, and you know Primordial. In addition, you can stand on and move across molten rock as if it were solid ground."
 				],
 				"lootTables": [
 					"Armaments - Legendary|XDMG"
@@ -4104,13 +3475,14 @@
 		{
 			"name": "Energy Bow",
 			"type": "GV|XDMG",
-			"typeAlt": "R|XPHB",
-			"property": [
-				"AP|XDMG"
-			],
 			"requires": [
 				{
-					"bow": true
+					"name": "Longbow",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortbow",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -4191,15 +3563,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a cantrip. The cantrip is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=0} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
-						]
-					}
+					"Bound into this armor is a cantrip. The cantrip is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=0} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
 				],
 				"spellScrollLevel": 0
 			}
@@ -4228,15 +3593,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 1 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=1} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
-						]
-					}
+					"Bound into this armor is a level 1 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=1} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
 				],
 				"spellScrollLevel": 1
 			}
@@ -4265,15 +3623,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 2 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=2} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
-						]
-					}
+					"Bound into this armor is a level 2 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=2} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
 				],
 				"spellScrollLevel": 2
 			}
@@ -4302,15 +3653,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 3 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=3} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
-						]
-					}
+					"Bound into this armor is a level 3 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=3} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
 				],
 				"spellScrollLevel": 3
 			}
@@ -4339,15 +3683,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 4 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=4} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
-						]
-					}
+					"Bound into this armor is a level 4 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=4} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
 				],
 				"spellScrollLevel": 4
 			}
@@ -4376,15 +3713,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 5 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=5} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
-						]
-					}
+					"Bound into this armor is a level 5 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=5} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
 				],
 				"spellScrollLevel": 5
 			}
@@ -4413,15 +3743,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 6 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=5} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
-						]
-					}
+					"Bound into this armor is a level 6 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=6} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
 				],
 				"spellScrollLevel": 6
 			}
@@ -4450,15 +3773,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 7 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=7} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
-						]
-					}
+					"Bound into this armor is a level 7 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=7} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
 				],
 				"spellScrollLevel": 7
 			}
@@ -4487,15 +3803,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this armor is a level 8 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=8} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
-						]
-					}
+					"Bound into this armor is a level 8 spell. The spell is determined when the armor is created and must belong to the {@filter Abjuration or Illusion|spells|school=A;I|level=8} school of magic. The armor has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
 				],
 				"spellScrollLevel": 8
 			}
@@ -4509,9 +3818,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4524,15 +3830,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a cantrip. The cantrip is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=0} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
-						]
-					}
+					"Bound into this weapon is a cantrip. The cantrip is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=0} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
 				],
 				"spellScrollLevel": 0
 			}
@@ -4546,9 +3845,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4561,15 +3857,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 1 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=1} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
-						]
-					}
+					"Bound into this weapon is a level 1 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=1} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
 				],
 				"spellScrollLevel": 1
 			}
@@ -4583,9 +3872,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4598,15 +3884,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 2 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=2} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
-						]
-					}
+					"Bound into this weapon is a level 2 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=2} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 13, and its attack bonus is {@hit 5}."
 				],
 				"spellScrollLevel": 2
 			}
@@ -4620,9 +3899,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4635,15 +3911,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 3 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=3} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
-						]
-					}
+					"Bound into this weapon is a level 3 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=3} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
 				],
 				"spellScrollLevel": 3
 			}
@@ -4657,9 +3926,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4672,15 +3938,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 4 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=4} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
-						]
-					}
+					"Bound into this weapon is a level 4 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=4} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 15, and its attack bonus is {@hit 7}."
 				],
 				"spellScrollLevel": 4
 			}
@@ -4694,9 +3953,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4709,15 +3965,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 5 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=5} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
-						]
-					}
+					"Bound into this weapon is a level 5 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=5} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
 				],
 				"spellScrollLevel": 5
 			}
@@ -4731,9 +3980,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4746,15 +3992,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 6 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=5} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
-						]
-					}
+					"Bound into this weapon is a level 6 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=6} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 17, and its attack bonus is {@hit 9}."
 				],
 				"spellScrollLevel": 6
 			}
@@ -4768,9 +4007,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4783,15 +4019,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 7 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=7} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
-						]
-					}
+					"Bound into this weapon is a level 7 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=7} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
 				],
 				"spellScrollLevel": 7
 			}
@@ -4805,9 +4034,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -4820,15 +4046,8 @@
 				"rechargeAmount": "{@dice 1d6}",
 				"charges": 6,
 				"entries": [
-					"Bound into this weapon is a level 8 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=8} school of magic.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While wearing the weapon, you can expend 1 charge to cast its spell.",
-							"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
-						]
-					}
+					"Bound into this weapon is a level 8 spell. The spell is determined when the weapon is created and must belong to the {@filter Conjuration, Divination, Evocation, Necromancy, or Transmutation|spells|school=C;D;V;N;T|level=8} school of magic. The weapon has 6 charges and regains {@dice 1d6} expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.",
+					"The spell's saving throw DC is 18, and its attack bonus is {@hit 10}."
 				],
 				"spellScrollLevel": 8
 			}
@@ -4836,13 +4055,21 @@
 		{
 			"name": "Executioner's Axe",
 			"type": "GV|XDMG",
-			"typeAlt": "M|XPHB",
 			"requires": [
 				{
-					"axe": true
+					"name": "Battleaxe",
+					"source": "XPHB"
+				},
+				{
+					"name": "Greataxe",
+					"source": "XPHB"
 				},
 				{
 					"name": "Halberd",
+					"source": "XPHB"
+				},
+				{
+					"name": "Handaxe",
 					"source": "XPHB"
 				}
 			],
@@ -4896,13 +4123,7 @@
 				"entries": [
 					"This colorful, flowery armor was forged in the Feywild and is infused with that plane's captivating magic.",
 					"While wearing this armor, you have advantage on saving throws you make to avoid or end the {@condition charmed} condition on yourself.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"This armor has 3 charges. You can use an action to expend a charge to cast the {@spell Compulsion} spell (save {@dc 15}) from this armor. The armor regains {@dice 1d3} expended charges daily at dawn."
-						]
-					}
+					"This armor has 3 charges. You can use an action to expend a charge to cast the {@spell Compulsion} spell (save {@dc 15}) from this armor. The armor regains {@dice 1d3} expended charges daily at dawn."
 				],
 				"attachedSpells": {
 					"charges": {
@@ -5013,14 +4234,14 @@
 						"items": [
 							{
 								"type": "item",
-								"name": "Fool's Feint: Once per Dawn",
+								"name": "Fool's Feint",
 								"entries": [
 									"As a bonus action, you can feint, choosing a creature within 5 feet of you as your target. Until the start of your next turn, you have advantage on attack rolls against the target. Once this bonus action is used, it can't be used again until the next dawn."
 								]
 							},
 							{
 								"type": "item",
-								"name": "Misdirect: Once per Dawn",
+								"name": "Misdirect",
 								"entries": [
 									"When a creature within 60 feet of you targets you with an attack roll, you can use your reaction to require that creature to make a {@dc 15} Intelligence saving throw. On a failed save, the attack instead targets another creature of your choice that is within the attacker's reach. Once this reaction has been used, it can't be used again until the next dawn."
 								]
@@ -5101,13 +4322,28 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -5118,20 +4354,10 @@
 				"basicRules2024": true,
 				"rarity": "very rare",
 				"reqAttune": true,
-				"recharge": "special",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"When you hit with an attack roll using this magic weapon, the target takes an extra {@damage 1d6} Cold damage. In addition, while you hold the weapon, you have {@variantrule Resistance|XPHB} to Fire damage.",
 					"In freezing temperatures, the weapon sheds {@variantrule Bright Light|XPHB} in a 10-foot radius and {@variantrule Dim Light|XPHB} for an additional 10 feet.",
-					{
-						"type": "entries",
-						"name": "Extinguishing Flames: Once per Hour",
-						"entries": [
-							"When you draw this weapon, you can extinguish all nonmagical flames within 30 feet of yourself.",
-							"Once used, this property can't be used again for 1 hour."
-						]
-					}
+					"When you draw this weapon, you can extinguish all nonmagical flames within 30 feet of yourself. Once used, this property can't be used again for 1 hour."
 				],
 				"light": [
 					{
@@ -5217,9 +4443,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -5260,14 +4483,10 @@
 				"rarity": "rare",
 				"reqAttune": true,
 				"bonusWeapon": "+1",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"This silver-and-black bow is engraved with the phases of the moon. You gain a {=bonusWeapon} bonus to attack and damage rolls made with this magic weapon.",
 					"When you hit with a ranged attack roll using this magic bow, the target takes an extra {@damage 1d6} radiant damage. If you load no ammunition in the weapon, it produces its own, automatically creating one piece of magic ammunition when you make a ranged attack with it. The ammunition created by the bow vanishes the instant after it hits or misses a target.",
-					"While wielding this magic bow, you can use a bonus action to enter a semi-incorporeal state until the start of your next turn. While semi-incorporeal, you have resistance to bludgeoning, piercing, and slashing damage.",
-					"Once this bonus action is used, it can't be used again until the next dawn."
+					"While wielding this magic bow, you can use a bonus action to enter a semi-incorporeal state until the start of your next turn. While semi-incorporeal, you have resistance to bludgeoning, piercing, and slashing damage. Once this bonus action is used, it can't be used again until the next dawn."
 				]
 			}
 		},
@@ -5306,13 +4525,7 @@
 				"entries": [
 					"This intricate grayscale armor was forged in the Shadowfell and is infused with that plane's gloom.",
 					"While you're wearing this armor, you have advantage on saving throws you make to avoid or end the frightened condition on yourself.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"This armor has 3 charges. You can expend a charge to cast the {@spell Calm Emotions} spell (save {@dc 15}) from the armor. This armor regains {@dice 1d3} expended charges daily at dawn."
-						]
-					}
+					"This armor has 3 charges. You can expend a charge to cast the {@spell Calm Emotions} spell (save {@dc 15}) from the armor. This armor regains {@dice 1d3} expended charges daily at dawn."
 				],
 				"attachedSpells": {
 					"charges": {
@@ -5332,10 +4545,6 @@
 				},
 				{
 					"type": "AF|XDMG"
-				},
-				{
-					"name": "Halfling Skiprocks",
-					"source": "XPHB"
 				}
 			],
 			"ammo": true,
@@ -5345,68 +4554,8 @@
 				"page": 119,
 				"rarity": "uncommon",
 				"entries": [
-					"If this piece of magic ammunition hits a creature and deals damage, the target makes a {@dc 13} Charisma saving throw. On a failed save, the target can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn, as it sputters and rages impotently.",
-					{
-						"type": "entries",
-						"name": "Once per Dawn",
-						"entries": [
-							"If a target makes the save, you can use this piece of ammunition again once its back in your possession. After this piece impacts a target's reaction, it cannot be used as a piece of magical ammunition until the following dawn."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Ranged Weapons",
-						"entries": [
-							"This magical ammunition is fired from mundane ranged weapons. If you use a magical weapon, you must choose between the weapon's effects or the ammunition's effects.",
-							"If you choose to use both, this ammunition will become nonmagical when the ammunition hits the target. Additionally, it has a {@chance 25} chance of disintigrating on impact."
-						]
-					}
+					"If this piece of magic ammunition hits a creature and deals damage, the target makes a {@dc 13} Charisma saving throw. On a failed save, the target can't take {@variantrule Reaction|XPHB|Reactions} until the start of its next turn, as it sputters and rages impotently. Once it hits a target, the ammunition is no longer magical."
 				]
-			}
-		},
-		{
-			"name": "Grave Reaper",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"name": "Scythe",
-					"source": "XPHB"
-				},
-				{
-					"name": "Sickle",
-					"source": "XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Grave Reaper ",
-				"source": "AU",
-				"page": 119,
-				"type": "M|XPHB",
-				"rarity": "legendary",
-				"reqAttune": true,
-				"weight": 2,
-				"bonusWeapon": "+2",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
-				"entries": [
-					"You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon. When you hit a creature with it, the target takes an extra {@damage 2d8} Necrotic damage.",
-					{
-						"type": "entries",
-						"name": "Soul Lantern: Once per Dawn",
-						"entries": [
-							"While holding this weapon, you can cast the {@spell Spirit Lantern|AU} spell. When you cast the spell using the weapon, the conjured lantern can hold up to five soul fragments, and the spell's save DC is 17.",
-							"Once the weapon has been used to cast the spell, it can't be used to cast it again until the next dawn."
-						]
-					}
-				],
-				"attachedSpells": {
-					"daily": {
-						"1e": [
-							"spirit lantern|au"
-						]
-					}
-				}
 			}
 		},
 		{
@@ -5414,7 +4563,12 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"hammer": true
+					"name": "Maul",
+					"source": "XPHB"
+				},
+				{
+					"name": "Warhammer",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -5434,14 +4588,8 @@
 				"charges": 5,
 				"entries": [
 					"You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.",
-					{
-						"type": "entries",
-						"name": "Charges",
-						"entries": [
-							"The weapon has 5 charges. You can expend 1 charge and make a ranged attack with the weapon, hurling it as if it had {@itemProperty T|XPHB|Thrown} with a normal range of 20 feet and a long range of 60 feet.",
-							"If the attack hits, the weapon unleashes a thunderclap audible out to 300 feet. The target and every creature within 30 feet of it other than you must succeed on a {@dc 17} Constitution saving throw or have the {@condition Stunned|XPHB} condition until the end of your next turn. Immediately after hitting or missing, the weapon flies back to your hand. The weapon regains {@dice 1d4 + 1} expended charges daily at dawn."
-						]
-					},
+					"The weapon has 5 charges. You can expend 1 charge and make a ranged attack with the weapon, hurling it as if it had {@itemProperty T|XPHB|Thrown} with a normal range of 20 feet and a long range of 60 feet.",
+					"If the attack hits, the weapon unleashes a thunderclap audible out to 300 feet. The target and every creature within 30 feet of it other than you must succeed on a {@dc 17} Constitution saving throw or have the {@condition Stunned|XPHB} condition until the end of your next turn. Immediately after hitting or missing, the weapon flies back to your hand. The weapon regains {@dice 1d4 + 1} expended charges daily at dawn.",
 					{
 						"type": "entries",
 						"name": "Giant's Bane",
@@ -5549,9 +4697,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -5844,56 +4989,6 @@
 			}
 		},
 		{
-			"name": "Instrument of Illusions",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "INS|XPHB"
-				}
-			],
-			"inherits": {
-				"nameSuffix": " of Illusions",
-				"source": "XDMG",
-				"page": 271,
-				"rarity": "common",
-				"wondrous": true,
-				"entries": [
-					"While you are playing this {@item musical instrument|XPHB}, you can take a {@action Magic|XPHB} action to create harmless, illusory visual effects within a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the instrument. If you are a Bard, the size of the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} increases to 15 feet. Sample visual effects include luminous musical notes, a spectral dancer, butterflies, and gently falling snow. The magical effects have neither substance nor sound, and they are obviously illusory. The effects end when you stop playing."
-				],
-				"lootTables": [
-					"Arcana - Common|XDMG",
-					"Implements - Common|XDMG"
-				]
-			},
-			"hasFluffImages": true
-		},
-		{
-			"name": "Instrument of Scribing",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "INS|XPHB"
-				}
-			],
-			"inherits": {
-				"nameSuffix": " of Scribing",
-				"source": "XDMG",
-				"page": 271,
-				"rarity": "common",
-				"wondrous": true,
-				"recharge": "dawn",
-				"rechargeAmount": 3,
-				"charges": 3,
-				"entries": [
-					"This {@item musical instrument|XPHB} has 3 charges and regains all expended charges daily at dawn. While you are playing it, you can take a {@action Magic|XPHB} action to expend 1 charge and write a magical message on a nonmagical object or surface that you can see within 30 feet of yourself. The message can be up to six words long and is written in a language you know. If you are a Bard, you can scribe an additional seven words and make the message glow faintly, allowing it to be seen in nonmagical {@variantrule Darkness|XPHB}. Casting the {@spell Dispel Magic|XPHB} spell on the message erases it. Otherwise, the message fades away after 24 hours."
-				],
-				"lootTables": [
-					"Arcana - Common|XDMG",
-					"Implements - Common|XDMG"
-				]
-			}
-		},
-		{
 			"name": "Last Stand Armor",
 			"type": "GV|DMG",
 			"requires": [
@@ -6047,20 +5142,31 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Longsword",
+					"source": "XPHB"
 				},
 				{
-					"name": "Scythe",
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
 					"source": "XPHB"
 				},
 				{
 					"name": "Sickle",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
 					"source": "XPHB"
 				}
 			],
@@ -6079,18 +5185,16 @@
 					"You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. While the weapon is on your person, you also gain a {=bonusSavingThrow} bonus to saving throws.",
 					{
 						"type": "entries",
-						"name": "Luck: Once per Dawn",
+						"name": "Luck",
 						"entries": [
-							"If the weapon is on your person, you can call on its luck (no action required) to reroll one failed {@variantrule D20 Test|XPHB} if you don't have the {@condition Incapacitated|XPHB} condition. You must use the second roll.",
-							"Once used, this property can't be used again until the next dawn."
+							"If the weapon is on your person, you can call on its luck (no action required) to reroll one failed {@variantrule D20 Test|XPHB} if you don't have the {@condition Incapacitated|XPHB} condition. You must use the second roll. Once used, this property can't be used again until the next dawn."
 						]
 					},
 					{
 						"type": "entries",
-						"name": "Wish (1 Charge)",
+						"name": "Wish",
 						"entries": [
-							"The weapon has {@dice 1d3} charges. While holding it, you can expend 1 charge and cast {@spell Wish|XPHB} from it.",
-							"Once used, this property can't be used again until the next dawn. The weapon loses this property if it has no charges."
+							"The weapon has {@dice 1d3} charges. While holding it, you can expend 1 charge and cast {@spell Wish|XPHB} from it. Once used, this property can't be used again until the next dawn. The weapon loses this property if it has no charges."
 						]
 					}
 				],
@@ -6106,53 +5210,6 @@
 				]
 			},
 			"hasFluffImages": true
-		},
-		{
-			"name": "Marid Chain",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"name": "Chain Mail",
-					"source": "XPHB"
-				},
-				{
-					"name": "Chain Shirt",
-					"source": "XPHB"
-				}
-			],
-			"inherits": {
-				"namePrefix": "Marid ",
-				"source": "XDMG",
-				"page": 264,
-				"basicRules2024": true,
-				"resist": [
-					"acid",
-					"cold"
-				],
-				"rarity": "legendary",
-				"reqAttune": true,
-				"grantsLanguage": true,
-				"bonusAc": "+3",
-				"modifySpeed": {
-					"equal": {
-						"swim": "walk"
-					}
-				},
-				"entries": [
-					"While attuned to this armor, you know Primordial. While wearing this armor, you gain a {=bonusAc} bonus to {@variantrule Armor Class|XPHB} and following benefits.",
-					{
-						"type": "list",
-						"items": [
-							"You have {@variantrule Resistance|XPHB} to {@variantrule Damage Types|XPHB|Acid and Cold} damage",
-							"You gain a swim speed equal to your walking speed."
-						]
-					},
-					"In addition, you are always under the effects of a {@spell Water Walk|XPHB} spell, however, you cannot use this benefit to walk across molten rock."
-				],
-				"lootTables": [
-					"Armaments - Legendary|XDMG"
-				]
-			}
 		},
 		{
 			"name": "Mariner's Armor",
@@ -6208,19 +5265,9 @@
 				"source": "XDMG",
 				"page": 278,
 				"rarity": "uncommon",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
-					"The armor is decorated with fish and shell motifs. While wearing this armor, you have a {@variantrule Swim Speed|XPHB} equal to your {@variantrule Speed|XPHB}.",
-					{
-						"type": "entries",
-						"name": "Underwater Healing: Once per Dawn",
-						"entries": [
-							"In addition, if you start your turn underwater with 0 {@variantrule Hit Points|XPHB}, you immediately regain {@dice 1d4} {@variantrule Hit Points|XPHB}.",
-							"The armor can't heal anyone again until the next dawn."
-						]
-					}
+					"While wearing this armor, you have a {@variantrule Swim Speed|XPHB} equal to your {@variantrule Speed|XPHB}. In addition, if you start your turn underwater with 0 {@variantrule Hit Points|XPHB}, you immediately regain {@dice 1d4} {@variantrule Hit Points|XPHB}. The armor can't heal anyone again until the next dawn.",
+					"The armor is decorated with fish and shell motifs."
 				],
 				"lootTables": [
 					"Armaments - Uncommon|XDMG",
@@ -6372,7 +5419,7 @@
 			"inherits": {
 				"namePrefix": "Mithral ",
 				"source": "XDMG",
-				"page": 278,
+				"page": 279,
 				"srd52": true,
 				"basicRules2024": true,
 				"rarity": "uncommon",
@@ -6483,16 +5530,13 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"rapier": true
-				},
-				{
 					"sword": true
 				}
 			],
 			"inherits": {
 				"namePrefix": "Moon-Touched ",
 				"source": "XDMG",
-				"page": 279,
+				"page": 280,
 				"rarity": "common",
 				"entries": [
 					"In {@variantrule Darkness|XPHB}, the unsheathed blade of this weapon sheds moonlight, creating {@variantrule Bright Light|XPHB} in a 15-foot radius and {@variantrule Dim Light|XPHB} for an additional 15 feet."
@@ -6514,9 +5558,6 @@
 			"name": "Moonblade",
 			"type": "GV|XDMG",
 			"requires": [
-				{
-					"type": "CElf|XPHB"
-				},
 				{
 					"name": "Greatsword",
 					"source": "XPHB"
@@ -6666,9 +5707,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -6682,23 +5720,12 @@
 				"bonusWeapon": "+2",
 				"charges": "{@dice 1d8 + 1}",
 				"entries": [
-					"You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon. The weapon has {@dice 1d8 + 1} charges. ",
+					"You gain a +2 bonus to attack rolls and damage rolls made with this magic weapon.",
 					{
 						"type": "entries",
-						"name": "Life Stealing (1 Charge)",
+						"name": "Life Stealing",
 						"entries": [
-							"When you attack a creature that has fewer than 100 {@variantrule Hit Points|XPHB} with this weapon and roll a 20 on the {@dice d20} for the attack roll, the creature must succeed on a {@dc 15} Constitution saving throw or be slain instantly as the sword tears its life force from its body. Constructs and Undead succeed on the save automatically. The weapon loses 1 charge if the creature is slain.",
-							{
-								"type": "list",
-								"style": "list-hang-notitle",
-								"items": [
-									{
-										"type": "item",
-										"name": "No Regaining Charges",
-										"entry": "When the weapon has no charges remaining, it loses this Life Stealing property."
-									}
-								]
-							}
+							"The weapon has {@dice 1d8 + 1} charges. When you attack a creature that has fewer than 100 {@variantrule Hit Points|XPHB} with this weapon and roll a 20 on the {@dice d20} for the attack roll, the creature must succeed on a {@dc 15} Constitution saving throw or be slain instantly as the sword tears its life force from its body. Constructs and Undead succeed on the save automatically. The weapon loses 1 charge if the creature is slain. When the weapon has no charges remaining, it loses this property."
 						]
 					}
 				],
@@ -6713,7 +5740,12 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"bow": true
+					"name": "Longbow",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortbow",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -7010,22 +6042,11 @@
 				{
 					"name": "Plate Armor",
 					"source": "XPHB"
-				},
-				{
-					"name": "Segmented Plate Armor",
-					"source": "XPHB"
 				}
 			],
 			"entries": [
 				"{@note * This generic variant has the same name and source as the item {@item Plate Armor of Etherealness|XDMG}}.",
-				{
-					"type": "entries",
-					"name": "Etherealness: Once per Dawn",
-					"entries": [
-						"While you're wearing this armor, you can take a {@action Magic|XPHB} action and use a command word to gain the effect of the {@spell Etherealness|XPHB} spell. The spell ends immediately if you remove the armor or take a {@action Magic|XPHB} action to repeat the command word.",
-						"This property of the armor can't be used again until the next dawn."
-					]
-				}
+				"While you're wearing this armor, you can take a {@action Magic|XPHB} action and use a command word to gain the effect of the {@spell Etherealness|XPHB} spell. The spell ends immediately if you remove the armor or take a {@action Magic|XPHB} action to repeat the command word. This property of the armor can't be used again until the next dawn."
 			],
 			"inherits": {
 				"nameSuffix": " of Etherealness",
@@ -7035,18 +6056,8 @@
 				"basicRules2024": true,
 				"rarity": "legendary",
 				"reqAttune": true,
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
-					{
-						"type": "entries",
-						"name": "Etherealness: Once per Dawn",
-						"entries": [
-							"While you're wearing this armor, you can take a {@action Magic|XPHB} action and use a command word to gain the effect of the {@spell Etherealness|XPHB} spell. The spell ends immediately if you remove the armor or take a {@action Magic|XPHB} action to repeat the command word.",
-							"This property of the armor can't be used again until the next dawn."
-						]
-					}
+					"While you're wearing this armor, you can take a {@action Magic|XPHB} action and use a command word to gain the effect of the {@spell Etherealness|XPHB} spell. The spell ends immediately if you remove the armor or take a {@action Magic|XPHB} action to repeat the command word. This property of the armor can't be used again until the next dawn."
 				],
 				"attachedSpells": {
 					"daily": {
@@ -7245,10 +6256,6 @@
 				{
 					"weaponCategory": "martial",
 					"property": "A|XPHB"
-				},
-				{
-					"weaponCategory": "specialized",
-					"property": "A|XPHB"
 				}
 			],
 			"inherits": {
@@ -7309,10 +6316,6 @@
 				},
 				{
 					"weaponCategory": "martial",
-					"property": "T|XPHB"
-				},
-				{
-					"weaponCategory": "specialized",
 					"property": "T|XPHB"
 				}
 			],
@@ -7447,33 +6450,6 @@
 			"hasFluffImages": true
 		},
 		{
-			"name": "Shields of Corvids",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "S|XPHB"
-				}
-			],
-			"inherits": {
-				"nameSuffix": " of Corvids",
-				"source": "XDMG",
-				"page": 304,
-				"type": "S|XPHB",
-				"rarity": "uncommon",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
-				"entries": [
-					"While holding this shield, you can speak its command work to summon a {@creature Swarm of Ravens|XMM} as a {@action Magic|XPHB|Magic Action}. For up to 12 hours, these birds will scout terrain, warn you of enemies, and keep watch while you sleep. They do not engage in combat on your behalf and flee if attacked or threatened. After the duration, the shield cannot summon another swarm until the next day.",
-					"In addition, while holding the shield, you gain the ability to speak with crows, ravens, and other corvids."
-				],
-				"lootTables": [
-					"Armaments - Uncommon|XDMG",
-					"Implements - Uncommon|XDMG"
-				]
-			}
-		},
-		{
 			"name": "Silvered Ammunition",
 			"type": "GV|DMG",
 			"requires": [
@@ -7501,46 +6477,9 @@
 				"namePrefix": "Silvered ",
 				"source": "PHB",
 				"page": 148,
-				"reprintedAs": [
-					"Silvered Ammunition|XDMG"
-				],
 				"basicRules": true,
 				"tier": "minor",
 				"rarity": "unknown"
-			}
-		},
-		{
-			"name": "Silvered Ammunition",
-			"type": "GV|XDMG",
-			"requires": [
-				{
-					"type": "A"
-				},
-				{
-					"type": "AF|DMG"
-				},
-				{
-					"type": "A|XPHB"
-				},
-				{
-					"type": "AF|XDMG"
-				}
-			],
-			"excludes": {
-				"cellEnergy": true
-			},
-			"ammo": true,
-			"inherits": {
-				"namePrefix": "Silvered ",
-				"source": "XDMG",
-				"page": 304,
-				"rarity": "common",
-				"entries": [
-					"An alchemical process has bonded silver to this ammunition, making it magical. When you score a {@variantrule Critical Hit|XPHB} with it against a creature that is shape-shifted, the weapon deals one additional die of damage."
-				],
-				"lootTables": [
-					"Armaments - Common|XDMG"
-				]
 			}
 		},
 		{
@@ -7583,9 +6522,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -7594,7 +6530,7 @@
 				"page": 304,
 				"rarity": "common",
 				"entries": [
-					"An alchemical process has bonded silver to this weapon, making it magical. When you score a {@variantrule Critical Hit|XPHB} with it against a creature that is shape-shifted, the weapon deals one additional die of damage."
+					"An alchemical process has bonded silver to this magic weapon. When you score a {@variantrule Critical Hit|XPHB} with it against a creature that is shape-shifted, the weapon deals one additional die of damage."
 				],
 				"lootTables": [
 					"Armaments - Common|XDMG"
@@ -7617,13 +6553,7 @@
 				"reqAttune": true,
 				"entries": [
 					"This weapon is decorated with dragon heads, claws, wings, scales, or Draconic letters. When it steeps in a dragon's hoard, it absorbs the energy of the dragon's breath weapon and deals damage of that type with its special properties.",
-					{
-						"type": "entries",
-						"name": "Slumbering",
-						"entries": [
-							"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon."
-						]
-					}
+					"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon."
 				]
 			}
 		},
@@ -7662,9 +6592,6 @@
 				},
 				{
 					"type": "HA|XPHB"
-				},
-				{
-					"type": "AP|XPHB"
 				}
 			],
 			"inherits": {
@@ -7686,20 +6613,27 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"bow": true
-				},
-				{
-					"crossbow": true
-				},
-				{
-					"firearm": true
-				},
-				{
-					"name": "Sling",
+					"name": "Heavy Crossbow",
 					"source": "XPHB"
 				},
 				{
-					"name": "Slingshot",
+					"name": "Light Crossbow",
+					"source": "XPHB"
+				},
+				{
+					"name": "Longbow",
+					"source": "XPHB"
+				},
+				{
+					"name": "Musket",
+					"source": "XPHB"
+				},
+				{
+					"name": "Pistol",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortbow",
 					"source": "XPHB"
 				}
 			],
@@ -7738,9 +6672,6 @@
 						"spellcasting": true
 					}
 				],
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"Channels bearing arcane runes intersect across this armor, which is favored by spellcasting Thayan knights.",
 					{
@@ -7752,10 +6683,9 @@
 					},
 					{
 						"type": "entries",
-						"name": "Resurgent Power: Once per Dawn",
+						"name": "Resurgent Power",
 						"entries": [
-							"When you finish a {@variantrule Short Rest|XPHB} while wearing this armor, you can choose a number of expended spell slots to recover. The spell slots' levels must have a combined total equal to 3 or less. For example, you can recover one level 3 spell slot or three level 1 spell slots.",
-							"Once used, this property can't be used again until the next dawn."
+							"When you finish a {@variantrule Short Rest|XPHB} while wearing this armor, you can choose a number of expended spell slots to recover. The spell slots' levels must have a combined total equal to 3 or less. For example, you can recover one level 3 spell slot or three level 1 spell slots. Once used, this property can't be used again until the next dawn."
 						]
 					}
 				]
@@ -7779,8 +6709,7 @@
 				"rechargeAmount": "{@dice 1d3}",
 				"charges": 3,
 				"entries": [
-					"This crossbow is crafted from blackened wood, and its limbs bear pearl inlays depicting constellations. You ignore the loading property with this crossbow. If you load no ammunition in the weapon, it produces its own, automatically creating one piece of magic ammunition when you make a ranged attack with it. The ammunition created by the weapon vanishes the instant after it hits or misses a target.",
-					"The crossbow has 3 charges and regains {@dice 1d3} expended charges daily at dawn.",
+					"This crossbow is crafted from blackened wood, and its limbs bear pearl inlays depicting constellations. You ignore the loading property with this crossbow. If you load no ammunition in the weapon, it produces its own, automatically creating one piece of magic ammunition when you make a ranged attack with it. The ammunition created by the weapon vanishes the instant after it hits or misses a target. The crossbow has 3 charges and regains {@dice 1d3} expended charges daily at dawn.",
 					{
 						"type": "entries",
 						"name": "Constellations",
@@ -7835,20 +6764,8 @@
 				"bonusWeapon": "+1",
 				"entries": [
 					"This weapon is decorated with dragon heads, claws, wings, scales, or Draconic letters. When it steeps in a dragon's hoard, it absorbs the energy of the dragon's breath weapon and deals damage of that type with its special properties.",
-					{
-						"type": "entries",
-						"name": "Slumbering",
-						"entries": [
-							"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Stirring",
-						"entries": [
-							"You gain a {=bonusWeapon} bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 1d6} damage of the type dealt by the dragon's breath weapon."
-						]
-					}
+					"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon.",
+					"You gain a {=bonusWeapon} bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 1d6} damage of the type dealt by the dragon's breath weapon."
 				]
 			}
 		},
@@ -8010,13 +6927,28 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -8120,10 +7052,20 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Greatsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -8159,13 +7101,9 @@
 				"rarity": "legendary",
 				"reqAttune": true,
 				"bonusWeapon": "+3",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"You gain a {=bonusWeapon} bonus to attack and damage rolls made with this magic sword.",
-					"This sword can tear the fabric of reality, creating a temporary rift between planes. You can use your action to choose a different plane of existence from the one you're on and slice through an unoccupied space within 5 feet of yourself, creating a rift to that other plane. The rift can be up to 10 feet high and 10 feet wide, and it lasts for 1 minute.",
-					"Once this property is used, it can't be used again until the next dawn.",
+					"This sword can tear the fabric of reality, creating a temporary rift between planes. You can use your action to choose a different plane of existence from the one you're on and slice through an unoccupied space within 5 feet of yourself, creating a rift to that other plane. The rift can be up to 10 feet high and 10 feet wide, and it lasts for 1 minute. Once this property is used, it can't be used again until the next dawn.",
 					"You can specify a target destination, such as the City of Brass on the Elemental Plane of Fire or the palace of Dispater on the second layer of the Nine Hells, and the rift opens in or near that destination (DM's discretion). If you are trying to reach the City of Brass, for example, the rift might appear on the Street of Steel, before the Gate of Ashes, or facing the city from across the Sea of Fire, at the DM's discretion.",
 					"Anything that enters the rift is instantly transported to the other plane, appearing in the unoccupied space nearest to the rift."
 				]
@@ -8220,13 +7158,28 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -8288,13 +7241,28 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"rapier": true
+					"name": "Greatsword",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Rapier",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shortsword",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -8318,26 +7286,27 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"dagger": true
+					"name": "Dagger",
+					"source": "XPHB"
 				},
 				{
-					"rapier": true
+					"name": "Rapier",
+					"source": "XPHB"
 				},
 				{
-					"spear": true
+					"name": "Scimitar",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
-				},
-				{
-					"type": "CElf|XPHB"
+					"name": "Shortsword",
+					"source": "XPHB"
 				},
 				{
 					"name": "Sickle",
 					"source": "XPHB"
 				},
 				{
-					"name": "Scythe",
+					"name": "Spear",
 					"source": "XPHB"
 				}
 			],
@@ -8347,17 +7316,13 @@
 				"page": 314,
 				"rarity": "common",
 				"reqAttune": true,
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"While this weapon is on your person, you understand the non-written communication of all Fey, and they understand yours.",
 					{
 						"type": "entries",
-						"name": "Secret Message: Once per Dawn",
+						"name": "Secret Message",
 						"entries": [
-							"As a {@action Magic|XPHB} action, you can use the weapon to cast {@spell Message|XPHB}.",
-							"Once this property is used, it can't be used again until the next dawn."
+							"As a {@action Magic|XPHB} action, you can use the weapon to cast {@spell Message|XPHB}. Once this property is used, it can't be used again until the next dawn."
 						]
 					}
 				],
@@ -8380,7 +7345,16 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"sword": true
+					"name": "Greatsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -8412,10 +7386,9 @@
 					},
 					{
 						"type": "entries",
-						"name": "Resurgent Warrior: Once per Dawn",
+						"name": "Resurgent Warrior",
 						"entries": [
-							"If you're reduced to 0 {@variantrule Hit Points|XPHB} but not killed outright while holding this sword, you can drop to 1 {@variantrule Hit Points|XPHB|Hit Point} instead.",
-							"Once used, this property can't be used again until the next dawn."
+							"If you're reduced to 0 {@variantrule Hit Points|XPHB} but not killed outright while holding this sword, you can drop to 1 {@variantrule Hit Points|XPHB|Hit Point} instead. Once used, this property can't be used again until the next dawn."
 						]
 					}
 				],
@@ -8449,9 +7422,6 @@
 				"rarity": "very rare",
 				"reqAttune": true,
 				"bonusAc": "+1",
-				"recharge": "dawn",
-				"rechargeAmount": 1,
-				"charges": 1,
 				"entries": [
 					"You gain a {=bonusAc} bonus to {@variantrule Armor Class|XPHB} while wearing this armor. The armor is enchanted to look like a scholarly or priestly robe.",
 					{
@@ -8463,11 +7433,11 @@
 					},
 					{
 						"type": "entries",
-						"name": "Grasping Tendrils: Once per Dawn",
+						"name": "Grasping Tendrils",
 						"entries": [
 							"As a {@action Magic|XPHB} action, you can activate the armor, causing the hems of its sleeves and body to extend into ribbonlike tendrils.",
-							"As a {@variantrule Bonus Action|XPHB} while the armor is active, you can force each creature of your choice in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you to make a {@dc 15} Strength saving throw. On a failed save, a creature has the {@condition Grappled|XPHB} condition (escape {@dc 15}) and is pulled up to 20 feet straight toward you. The armor remains active for 1 minute or until you take another {@action Magic|XPHB} action to deactivate it.",
-							"Once you activate the armor, it can't be activated again until the next dawn."
+							"As a {@variantrule Bonus Action|XPHB} while the armor is active, you can force each creature of your choice in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you to make a {@dc 15} Strength saving throw. On a failed save, a creature has the {@condition Grappled|XPHB} condition (escape {@dc 15}) and is pulled up to 20 feet straight toward you.",
+							"The armor remains active for 1 minute or until you take another {@action Magic|XPHB} action to deactivate it. Once you activate the armor, it can't be activated again until the next dawn."
 						]
 					}
 				]
@@ -8483,10 +7453,6 @@
 				},
 				{
 					"weaponCategory": "martial",
-					"type": "M|XPHB"
-				},
-				{
-					"weaponCategory": "specialized",
 					"type": "M|XPHB"
 				}
 			],
@@ -8629,9 +7595,6 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
@@ -8649,31 +7612,6 @@
 				]
 			},
 			"hasFluffImages": true
-		},
-		{
-			"name": "Vine Weapon",
-			"type": "GV|DMG",
-			"requires": [
-				{
-					"net": true
-				},
-				{
-					"whip": true
-				}
-			],
-			"inherits": {
-				"namePrefix": "Vine ",
-				"source": "XDMG",
-				"page": 318,
-				"rarity": "uncommon",
-				"bonusWeapon": "+1",
-				"entries": [
-					"Tightly braided living vines have been rooted to the end of a branch to make this magic weapon. This +1 weapon can be targeted by the {@spell Shillelagh|XPHB} spell and it gains an additional 10 feet to its reach or range, gaining {@variantrule Proficiency|XPHB} in this weapon if you do not already have it."
-				],
-				"lootTables": [
-					"Armaments - Uncommon|XDMG"
-				]
-			}
 		},
 		{
 			"name": "Vorpal Sword",
@@ -8715,10 +7653,20 @@
 			"type": "GV|XDMG",
 			"requires": [
 				{
-					"glaive": true
+					"name": "Glaive",
+					"source": "XPHB"
 				},
 				{
-					"sword": true
+					"name": "Greatsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Longsword",
+					"source": "XPHB"
+				},
+				{
+					"name": "Scimitar",
+					"source": "XPHB"
 				}
 			],
 			"inherits": {
@@ -8757,27 +7705,9 @@
 				"bonusWeapon": "+2",
 				"entries": [
 					"This weapon is decorated with dragon heads, claws, wings, scales, or Draconic letters. When it steeps in a dragon's hoard, it absorbs the energy of the dragon's breath weapon and deals damage of that type with its special properties.",
-					{
-						"type": "entries",
-						"name": "Slumbering",
-						"entries": [
-							"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Stirring",
-						"entries": [
-							"You gain a {=bonusWeapon} bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 2d6} damage of the type dealt by the dragon's breath weapon."
-						]
-					},
-					{
-						"type": "entries",
-						"name": "Wakened: Once per Dawn",
-						"entries": [
-							"As an action, you can unleash a 30-foot cone of destructive energy from the weapon. Each creature in that area must make a {@dc 16} Dexterity saving throw, taking {@damage 8d6} damage of the type dealt by the dragon's breath weapon on a failed save, or half as much damage on a successful one. Once this action is used, it can't be used again until the next dawn."
-						]
-					}
+					"Whenever you roll a 20 on your attack roll with this weapon, each creature of your choice within 5 feet of the target takes 5 damage of the type dealt by the dragon's breath weapon.",
+					"You gain a {=bonusWeapon} bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 2d6} damage of the type dealt by the dragon's breath weapon.",
+					"As an action, you can unleash a 30-foot cone of destructive energy from the weapon. Each creature in that area must make a {@dc 16} Dexterity saving throw, taking {@damage 8d6} damage of the type dealt by the dragon's breath weapon on a failed save, or half as much damage on a successful one. Once this action is used, it can't be used again until the next dawn."
 				]
 			}
 		},
@@ -8825,6 +7755,7 @@
 					"type": "AF|XDMG"
 				}
 			],
+			"ammo": true,
 			"inherits": {
 				"namePrefix": "Walloping ",
 				"source": "XDMG",
@@ -8908,17 +7839,8 @@
 						"type": "entries",
 						"name": "Spellcasting",
 						"entries": [
-							"The weapon has 5 charges and regains {@dice 1d4} expended charges daily at dawn. You can use a bonus action and expend 1 or more of its charges to cast one of the following spells (save {@dc 16}):",
-							{
-								"type": "list",
-								"items": [
-									"{@spell Command} (1 charge)",
-									"{@spell Zone of Truth} (2 charges)",
-									"{@spell Compulsion} (4 charges)",
-									"{@spell Banishment} (4 charges)",
-									"{@spell Dominate Person} (5 charges)"
-								]
-							}
+							"The weapon has 5 charges. You can use a bonus action and expend 1 or more of its charges to cast one of the following spells (save {@dc 16}): {@spell Command} (1 charge), {@spell Zone of Truth} (2 charges), {@spell Compulsion} (4 charges), {@spell Banishment} (4 charges), or {@spell Dominate Person} (5 charges).",
+							"The weapon regains {@dice 1d4} expended charges daily at dawn."
 						]
 					}
 				],
@@ -8982,15 +7904,12 @@
 				},
 				{
 					"weaponCategory": "martial"
-				},
-				{
-					"weaponCategory": "specialized"
 				}
 			],
 			"inherits": {
 				"nameSuffix": " of Warning",
 				"source": "XDMG",
-				"page": 323,
+				"page": 324,
 				"srd52": true,
 				"rarity": "uncommon",
 				"reqAttune": true,
@@ -9073,7 +7992,7 @@
 					"While wearing this armor, you have advantage on Dexterity ({@skill Acrobatics}) checks and Dexterity saving throws as your movements are bolstered by gentle currents of wind.",
 					{
 						"type": "entries",
-						"name": "Invoking the Rune: Once per Dawn",
+						"name": "Invoking the Rune",
 						"entries": [
 							"As an action, you can invoke the armor's rune to cast the {@spell wind wall} spell (save {@dc 15}) with it. Once the rune has been invoked, it can't be invoked again until the next dawn."
 						]

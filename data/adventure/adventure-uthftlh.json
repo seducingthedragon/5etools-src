@@ -1889,7 +1889,7 @@
 						"{@item Potion of Healing|XDMG}",
 						"{@action Study|XPHB}",
 						"{@variantrule Teleportation|XPHB}",
-						"{@variantrule Unarmed Attack|XPHB}",
+						"{@variantrule Unarmed Strike|XPHB}",
 						"{@action Utilize|XPHB}"
 					]
 				},
