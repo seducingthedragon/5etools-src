@@ -278,7 +278,14 @@
 				}
 			],
 			"entries": [
-				"Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can't increase an ability score above 20.",
+				"Your overall abilities have improved. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "ASI",
+					"entries": [
+						"Increase one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can't increase an ability score above 20."
+					]
+				},
 				{
 					"type": "entries",
 					"name": "Repeatable",
@@ -692,8 +699,19 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"category": "O",
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"dex",
+							"wis"
+						],
+						"amount": 1
+					}
+				}
+			],
 			"entries": [
-				"You gain the following benefits.",
+				"Always on the lookout, you gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Initiative Proficiency",
@@ -703,9 +721,71 @@
 				},
 				{
 					"type": "entries",
-					"name": "Initiative Swap",
+					"name": "Avoiding Surprise",
 					"entries": [
-						"Immediately after you roll {@variantrule Initiative|XPHB}, you can swap your {@variantrule Initiative|XPHB} with the {@variantrule Initiative|XPHB} of one willing ally in the same combat. You can't make this swap if you or the ally has the {@condition Incapacitated|XPHB} condition."
+						"You can't be {@status surprised} while you are conscious."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Unseen Advantage",
+					"entries": [
+						"Other creatures do not gain {@variantrule Advantage|XPHB} on {@action Attack|XPHB|Attack Rolls} against you as a result of being unseen by you."
+					]
+				}
+			]
+		},
+		{
+			"name": "Arcane Alliance",
+			"source": "XPHB",
+			"page": 202,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"spellcasting2020": true
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "inherit",
+					"innate": {
+						"_": {
+							"daily": {
+								"1e": [
+									"identify|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				"Your ties to the arcane magic of the world is stronger than most. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Increased Attunement",
+					"entries": [
+						"You can {@variantrule Attunement|XPHB|Attune} to a max of four items at once, instead of three."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Identify",
+					"entries": [
+						"You know the {@spell Identify|XPHB} spell and can cast it once per {@variantrule Long Rest|XPHB} without expending a spell slot or material components. The spell's spellcasting ability is the ability increased by this feat."
 					]
 				}
 			]
@@ -1025,8 +1105,14 @@
 				}
 			],
 			"entries": [
-				"You learn two Wizard cantrips of your choice. {@spell Mage Hand|XPHB} and {@spell Ray of Frost|XPHB} are recommended. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).",
-				"Whenever you gain a level, you can replace one of these cantrips with another Wizard cantrip."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Arcane Cantrips",
+					"entries": [
+						"You learn two Wizard cantrips of your choice. {@spell Mage Hand|XPHB} and {@spell Ray of Frost|XPHB} are recommended. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat). Whenever you gain a level, you can replace one of these cantrips with another Wizard cantrip."
+					]
+				}
 			]
 		},
 		{
@@ -1044,13 +1130,25 @@
 				}
 			],
 			"entries": [
-				"You gain a +2 bonus to attack rolls you make with Ranged weapons."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Improved Aim",
+					"entries": [
+						"You gain a +2 bonus to attack rolls you make with Ranged weapons. You also ignore {@variantrule Cover|XPHB|Half Cover}."
+					]
+				}
 			]
 		},
 		{
 			"name": "Artificer Initiate",
 			"source": "TCE",
 			"page": 79,
+			"ability": [
+				{
+					"int": 1
+				}
+			],
 			"toolProficiencies": [
 				{
 					"anyArtisansTool": 1
@@ -1080,13 +1178,19 @@
 				}
 			],
 			"entries": [
-				"You've learned some of an artificer's inventiveness:",
+				"You've learned some of an artificer's inventiveness and gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"You learn one cantrip of your choice from the {@filter artificer spell list|spells|level=0;1|class=artificer}, and you learn one 1st-level spell of your choice from {@filter that list|spells|level=0;1|class=artificer}. Intelligence is your spellcasting ability for these spells.",
-						"You can cast this feat's 1st-level spell without a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast the spell using any spell slots you have.",
-						"You gain proficiency with one type of {@filter artisan's tools|items|type=artisan's tools} of your choice, and you can use that type of tool as a spellcasting focus for any spell you cast that uses Intelligence as its spellcasting ability."
+					"type": "entries",
+					"name": "Artificer Spells",
+					"entries": [
+						"You learn one cantrip of your choice from the {@filter Artificer spell list|spells|level=0;1|class=artificer}, and you learn one 1st-level spell of your choice from {@filter that list|spells|level=0;1|class=artificer}. Intelligence is your spellcasting ability for these spells. You can cast this feat's 1st-level spell without a spell slot, and you must finish a {@variantrule Long Rest|XPHB} before you can cast it in this way again. You can also cast the spell using any spell slots you have."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Tool Proficiency",
+					"entries": [
+						"You gain {@variantrule Proficiency|XPHB} with one type of {@filter Artisan's Tools|items|type=artisan's tools} of your choice, and you can use that type of tool as a {@variantrule Spellcasting Focus|XPHB} for any spell you cast that uses Intelligence as its spellcasting ability."
 					]
 				}
 			]
@@ -1253,11 +1357,18 @@
 				}
 			],
 			"entries": [
-				"You learn two {@filter Cleric cantrips|spells|level=0|class=Cleric} of your choice. {@spell Guidance|XPHB} and {@spell Sacred Flame|XPHB} are recommended. The chosen cantrips count as Paladin spells for you, and Charisma is your spellcasting ability for them. Whenever you gain a Paladin level, you can replace one of these cantrips with another Cleric cantrip."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Divine Cantrips",
+					"entries": [
+						"You learn two {@filter Cleric cantrips|spells|level=0|class=Cleric} of your choice. {@spell Guidance|XPHB} and {@spell Sacred Flame|XPHB} are recommended. The chosen cantrips count as Paladin spells for you and Charisma is your spellcasting ability for them. Whenever you gain a Paladin level, you can replace one of these cantrips with another Cleric cantrip."
+					]
+				}
 			]
 		},
 		{
-			"name": "Blind Fighting",
+			"name": "Blindsighted Fighting",
 			"source": "XPHB",
 			"page": 209,
 			"category": "FS",
@@ -1274,7 +1385,14 @@
 				}
 			],
 			"entries": [
-				"You have {@sense Blindsight|XPHB} with a range of 10 feet."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Blindsight",
+					"entries": [
+						"You have {@sense Blindsight|XPHB} with a range of five times your {@variantrule Proficiency|XPHB|Proficiency Bonus}."
+					]
+				}
 			]
 		},
 		{
@@ -3262,9 +3380,42 @@
 			]
 		},
 		{
+			"name": "Brawling",
+			"source": "XPHB",
+			"page": 209,
+			"category": "FS",
+			"prerequisite": [
+				{
+					"feature": [
+						"Fighting Style"
+					]
+				}
+			],
+			"entries": [
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Heavy Hitter",
+					"entries": [
+						"When you make an {@action Attack|XPHB|Unarmed Strike Attack}, you deal Bludgeoning damage equal to {@damage 1d6} plus your Strength modifier instead of its normal damage. If you aren't holding any weapon or a {@item Shield|XPHB} when you make the {@action Attack|XPHB} roll, the {@dice d6} becomes a {@dice d8}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Grapple Damage",
+					"entries": [
+						"At the start of each of your turns, you can deal {@damage 1d4} Bludgeoning damage to one creature {@condition Grappled|XPHB} by you."
+					]
+				}
+			]
+		},
+		{
 			"name": "Cartomancer",
 			"source": "BMT",
 			"page": 49,
+			"reprintedAs": [
+				"Cartomancer|XPHB"
+			],
 			"prerequisite": [
 				{
 					"level": 4,
@@ -3300,6 +3451,63 @@
 								"When you finish a long rest, you can choose one spell from your class's spell list and imbue that spell into a card. The chosen spell must have a casting time of 1 action, and it must be a level for which you have spell slots. The card remains imbued with this spell for 8 hours. While the card is imbued with the spell, you can use a bonus action to flourish the card and cast the spell within. The card then immediately loses its magic."
 							]
 						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Cartomancer",
+			"source": "XPHB",
+			"page": 202,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"spellcasting2020": true
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"toolProficiencies": [
+				{
+					"playing cards": true
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "inherit",
+					"known": {
+						"_": [
+							"prestidigitation|xphb#c"
+						]
+					}
+				}
+			],
+			"entries": [
+				"You have learned to channel your magic through a deck of cards. You gain the following benefits:",
+				{
+					"type": "entries",
+					"name": "Card Tricks",
+					"entries": [
+						"You gain {@variantrule Proficiency|XPHB} with the {@item Playing Cards|XPHB} gaming set if you don't already have it. The {@item Playing Cards|XPHB}, or any other deck of cards, can be used as your {@variantrule Spellcasting Focus|XPHB}.",
+						"Additionally, you learn the {@spell Prestidigitation} cantrip and can use it to create illusions that duplicate the effects of stage magic. When you use {@spell Prestidigitation} in this way, you can conceal the verbal and somatic components of the spell as ordinary conversation and card handling."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Hidden Ace",
+					"entries": [
+						"When you finish a {@variantrule Long Rest|XPHB}, you can choose one spell from your class's spell list and imbue that spell into a card. The chosen spell must have a casting time of 1 action, and it must be a level for which you have spell slots. The card remains imbued with this spell for 8 hours. While the card is imbued with the spell, you can use a {@variantrule Bonus Action} to flourish the card and cast the spell within. The card then immediately loses its magic."
 					]
 				}
 			]
@@ -3350,7 +3558,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are adept at using brute speed to aid you in fights. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Improved Dash",
@@ -3362,7 +3570,7 @@
 					"type": "entries",
 					"name": "Charge Attack",
 					"entries": [
-						"If you move at least 10 feet in a straight line toward a target immediately before hitting it with a melee attack roll as part of the {@action Attack|XPHB} action, choose one of the following effects: gain a {@dice 1d8} bonus to the attack's damage roll, or push the target up to 10 feet away if it is no more than one size larger than you. You can use this benefit only once on each of your turns."
+						"When you take the {@action Dash|XPHB} action, you can make one {@action Attack|XPHB|Melee attack roll} as part of the {@action Dash|XPHB} as long as you move at least 10 feet in a straight line towards a target. On a hit, you choose one of the following effects: gain a {@dice 1d8} bonus to the attack's damage roll, or push the target up to 10 feet away if it is no more than one size larger than you. You can use this benefit only once on each of your turns."
 					]
 				}
 			]
@@ -3788,6 +3996,21 @@
 			"source": "XPHB",
 			"page": 200,
 			"category": "O",
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con",
+							"int",
+							"wis",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
 			"toolProficiencies": [
 				{
 					"choose": {
@@ -3809,16 +4032,16 @@
 				"You gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Tool Proficiency",
+					"name": "Discount",
 					"entries": [
-						"You gain proficiency with three different {@item Artisan's Tools|XPHB} of your choice from the Fast Crafting table."
+						"Whenever you buy a nonmagical item, you receive a 20 percent discount on it."
 					]
 				},
 				{
 					"type": "entries",
-					"name": "Discount",
+					"name": "Tool Proficiency",
 					"entries": [
-						"Whenever you buy a nonmagical item, you receive a 20 percent discount on it."
+						"You gain proficiency with three different {@item Artisan's Tools|XPHB} of your choice from the Fast Crafting table."
 					]
 				},
 				{
@@ -3916,26 +4139,38 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"Using crossbows have become second nature to you, as if the weapon itself is just another limb. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Ignore Loading",
 					"entries": [
-						"You ignore the {@itemProperty LD|XPHB|Loading} property of the {@item Hand Crossbow|XPHB}, {@item Heavy Crossbow|XPHB}, and {@item Light Crossbow|XPHB} (all called crossbows elsewhere in this feat). If you're holding one of them, you can load a piece of ammunition into it even if you lack a free hand."
+						"You ignore the {@itemProperty LD|XPHB|Loading} property of the {@item Hand Crossbow|XPHB}, {@item Heavy Crossbow|XPHB}, {@item Light Crossbow|XPHB}, and all other crossbows (all called crossbows elsewhere in this feat). This includes crossbows with the {@itemProperty DR|XPHB|Double: Ranged} property. If you're holding one of them, you can load one piece of ammunition into it even if you lack a free hand."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Two-Weapon Fighting",
+					"entries": [
+						"You can engage in {@action Two-Weapon Fighting|XPHB} while wielding a crossbow with the {@itemProperty L|XPHB|Light} property in your off-hand. When you make the extra attack with that crossbow, you can add your ability modifier to the damage of the extra attack if you aren't already adding that modifier to the damage."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Firing in Melee",
 					"entries": [
-						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on your attack rolls with crossbows."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Dual Wielding",
-					"entries": [
-						"When you make the extra attack of the {@itemProperty L|XPHB|Light} property, you can add your ability modifier to the damage of the extra attack if that attack is with a crossbow that has the {@itemProperty L|XPHB|Light} property and you aren't already adding that modifier to the damage."
+						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on your attack rolls with crossbows.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Melee Marksman|XPHB} Fighting Style,",
+									"entry": "you have {@variantrule Advantage|XPHB} on the attack roll when targeting an enemy within 5 feet of you with a crossbow once per turn."
+								}	
+							]
+						}
 					]
 				}
 			]
@@ -3990,19 +4225,19 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"Through the practice in the art of crushing your enemies, you gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Push",
+					"name": "Strike and Shove",
 					"entries": [
-						"Once per turn, when you hit a creature with an attack that deals Bludgeoning damage, you can move it 5 feet to an unoccupied space if the target is no more than one size larger than you."
+						"Once per turn, when you hit a creature with an {@action Attack|XPHB|Attack roll} that deals Bludgeoning damage, you can move it 5 feet to an unoccupied space if the target is no more than one size larger than you."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Enhanced Critical",
 					"entries": [
-						"When you score a {@variantrule Critical Hit|XPHB} that deals Bludgeoning damage to a creature, attack rolls against that creature have {@variantrule Advantage|XPHB} until the start of your next turn."
+						"When you score a {@variantrule Critical Hit|XPHB} that deals Bludgeoning damage to a creature, all {@action Attack|XPHB|Attack Rolls} against that creature have {@variantrule Advantage|XPHB} until the start of your next turn."
 					]
 				}
 			]
@@ -4060,7 +4295,14 @@
 				}
 			],
 			"entries": [
-				"While you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to {@variantrule Armor Class|XPHB}."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Increased AC",
+					"entries": [
+						"While you're wearing Light, Medium, or Heavy armor, you gain a +1 bonus to {@variantrule Armor Class|XPHB}."
+					]
+				}
 			]
 		},
 		{
@@ -4104,12 +4346,24 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You shine in a duel and have learned how to protect yourself in a one-on-one. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Parry",
 					"entries": [
-						"If you're holding a Finesse weapon and another creature hits you with a melee attack, you can take a {@variantrule Reaction|XPHB} to add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB}, potentially causing the attack to miss you. You gain this bonus to your AC against melee attacks until the start of your next turn."
+						"If you're holding a {@itemProperty F|XPHB|Finesse} weapon and another creature hits you with a melee attack, you can take a {@variantrule Reaction|XPHB} to add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB}, potentially causing the attack to miss you. You gain this bonus to your AC against melee attacks until the start of your next turn.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Duelist|XPHB} Fighting Style,",
+									"entry": "if your {@variantrule Reaction|XPHB|Parry Reaction} causes the attack to miss, you can make a single attack with the {@itemProperty F|XPHB|Finesse} weapon, targeting your attacker, as part of the same {@variantrule Reaction|XPHB}."
+								}	
+							]
+						}
 					]
 				}
 			]
@@ -4409,10 +4663,11 @@
 				}
 			],
 			"entries": [
-				"When angered, you radiate menace. You gain the following benefits:",
+				"When angered, you radiate menace. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
+					"type": "entries",
+					"name": "Frightened Foes",
+					"entries": [
 						"Instead of exhaling destructive energy, you can expend a use of your Breath Weapon trait to roar, forcing each creature of your choice within 30 feet of you to make a Wisdom saving throw ({@dc 8} + your proficiency bonus + your Charisma modifier). A target automatically succeeds on the save if it can't hear or see you. On a failed save, a target becomes {@condition frightened} of you for 1 minute. If the {@condition frightened} target takes any damage, it can repeat the saving throw, ending the effect on itself on a success."
 					]
 				}
@@ -4444,12 +4699,19 @@
 				}
 			],
 			"entries": [
-				"You manifest scales and claws reminiscent of your draconic ancestors. You gain the following benefits:",
+				"You manifest scales and claws reminiscent of your draconic ancestors. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"Your scales harden. While you aren't wearing armor, you can calculate your AC as 13 + your Dexterity modifier. You can use a shield and still gain this benefit.",
-						"You grow retractable claws from the tips of your fingers. Extending or retracting the claws requires no action. The claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal slashing damage equal to {@damage 1d4} + your Strength modifier, instead of the normal bludgeoning damage for an unarmed strike."
+					"type": "entries",
+					"name": "Natural Armor",
+					"entries": [
+						"Your scales harden. While you aren't wearing armor, you can calculate your {@variantrule Armor Class|XPHB|AC} as 13 + your Dexterity modifier. You can use a {@item Shield|XPHB} and still gain this benefit."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Natural Weapons",
+					"entries": [
+						"You grow retractable claws from the tips of your fingers. Extending or retracting the claws requires no action. The claws are natural weapons, which you can use to make {@action Attack|XPHB|Unarmed Strike Attacks}. If you hit with them, you deal Slashing damage equal to {@damage 1d4} plus your Strength modifier instead of Bludgeoning damage. If you have a feature that uses a higher die size for an {@variantrule Unarmed Attack|XPHB}, you may use that die size instead."
 					]
 				}
 			]
@@ -4571,15 +4833,56 @@
 				}
 			],
 			"entries": [
-				"You learn two {@filter Druid cantrips|spells|level=0|class=druid} of your choice. {@spell Guidance|XPHB} and {@spell Starry Wisp|XPHB} are recommended. The chosen cantrips count as Ranger spells for you, and Wisdom is your spellcasting ability for them. Whenever you gain a Ranger level, you can replace one of these cantrips with another Druid cantrip."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Primeval Cantrips",
+					"entries": [
+						"You learn two {@filter Druid cantrips|spells|level=0|class=druid} of your choice. {@spell Guidance|XPHB} and {@spell Starry Wisp|XPHB} are recommended. The chosen cantrips count as Ranger spells for you, and Wisdom is your spellcasting ability for them. Whenever you gain a Ranger level, you can replace one of these cantrips with another Druid cantrip."
+					]
+				}
 			]
+		},
+		{
+			"name": "Dual Wielding",
+			"source": "XPHB",
+			"page": 209,
+			"srd52": true,
+			"basicRules2024": true,
+			"category": "FS",
+			"prerequisite": [
+				{
+					"feature": [
+						"Fighting Style"
+					]
+				}
+			],
+			"entries": [
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Extra Attack Extra Damage",
+					"entries": [
+						"When you engage in {@action Two-Weapon Fighting|XPHB}, you add your ability modifier to the damage of the off-hand extra attack."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Quick Hits and Draw",
+					"entries": [
+						"The {@action Two-Weapon Fighting|XPHB} Extra Attack can be done as part of your {@action Attack|XPHB|Attack Action} instead of your {@variantrule Bonus Action|XPHB}, as long as you are not utilizing a weapon's {@itemProperty T|XPHB|Thrown} property. You gain this benefit once per turn, regardless of how many attacks you can take on a single {@variantrule Action|XPHB}.",
+						"Additionally, you can draw or stow two {@itemProperty L|XPHB|Light} weapons on your turn."
+					]
+				}
+			],
+			"hasFluffImages": true
 		},
 		{
 			"name": "Dual Wielder",
 			"source": "PHB",
 			"page": 165,
 			"reprintedAs": [
-				"Dual Wielder|XPHB"
+				"Two-Weapon Trained|XPHB"
 			],
 			"entries": [
 				"You master fighting with two weapons, gaining the following benefits:",
@@ -4594,58 +4897,7 @@
 			]
 		},
 		{
-			"name": "Dual Wielder",
-			"source": "XPHB",
-			"page": 203,
-			"category": "G",
-			"prerequisite": [
-				{
-					"level": 4,
-					"ability": [
-						{
-							"str": 13
-						}
-					]
-				},
-				{
-					"level": 4,
-					"ability": [
-						{
-							"dex": 13
-						}
-					]
-				}
-			],
-			"ability": [
-				{
-					"choose": {
-						"from": [
-							"str",
-							"dex"
-						]
-					}
-				}
-			],
-			"entries": [
-				"You gain the following benefits.",
-				{
-					"type": "entries",
-					"name": "Enhanced Dual Wielding",
-					"entries": [
-						"When you take the {@action Attack|XPHB} action on your turn and attack with a weapon that has the {@itemProperty L|XPHB|Light} property, you can make one extra attack as a {@variantrule Bonus Action|XPHB} later on the same turn with a different weapon, which must be a Melee weapon that lacks the {@itemProperty 2H|XPHB|Two-Handed} property. You don't add your ability modifier to the extra attack's damage unless that modifier is negative."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Quick Draw",
-					"entries": [
-						"You can draw or stow two weapons that lack the {@itemProperty 2H|XPHB|Two-Handed} property when you would normally be able to draw or stow only one."
-					]
-				}
-			]
-		},
-		{
-			"name": "Dueling",
+			"name": "Duelist",
 			"source": "XPHB",
 			"page": 209,
 			"category": "FS",
@@ -4657,13 +4909,30 @@
 				}
 			],
 			"entries": [
-				"When you're holding a Melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Deep Cuts",
+					"entries": [
+						"When you're holding a Melee weapon in one hand and no other weapons or {@item Shield|XPHB}, you gain a +2 bonus to your damage rolls."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "AC Bonus",
+					"entries": [
+						"In addition to the above criteria, if the melee weapon a {@itemProperty F|XPHB|Finesse} weapon and you are not wearing Medium or Heavy Armor, you also gain a +1 bonus to your {@variantrule Armor Class|XPHB}."
+					]
+				}
 			]
 		},
 		{
 			"name": "Dungeon Delver",
 			"source": "PHB",
 			"page": 166,
+			"reprintedAs": [
+				"Dungeon Delver|XPHB"
+			],
 			"entries": [
 				"Alert to the hidden traps and secret doors found in many dungeons, you gain the following benefits:",
 				{
@@ -4673,6 +4942,57 @@
 						"You have advantage on saving throws made to avoid or resist traps.",
 						"You have resistance to the damage dealt by traps.",
 						"Traveling at a fast pace doesn't impose the normal -5 penalty on your passive Wisdom ({@skill Perception}) score."
+					]
+				}
+			]
+		},
+		{
+			"name": "Dungeon Delver",
+			"source": "XPHB",
+			"page": 203,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"dex",
+							"wis"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"toolProficiencies": [
+				{
+					"thieves' tools": true
+				}
+			],
+			"entries": [
+				"You are alert to the hidden traps and secret doors found in many dungeons. You gain the following benefits:",
+				{
+					"type": "entries",
+					"name": "Searching",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on skill checks when you take the {@action Search|XPHB} action to detect the presence of traps and secret doors."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Protection from Traps",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on {@variantrule Saving Throw|XPHB|Saving Throws} made to avoid or resist traps. You also have {@variantrule Resistance|XPHB} to damage dealt by traps."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Tool Proficiency",
+					"entries": [
+						"You gain proficiency with {@item Thieves' Tools|XPHB} if you don't already have it."
 					]
 				}
 			]
@@ -4715,7 +5035,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are hardy and resilient. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Defy Death",
@@ -4725,9 +5045,10 @@
 				},
 				{
 					"type": "entries",
-					"name": "Speedy Recovery",
+					"name": "Speedy Healthy Recovery",
 					"entries": [
-						"As a {@variantrule Bonus Action|XPHB}, you can expend one of your {@variantrule Hit Point Dice|XPHB}, roll the die, and regain a number of {@variantrule Hit Points|XPHB} equal to the roll."
+						"As a {@variantrule Bonus Action|XPHB}, you can expend one of your {@variantrule Hit Point Dice|XPHB}, roll the die, and regain a number of {@variantrule Hit Points|XPHB} equal to the roll.",
+						"Additionally, anytime you expend a {@variantrule Hit Point Dice|XPHB} to regain {@variantrule Hit Points|XPHB}, you can treat any roll of a 1 or a 2 on the {@variantrule Hit Point Dice|XPHB|die} as a 3."
 					]
 				}
 			]
@@ -4751,11 +5072,12 @@
 				}
 			],
 			"entries": [
-				"You have the blood of dwarf heroes flowing through your veins. You gain the following benefits:",
+				"You have the blood of dwarf heroes flowing through your veins. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"Whenever you take the {@action Dodge} action in combat, you can spend one Hit Die to heal yourself. Roll the die, add your Constitution modifier, and regain a number of hit points equal to the total (minimum of 1)."
+					"type": "entries",
+					"name": "Healing Dodge",
+					"entries": [
+						"Whenever you take the {@action Dodge} action in combat, you can spend one {@variantrule Hit Point Dice|XPHB|Hit Die} to heal yourself. Roll the die, add your Constitution modifier, and regain a number of {@variantrule Hit Points|XPHB} equal to the total (minimum of 1)."
 					]
 				}
 			]
@@ -4817,6 +5139,9 @@
 			"name": "Eldritch Adept",
 			"source": "TCE",
 			"page": 79,
+			"reprintedAs": [
+				"Eldritch Adept|XPHB"
+			],
 			"prerequisite": [
 				{
 					"spellcasting2020": true
@@ -4838,6 +5163,67 @@
 				"Whenever you gain a level, you can replace the invocation with another one from the warlock class."
 			],
 			"hasFluffImages": true
+		},
+		{
+			"name": "Eldritch Adept",
+			"source": "XPHB",
+			"page": 203,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "inherit",
+					"known": {
+						"_": [
+							"eldritch blast|xphb#c"
+						]
+					}
+				}
+			],
+			"optionalfeatureProgression": [
+				{
+					"name": "Eldritch Invocations",
+					"featureType": [
+						"EI"
+					],
+					"progression": {
+						"*": 1
+					}
+				}
+			],
+			"entries": [
+				"Studying occult lore, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Eldritch Blast",
+					"entries": [
+						"You learn the {@spell Eldritch Blast|XPHB} cantrip. The spell's spellcasting ability is the ability increased by this feat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Eldritch Invocation",
+					"entries": [
+						"You learn one {@filter Eldritch Invocation|optionalfeatures|feature type=ei} option of your choice from the warlock class. If the {@filter invocation|optionalfeatures|feature type=ei} has a prerequisite of any kind, including a minimum level with no other prerequisite listed, you can only choose that {@filter invocation|optionalfeatures|feature type=ei} if you're a warlock. Whenever you gain a level, you can replace the {@filter invocation|optionalfeatures|feature type=ei} with another warlock {@filter invocation|optionalfeatures|feature type=ei}."
+					]
+				}
+			]
 		},
 		{
 			"name": "Elemental Adept",
@@ -4882,7 +5268,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"Through the knowledge and experience with a specific element, you gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Energy Mastery",
@@ -4982,11 +5368,12 @@
 				}
 			],
 			"entries": [
-				"The accuracy of elves is legendary, especially that of elf archers and spellcasters. You have uncanny aim with attacks that rely on precision rather than brute force. You gain the following benefits:",
+				"The accuracy of elves is legendary, especially that of elf archers and spellcasters. You have uncanny aim with attacks that rely on precision rather than brute force. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"Whenever you have advantage on an attack roll using Dexterity, Intelligence, Wisdom, or Charisma, you can reroll one of the dice once."
+					"type": "entries",
+					"name": "Enhanced Advantage",
+					"entries": [
+						"Whenever you have {@variantrule Advantage|XPHB} on an {@action Attack} roll using Dexterity, Intelligence, Wisdom, or Charisma, you can reroll one of the dice once or roll 3 D20's instead of 2. The outcome is the same for either approach."
 					]
 				}
 			]
@@ -5360,9 +5747,10 @@
 			"entries": [
 				"Your people are clever, with a knack for illusion magic. You have learned a magical trick for fading away when you suffer harm. You gain the following benefits:",
 				{
-					"type": "list",
-					"items": [
-						"Immediately after you take damage, you can use a reaction to magically become {@condition invisible} until the end of your next turn or until you attack, deal damage, or force someone to make a saving throw. Once you use this ability, you can't do so again until you finish a short or long rest."
+					"type": "entries",
+					"name": "Reactive Cloak (1 per Short or Long Rest)",
+					"entries": [
+						"Immediately after you take damage, you can use a {@variantrule Reaction|XPHB} to magically become {@condition Invisible} until the end of your next turn or until you {@action Attack}, deal damage, or force someone to make a {@variantrule Saving Throw|XPHB}. Once you use this ability, you can't do so again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
 					]
 				}
 			]
@@ -5601,7 +5989,7 @@
 					"type": "entries",
 					"name": "Fey Magic",
 					"entries": [
-						"Choose one {@filter level 1 spell from the Divination or Enchantment|spells|level=1|school=E;D} school of magic. You always have that spell and the {@spell Misty Step|XPHB} spell prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a {@variantrule Long Rest|XPHB}. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat."
+						"You learn the {@spell Misty Step|XPHB} spell and one {@filter level 1 spell from the Divination or Enchantment|spells|level=1|school=E;D} school of magic. Both spells are always prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a {@variantrule Long Rest|XPHB}. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat."
 					]
 				}
 			],
@@ -5611,6 +5999,9 @@
 			"name": "Fighting Initiate",
 			"source": "TCE",
 			"page": 80,
+			"reprintedAs": [
+				"Fighting Initiate|XPHB"
+			],
 			"prerequisite": [
 				{
 					"proficiency": [
@@ -5634,6 +6025,55 @@
 			"entries": [
 				"Your martial training has helped you develop a particular style of fighting. As a result, you learn one {@filter Fighting Style|optionalfeatures|Feature Type=FS:F} option of your choice from the fighter class. If you already have a style, the one you choose must be different.",
 				"Whenever you reach a level that grants the Ability Score Improvement feature, you can replace this feat's fighting style with another one from the fighter class that you don't have."
+			]
+		},
+		{
+			"name": "Fighting Initiate",
+			"source": "XPHB",
+			"page": 204,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"proficiency": [
+						{
+							"weapon": "martial"
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"featProgression": [
+				{
+					"name": "Fighting Style",
+					"category": [
+						"FS"
+					],
+					"progression": {
+						"*": 1
+					}
+				}
+			],
+			"entries": [
+				"Your martial training has helped you develop a particular style of fighting. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Gained Fighting Style",
+					"entries": [
+						"You learn one {@filter Fighting Style|feats|category=fs;!fs:p;!fs:r} option of your choice. If you already have a style, the one you choose must be different. Whenever you reach a level that grants the {@feat Ability Score Improvement|XPHB} feature, you can replace this feat's fighting style with another one that you don't have."
+					]
+				}
 			]
 		},
 		{
@@ -5661,12 +6101,19 @@
 				}
 			],
 			"entries": [
-				"You learn to call on hellfire to serve your commands. You gain the following benefits:",
+				"You learn to call on hellfire to serve your commands. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"When you roll fire damage for a spell you cast, you can reroll any roll of 1 on the fire damage dice, but you must use the new roll, even if it is another 1.",
-						"Whenever you cast a spell that deals fire damage, you can cause flames to wreathe you until the end of your next turn. The flames don't harm you or your possessions, and they shed bright light out to 30 feet and dim light for an additional 30 feet. While the flames are present, any creature within 5 feet of you that hits you with a melee attack takes {@damage 1d4} fire damage."
+					"type": "entries",
+					"name": "Reroll Fire Damage",
+					"entries": [
+						"When you roll Fire damage for a spell you cast, you can reroll any roll of 1 on the fire damage dice, but you must use the new roll, even if it is another 1."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Fire Aura",
+					"entries": [
+						"Whenever you cast a spell that deals fire damage, you can cause flames to wreathe you until the end of your next turn. The flames don't harm you or your possessions, and they shed {@variantrule Bright Light|XPHB} out to 30 feet and {@variantrule Dim Light|XPHB} for an additional 30 feet. While the flames are present, any creature within 5 feet of you that hits you with a melee attack takes {@damage 1d4} Fire damage."
 					]
 				}
 			]
@@ -5824,26 +6271,36 @@
 			"name": "Gift of the Chromatic Dragon",
 			"source": "FTD",
 			"page": 17,
-			"entries": [
-				"You've manifested some of the power of chromatic dragons, granting you the following benefits:",
+			"prerequisite": [
 				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
-						{
-							"type": "item",
-							"name": "Chromatic Infusion",
-							"entries": [
-								"As a bonus action, you can touch a {@filter simple or martial weapon|items|source=phb|category=basic|type=martial weapon;simple weapon} and infuse it with one of the following damage types: acid, cold, fire, lightning, or poison. For the next minute, the weapon deals an extra {@damage 1d4} damage of the chosen type when it hits. After you use this bonus action, you can't do so again until you finish a long rest."
-							]
-						},
-						{
-							"type": "item",
-							"name": "Reactive Resistance",
-							"entries": [
-								"When you take acid, cold, fire, lightning, or poison damage, you can use your reaction to give yourself resistance to that instance of damage. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
-							]
-						}
+					"level": 4
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con"
+						]
+					}
+				}
+			],
+			"entries": [
+				"You've manifested some of the power of chromatic dragons, granting you the following benefits.",
+				{
+					"type": "entries",
+					"name": "Chromatic Infusion",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can touch a {@filter simple or martial weapon|items|source=phb|category=basic|type=martial weapon;simple weapon} and infuse it with one of the following damage types: acid, cold, fire, lightning, or poison. For the next minute, the weapon deals an extra {@damage 1d4} damage of the chosen type when it hits. After you use this {@variantrule Bonus Action|XPHB}, you can't do so again until you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Reactive Resistance",
+					"entries": [
+						"When you take acid, cold, fire, lightning, or poison damage, you can use your {@variantrule Reaction|XPHB} to give yourself {@variantrule Resistance|XPHB} to that instance of damage. You can use this {@variantrule Reaction|XPHB} a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
 					]
 				}
 			]
@@ -5852,6 +6309,11 @@
 			"name": "Gift of the Gem Dragon",
 			"source": "FTD",
 			"page": 17,
+			"prerequisite": [
+				{
+					"level": 4
+				}
+			],
 			"ability": [
 				{
 					"choose": {
@@ -5864,19 +6326,30 @@
 					}
 				}
 			],
-			"entries": [
-				"You've manifested some of the power of gem dragons, granting you the following benefits:",
+			"additionalSpells": [
 				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
-						{
-							"type": "item",
-							"name": "Telekinetic Reprisal",
-							"entries": [
-								"When you take damage from a creature that is within 10 feet of you, you can use your reaction to emanate telekinetic energy. The creature that dealt damage to you must make a Strength saving throw (DC equals 8 + your proficiency bonus + the ability modifier of the score increased by this feat). On a failed save, the creature takes {@damage 2d8} force damage and is pushed up to 10 feet away from you. On a successful save, the creature takes half as much damage and isn't pushed. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
-							]
-						}
+					"ability": "inherit",
+					"known": {
+						"_": [
+							"mage hand|xphb#c"
+						]
+					}
+				}
+			],
+			"entries": [
+				"You've manifested some of the power of gem dragons, granting you the following benefits.",
+				{
+					"type": "entries",
+					"name": "Crystaline Mage Hand",
+					"entries": [
+						"You learn the {@spell Mage Hand|XPHB} cantrip, if you don't already know it. The spells' spellcasting ability is the ability increased by this feat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Telekinetic Reprisal",
+					"entries": [
+						"When you take damage from a creature that is within 10 feet of you, you can use your {@variantrule Reaction|XPHB} to emanate telekinetic energy. The creature that dealt damage to you must make a Strength saving throw ({@dc 8} + your {@variantrule Proficiency|XPHB|Proficiency Bonus} + the ability modifier of the score increased by this feat). On a failed save, the creature takes {@damage 2d8} force damage and is pushed up to 10 feet away from you. On a successful save, the creature takes half as much damage and isn't pushed. You can use this {@variantrule Reaction|XPHB} a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
 					]
 				}
 			]
@@ -5885,15 +6358,25 @@
 			"name": "Gift of the Metallic Dragon",
 			"source": "FTD",
 			"page": 17,
-			"additionalSpells": [
+			"prerequisite": [
 				{
-					"ability": {
-						"choose": [
+					"level": 4
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
 							"int",
 							"wis",
 							"cha"
 						]
-					},
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "inherit",
 					"innate": {
 						"_": {
 							"daily": {
@@ -5906,25 +6389,19 @@
 				}
 			],
 			"entries": [
-				"You've manifested some of the power of metallic dragons, granting you the following benefits:",
+				"You've manifested some of the power of metallic dragons, granting you the following benefits.",
 				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
-						{
-							"type": "item",
-							"name": "Draconic Healing",
-							"entries": [
-								"You learn the {@spell cure wounds} spell. You can cast this spell without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a long rest. You can also cast this spell using spell slots you have. The spell's spellcasting ability is Intelligence, Wisdom, or Charisma when you cast it with this feat (choose when you gain the feat)."
-							]
-						},
-						{
-							"type": "item",
-							"name": "Protective Wings",
-							"entries": [
-								"You can manifest protective wings that can shield you or others. When you or another creature you can see within 5 feet of you is hit by an attack roll, you can use your reaction to manifest spectral wings from your back for a moment. You grant a bonus to the target's AC equal to your proficiency bonus against that attack roll, potentially causing it to miss. You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
-							]
-						}
+					"type": "entries",
+					"name": "Draconic Healing",
+					"entries": [
+						"You learn the {@spell cure wounds} spell. You can cast this spell without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a {@variantrule Long Rest}. You can also cast this spell using spell slots you have. The spells' spellcasting ability is the ability increased by this feat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Protective Wings",
+					"entries": [
+						"You can manifest protective wings that can shield you or others. When you or another creature you can see within 5 feet of you is hit by an attack roll, you can use your {@variantrule Reaction|XPHB} to manifest spectral wings from your back for a moment. You grant a bonus to the target's AC equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus} against that attack roll, potentially causing it to miss. You can use this @variantrule Reaction|XPHB} a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest}."
 					]
 				}
 			]
@@ -5993,14 +6470,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
-				{
-					"type": "entries",
-					"name": "Punch and Grab",
-					"entries": [
-						"When you hit a creature with an {@variantrule Unarmed Strike|XPHB} as part of the {@action Attack|XPHB} action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn."
-					]
-				},
+				"You are adept at keeping your target held. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Attack Advantage",
@@ -6013,6 +6483,25 @@
 					"name": "Fast Wrestler",
 					"entries": [
 						"You don't have to spend extra movement to move a creature {@condition Grappled|XPHB} by you if the creature is your size or smaller."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Punch and Grab",
+					"entries": [
+						"When you hit a creature with an {@variantrule Unarmed Attack|XPHB} as part of the {@action Attack|XPHB} action on your turn, you can use both the {@variantrule Unarmed Attack|XPHB|Strike Attack and Grapple} options. You can use this benefit only once per turn.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Brawling|XPHB|} Fighting Style,",
+									"entry": "you can use your {@variantrule Bonus Action|XPHB} to make one attack roll against your {@condition Grappled|XPHB} target when you use the above {@i Punch and Grab} benefit on a turn."
+								}	
+							]
+						}
 					]
 				}
 			]
@@ -6032,7 +6521,14 @@
 				}
 			],
 			"entries": [
-				"When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the {@itemProperty 2h|XPHB|Two-Handed} or {@itemProperty V|XPHB|Versatile} property to gain this benefit."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Damage Dealer",
+					"entries": [
+						"When you roll damage for an attack you made with a Melee weapon, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the {@itemProperty 2h|XPHB|Two-Handed} or {@itemProperty V|XPHB|Versatile} property to gain this benefit."
+					]
+				}
 			]
 		},
 		{
@@ -6074,19 +6570,31 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
-				{
-					"type": "entries",
-					"name": "Heavy Weapon Mastery",
-					"entries": [
-						"When you hit a creature with a weapon that has the {@itemProperty H|XPHB|Heavy} property as part of the {@action Attack|XPHB} action on your turn, you can cause the weapon to deal extra damage to the target. The extra damage equals your {@variantrule Proficiency|XPHB|Proficiency Bonus}."
-					]
-				},
+				"You've learned to put the weight of a weapon to your advantage, letting its momentum empower your strikes. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Hew",
 					"entries": [
 						"Immediately after you score a {@variantrule Critical Hit|XPHB} with a Melee weapon or reduce a creature to 0 {@variantrule Hit Points|XPHB} with one, you can make one attack with the same weapon as a {@variantrule Bonus Action|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Proficient Damage Dealer",
+					"entries": [
+						"You can add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your damage rolls when you hit a target using a {@itemProperty H|XPHB|Heavy} weapon.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Great Weapon Fighting|XPHB|Great Weapon} Fighting Style,",
+									"entry": "this benefit extends to {@itemProperty 2H|XPHB|Two-Handed} weapons and to {@itemProperty V|XPHB|Versatile} weapons."
+								}	
+							]
+						}
 					]
 				}
 			]
@@ -6539,7 +7047,7 @@
 					"type": "entries",
 					"name": "Improved Sentinel",
 					"entries": [
-						"When you use the Vigilant Guardian benefit of your {@feat Mark of Sentinel|EFA} feat, you can also make one attack with a weapon or an {@variantrule Unarmed Strike|XPHB} as part of that same {@variantrule Reaction|XPHB}."
+						"When you use the Vigilant Guardian benefit of your {@feat Mark of Sentinel|EFA} feat, you can also make one attack with a weapon or an {@variantrule Unarmed Attack|XPHB} as part of that same {@variantrule Reaction|XPHB}."
 					]
 				}
 			]
@@ -6737,13 +7245,99 @@
 				}
 			],
 			"entries": [
-				"You have a quick hand and keen eye when employing firearms, granting you the following benefits:",
+				"You have a quick hand and keen eye when employing firearms, granting you the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"You gain proficiency with firearms (see \"{@variantrule Firearms|DMG}\" in the Dungeon Master's Guide).",
-						"You ignore the {@itemProperty LD|PHB|loading} property of firearms.",
-						"Being within 5 feet of a hostile creature doesn't impose disadvantage on your ranged attack rolls."
+					"type": "entries",
+					"name": "Firearms Proficiency",
+					"entries": [
+						"You gain proficiency with firearms (see \"{@variantrule Firearms|DMG}\" in the Dungeon Master's Guide)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Ignoring Loading Property",
+					"entries": [
+						"You ignore the {@itemProperty LD|PHB|loading} property of firearms."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Ranged Melee Attacks",
+					"entries": [
+						"Being within 5 feet of a hostile creature doesn't impose {@variantrule Disadvantage|XPHB} on your ranged attack rolls.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Melee Marksman|XPHB} Fighting Style,",
+									"entry": "you have {@variantrule Advantage|XPHB} on the attack roll when targeting an enemy within 5 feet of you with a firearm once per turn."
+								}	
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Hardy Physique",
+			"source": "XPHB",
+			"page": 204,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"ability": [
+						{
+							"str": 13
+						}
+					]
+				},
+				{
+					"level": 4,
+					"ability": [
+						{
+							"dex": 13
+						}
+					]
+				},
+				{
+					"level": 4,
+					"ability": [
+						{
+							"con": 13
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You have harden your physical body to the point of able to stand firmly in place. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Hold Firm",
+					"entries": [
+						"You have advantage on {@variantrule Saving Throw|XPHB|Saving Throws} and any {@variantrule Ability Check|XPHB|Ability Checks} you make to avoid being moved against your will, grappled, or knocked prone."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Proficiently Protected",
+					"entries": [
+						"You can add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to your {@variantrule Armor Class|XPHB}."
 					]
 				}
 			]
@@ -6852,13 +7446,18 @@
 			"source": "XPHB",
 			"page": 201,
 			"category": "O",
+			"ability": [
+				{
+					"wis": 1
+				}
+			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are an able physician, allowing you to mend wounds quickly and get your allies back in the fight. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Battle Medic",
 					"entries": [
-						"If you have a {@item Healer's Kit|XPHB}, you can expend one use of it and tend to a creature within 5 feet of yourself as a {@action Utilize|XPHB} action. That creature can expend one of its {@variantrule Hit Point Dice|XPHB}, and you then roll that die. The creature regains a number of {@variantrule Hit Points|XPHB} equal to the roll plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}."
+						"If you have a {@item Healer's Kit|XPHB}, you can expend one use of it and tend to a creature within 5 feet of yourself as a {@action Utilize|XPHB} action. That creature can expend one of its {@variantrule Hit Point Dice|XPHB} to regain a number of {@variantrule Hit Points|XPHB} equal to the roll plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}."
 					]
 				},
 				{
@@ -7005,12 +7604,79 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You've become adept with combat while wearing Heavy Armor. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Damage Reduction",
 					"entries": [
 						"When you're hit by an attack while you're wearing Heavy armor, any Bludgeoning, Piercing, and Slashing damage dealt to you by that attack is reduced by an amount equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Helpful Insights",
+			"source": "XPHB",
+			"page": 204,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"ability": [
+						{
+							"wis": 13
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"Your knowledge is great and your willingness to help is even greater. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Quick Help",
+					"entries": [
+						"Once per {@variantrule Initiative|XPHB} roll, you can use your {@variantrule Bonus Action|XPHB} to take the {@action Help|XPHB} action for a nearby ally."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Consistent Help",
+					"entries": [
+						"When you provide the {@action Help|XPHB} action to an ally on a {@variantrule Ability Check|XPHB|Skill or Tool} check that you are {@variantrule Proficiency|XPHB|Proficient} in, your ally can treat a roll of a 7 or lower on a {@dice 1d20|D20} as an 8. This excludes Nat 1s."
+					]
+				}
+			]
+		},
+		{
+			"name": "Hurler",
+			"source": "XPHB",
+			"page": 209,
+			"category": "FS",
+			"prerequisite": [
+				{
+					"feature": [
+						"Fighting Style"
+					]
+				}
+			],
+			"entries": [
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Extra Damage",
+					"entries": [
+						"When you hit with a ranged attack roll using a weapon that has the {@itemProperty T|XPHB|Thrown} property, you gain a +2 bonus to the damage roll."
 					]
 				}
 			]
@@ -7133,12 +7799,19 @@
 				"poison"
 			],
 			"entries": [
-				"Fiendish blood runs strong in you, unlocking a resilience akin to that possessed by some fiends. You gain the following benefits:",
+				"Fiendish blood runs strong in you, unlocking a resilience akin to that possessed by some fiends. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"You have resistance to cold and poison damage.",
-						"You have advantage on saving throws against being {@condition poisoned}."
+					"type": "entries",
+					"name": "Damage Resistance",
+					"entries": [
+						"You have {@variantrule Resistance|XPHB} to Cold and Poison damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Saving Throw Advantage",
+					"entries": [
+						"You have {@variantrule Advantage} on {@variantrule Saving Throws|XPHB} against being {@condition poisoned}."
 					]
 				}
 			]
@@ -7383,12 +8056,12 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"Your ability to get your allies to rally around a common goal is awe inspiring. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Bolstering Performance",
 					"entries": [
-						"When you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}, you can give an inspiring performance: a speech, song, or dance. When you do so, choose up to six allies (which can include yourself) within 30 feet of yourself who witness the performance. The chosen creatures each gain {@variantrule Temporary Hit Points|XPHB} equal to your character level plus the modifier of the ability you increased with this feat."
+						"When you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}, you can give an inspiring performance: a speech, song, or dance. When you do so, choose up to six allies (which can include yourself) within 30 feet of yourself who witness the performance. The chosen creatures each gain {@variantrule Temporary Hit Points|XPHB} equal to your character level plus the modifier of the ability you increased with this feat. These {@variantrule Temporary Hit Points|XPHB} last until their next {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB} if it had not been used."
 					]
 				}
 			]
@@ -7396,7 +8069,7 @@
 		{
 			"name": "Interception",
 			"source": "XPHB",
-			"page": 209,
+			"page": 210,
 			"category": "FS",
 			"prerequisite": [
 				{
@@ -7406,7 +8079,54 @@
 				}
 			],
 			"entries": [
-				"When a creature you can see hits another creature within 5 feet of you with an attack roll, you can take a {@variantrule Reaction|XPHB} to reduce the damage dealt to the target by {@dice 1d10} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}. You must be holding a {@item Shield|XPHB} or a Simple or Martial weapon to use this {@variantrule Reaction|XPHB}."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Reactive Damage Defuser",
+					"entries": [
+						"When a creature you can see hits another creature within 5 feet of you with an attack roll, you can take a {@variantrule Reaction|XPHB} to reduce the damage dealt to the target by {@dice 1d10} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}. You must be holding a {@item Shield|XPHB} or a Melee weapon to use this {@variantrule Reaction|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Intimidating Leader",
+			"source": "XPHB",
+			"page": 204,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"proficiency": [
+						{
+							"skill": [
+								"intimidation"
+							]
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You have learned how to honed fear and intimidation in order to rally and support your allies. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Fearsome Rally",
+					"entries": [
+						"When an ally, who can see or hear you and is within 60 feet from you, fails a {@variantrule Saving Throw|XPHB} to resist being {@condition Charmed|XPHB} or {@condition Frightened|XPHB}, you can use your {@variantrule Reaction|XPHB} to make a Charisma ({@skill Intimidation|XPHB}) check against the same DC. On a success, your ally is no longer {@condition Charmed|XPHB} or {@condition Frightened|XPHB}.",
+						"You can use this {@variantrule Reaction|XPHB} a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus} per {@variantrule Long Rest|XPHB}."
+					]
+				}
 			]
 		},
 		{
@@ -7462,17 +8182,18 @@
 							"investigation",
 							"nature",
 							"religion"
-						]
+						],
+						"count": 2
 					}
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Lore Knowledge",
+					"name": "Study Skills",
 					"entries": [
-						"Choose one of the following skills: {@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Nature|XPHB}, or {@skill Religion|XPHB}. If you lack proficiency in the chosen skill, you gain proficiency in it, and if you already have proficiency in it, you gain {@variantrule Expertise|XPHB} in it."
+						"Choose two of the following skills: {@skill Arcana|XPHB}, {@skill History|XPHB}, {@skill Investigation|XPHB}, {@skill Nature|XPHB}, or {@skill Religion|XPHB}. If you lack proficiency in the chosen skill, you gain {@variantrule Proficiency|XPHB} in it, and if you already have proficiency in it, you gain {@variantrule Expertise|XPHB} in it."
 					]
 				},
 				{
@@ -7822,6 +8543,9 @@
 			"name": "Linguist",
 			"source": "PHB",
 			"page": 167,
+			"reprintedAs": [
+				"Linguist|XPHB"
+			],
 			"ability": [
 				{
 					"int": 1
@@ -7838,6 +8562,44 @@
 					"type": "list",
 					"items": [
 						"You learn three languages of your choice.",
+						"You can ably create written ciphers. Others can't decipher a code you create unless you teach them, they succeed on an Intelligence check (DC equal to your Intelligence score + your proficiency bonus), or they use magic to decipher it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Linguist",
+			"source": "XPHB",
+			"page": 205,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4
+				}
+			],
+			"ability": [
+				{
+					"int": 1
+				}
+			],
+			"languageProficiencies": [
+				{
+					"any": 3
+				}
+			],
+			"entries": [
+				"You gain the following benefits:",
+				{
+					"type": "entries",
+					"name": "Language Proficiencies",
+					"entries": [
+						"You learn three languages of your choice."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Custom Ciphers",
+					"entries": [
 						"You can ably create written ciphers. Others can't decipher a code you create unless you teach them, they succeed on an Intelligence check (DC equal to your Intelligence score + your proficiency bonus), or they use magic to decipher it."
 					]
 				}
@@ -8011,7 +8773,7 @@
 					"type": "entries",
 					"name": "Endearing Pain",
 					"entries": [
-						"Immediately after you damage a creature with a Melee weapon or an {@variantrule Unarmed Strike|XPHB}, you can take a {@variantrule Bonus Action|XPHB} to give the target the {@condition Charmed|XPHB} condition until the start of your next turn or until you or your allies damage it. Once you use this benefit, you can't use it again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+						"Immediately after you damage a creature with a Melee weapon or an {@variantrule Unarmed Attack|XPHB}, you can take a {@variantrule Bonus Action|XPHB} to give the target the {@condition Charmed|XPHB} condition until the start of your next turn or until you or your allies damage it. Once you use this benefit, you can't use it again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
 					]
 				}
 			]
@@ -8035,8 +8797,23 @@
 			"source": "XPHB",
 			"page": 201,
 			"category": "O",
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con",
+							"int",
+							"wis",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have inexplicable luck that seems to kick in at just the right moment. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Luck Points",
@@ -8100,7 +8877,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have practiced techniques useful in melee combat against spellcasters. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Concentration Breaker",
@@ -8377,16 +9154,21 @@
 			"category": "O",
 			"repeatable": true,
 			"repeatableHidden": true,
-			"additionalSpells": [
+			"ability": [
 				{
-					"name": "Cleric Spells",
-					"ability": {
-						"choose": [
+					"choose": {
+						"from": [
 							"int",
 							"wis",
 							"cha"
 						]
-					},
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"name": "Cleric Spells",
+					"ability": "inherit",
 					"innate": {
 						"_": {
 							"daily": {
@@ -8409,13 +9191,7 @@
 				},
 				{
 					"name": "Druid Spells",
-					"ability": {
-						"choose": [
-							"int",
-							"wis",
-							"cha"
-						]
-					},
+					"ability": "inherit",
 					"innate": {
 						"_": {
 							"daily": {
@@ -8438,13 +9214,7 @@
 				},
 				{
 					"name": "Wizard Spells",
-					"ability": {
-						"choose": [
-							"int",
-							"wis",
-							"cha"
-						]
-					},
+					"ability": "inherit",
 					"innate": {
 						"_": {
 							"daily": {
@@ -8472,7 +9242,7 @@
 					"type": "entries",
 					"name": "Two Cantrips",
 					"entries": [
-						"You learn two cantrips of your choice from the {@filter Cleric|spells|level=0;1|class=Cleric}, {@filter Druid|spells|level=0;1|class=Druid}, or {@filter Wizard|spells|level=0;1|class=Wizard} spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat's spells (choose when you select this feat)."
+						"You learn two cantrips of your choice from the {@filter Cleric|spells|level=0;1|class=Cleric}, {@filter Druid|spells|level=0;1|class=Druid}, or {@filter Wizard|spells|level=0;1|class=Wizard} spell list. The spells' spellcasting ability is the ability increased by this feat."
 					]
 				},
 				{
@@ -10205,7 +10975,12 @@
 			"category": "G",
 			"prerequisite": [
 				{
-					"level": 4
+					"level": 4,
+					"proficiency": [
+						{
+							"weaponGroup": "simple"
+						}
+					]
 				}
 			],
 			"ability": [
@@ -10224,7 +10999,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have taken the time to train with weapons suited for those with martial capabilities. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Weapon Proficiency",
@@ -10292,7 +11067,39 @@
 					"type": "entries",
 					"name": "Dexterous Wearer",
 					"entries": [
-						"While you're wearing Medium armor, you can add 3, rather than 2 to your AC if you have a Dexterity score of 16 or higher."
+						"While you're wearing Medium armor, if you have a Dexterity score of 16 or higher, you gain a +1 to the max Dexterity modifier added to your {@variantrule Armor Class|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Protected and Stealthy",
+					"entries": [
+						"You ignore {@variantrule Disadvantage|XPHB} on Stealth Checks while wearing Medium armor that would normally impose it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Melee Marker",
+			"source": "XPHB",
+			"page": 210,
+			"srd52": true,
+			"basicRules2024": true,
+			"category": "FS",
+			"prerequisite": [
+				{
+					"feature": [
+						"Fighting Style"
+					]
+				}
+			],
+			"entries": [
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Close-Range Blaster",
+					"entries": [
+						"When you hit a target within 5 feet of you with a ranged weapon attack, you ignore {@variantrule Disadvantage|XPHB} on the {@action Attack|XPHB} roll and you gain a +2 bonus to the damage roll."
 					]
 				}
 			]
@@ -10301,6 +11108,9 @@
 			"name": "Metamagic Adept",
 			"source": "TCE",
 			"page": 80,
+			"reprintedAs": [
+				"Metamagic Adept|XPHB"
+			],
 			"prerequisite": [
 				{
 					"spellcasting2020": true
@@ -10324,6 +11134,69 @@
 					"items": [
 						"You learn two {@filter Metamagic|optionalfeatures|Feature Type=MM} options of your choice from the sorcerer class. You can use only one Metamagic option on a spell when you cast it, unless the option says otherwise. Whenever you reach a level that grants the Ability Score Improvement feature, you can replace one of these Metamagic options with another one from the sorcerer class.",
 						"You gain 2 sorcery points to spend on Metamagic (these points are added to any sorcery points you have from another source but can be used only on Metamagic). You regain all spent sorcery points when you finish a long rest."
+					]
+				}
+			]
+		},
+		{
+			"name": "Metamagic Adept",
+			"source": "XPHB",
+			"page": 205,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"spellcasting2020": true
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": "inherit",
+					"known": {
+						"_": [
+							"sorcerous burst|xphb#c"
+						]
+					}
+				}
+			],
+			"optionalfeatureProgression": [
+				{
+					"name": "Metamagic",
+					"featureType": [
+						"MM|XPHB"
+					],
+					"progression": {
+						"*": 1
+					}
+				}
+			],
+			"entries": [
+				"You've learned how to exert your will on your spells to alter how they function. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "A Burst of Sorcery",
+					"entries": [
+						"You learn the {@spell Sorcerous Burst|XPHB} cantrip from the Sorcerer class. The spell's spellcasting ability is the ability increased by this feat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Metamagic",
+					"entries": [
+						"You learn one {@filter Metamagic|optionalfeatures|feature type=mm} option of your choice from the Sorcerer class. You can use it on a spell once per {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}. If you choose to use it again before either rest, you must expend a spell slot to do so or spend the necessary Sorcery Points, if you any available.",
+						"Whenever you gain a level, you can replace the selected Metamagic option with another one from the Sorcerer class."
 					]
 				}
 			]
@@ -10512,12 +11385,12 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are a dangerous foe to face while {@book mounted|XPHB|1|Mounted Combat}. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Mounted Strike",
 					"entries": [
-						"While {@book mounted|XPHB|1|Mounted Combat}, you have {@variantrule Advantage|XPHB} on attack rolls against any unmounted creature within 5 feet of your mount that is at least one size smaller than the mount."
+						"While {@book mounted|XPHB|1|Mounted Combat}, you have {@variantrule Advantage|XPHB} on attack rolls against any unmounted creature within 5 feet of your mount that is at least one size smaller than the mount. Additionally, you can command a controlled mount to take any {@variantrule Action|XPHB} from its stat block using your {@variantrule Bonus Action|XPHB}."
 					]
 				},
 				{
@@ -10541,18 +11414,29 @@
 			"source": "XPHB",
 			"page": 201,
 			"category": "O",
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"dex",
+							"cha"
+						],
+						"amount": 1
+					}
+				}
+			],
 			"toolProficiencies": [
 				{
 					"anyMusicalInstrument": 3
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You find a love for music and playing for others. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Instrument Training",
 					"entries": [
-						"You gain proficiency with three Musical Instruments of your choice."
+						"You gain proficiency with three {@filter Musical Instruments|items|type=instrument|category=|miscellaneous=mundane;!reprinted} of your choice."
 					]
 				},
 				{
@@ -10802,18 +11686,20 @@
 						"from": [
 							"insight",
 							"investigation",
+							"medicine",
 							"perception"
-						]
+						],
+						"count": 2
 					}
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"Quick to notice details of your environment, you gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Keen Observer",
+					"name": "Search Skills",
 					"entries": [
-						"Choose one of the following skills: {@skill Insight|XPHB}, {@skill Investigation|XPHB}, or {@skill Perception|XPHB}. If you lack proficiency with the chosen skill, you gain proficiency in it, and if you already have proficiency in it, you gain {@variantrule Expertise|XPHB} in it."
+						"Choose two of the following skills: {@skill Insight|XPHB}, {@skill Investigation|XPHB}, {@skill Medicine|XPHB}, or {@skill Perception|XPHB}. If you lack proficiency with the chosen skill, you gain proficiency in it, and if you already have proficiency in it, you gain {@variantrule Expertise|XPHB} in it."
 					]
 				},
 				{
@@ -11179,16 +12065,24 @@
 				"You gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Potent Poison",
+					"name": "Tool Proficiency",
 					"entries": [
-						"When you make a damage roll that deals Poison damage, it ignores {@variantrule Resistance|XPHB} to Poison damage."
+						"You gain proficiency with the {@item Poisoner's Kit|XPHB}."
 					]
 				},
 				{
 					"type": "entries",
-					"name": "Brew Poison",
+					"name": "Potent Poison",
 					"entries": [
-						"You gain proficiency with the {@item Poisoner's Kit|XPHB}. With 1 hour of work using such a kit and expending 50 GP worth of materials, you can create a number of poison doses equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}. As a {@variantrule Bonus Action|XPHB}, you can apply a poison dose to a weapon or piece of ammunition. Once applied, the poison retains its potency for 1 minute or until you deal damage with the poisoned item, whichever is shorter. When a creature takes damage from the poisoned item, that creature must succeed on a Constitution saving throw ({@dc 8} plus the modifier of the ability increased by this feat and your {@variantrule Proficiency|XPHB|Proficiency Bonus}) or take {@damage 2d8} Poison damage and have the {@condition Poisoned|XPHB} condition until the end of your next turn."
+						"When you deal Poison damage, it ignores Poison damage {@variantrule Resistance|XPHB}"
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Brew Poison and Application",
+					"entries": [
+						"With 1 hour of work using such a kit and expending 50 GP worth of materials, you can create a number of poison doses equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}.",
+						"As a {@variantrule Bonus Action|XPHB}, you can apply a poison dose to a weapon or piece of ammunition. Once applied, the poison retains its potency for 1 minute or until you deal damage with the poisoned item, whichever is shorter. When a creature takes damage from the poisoned item, that creature must succeed on a Constitution saving throw ({@dc 8} plus the modifier of the ability increased by this feat and your {@variantrule Proficiency|XPHB|Proficiency Bonus}) or take {@damage 2d8} Poison damage and have the {@condition Poisoned|XPHB} condition until the end of your next turn."
 					]
 				}
 			],
@@ -11246,19 +12140,19 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You can keep your enemies at bay with reach weapons. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Pole Strike",
 					"entries": [
-						"Immediately after you take the {@action Attack|XPHB} action and attack with a {@item Quarterstaff|XPHB}, a {@item Spear|XPHB}, or a {@filter weapon that has the Heavy and Reach properties|items|type=melee weapon;ranged weapon|property=heavy;reach=sand}, you can use a {@variantrule Bonus Action|XPHB} to make a melee attack with the opposite end of the weapon. The weapon deals Bludgeoning damage, and the weapon's damage die for this attack is a {@dice d4}."
+						"Immediately after you take the {@action Attack|XPHB} action and attack with a {@itemProperty P|XPHB|Polearm} Weapon, that is also {@u not} a {@itemProperty D|XPHB|Double} weapon, you can use a {@variantrule Bonus Action|XPHB} to make a melee attack with the opposite end of the weapon targeting a different creature within reach. The weapon deals Bludgeoning damage, and the weapon's damage die for this attack is a {@dice d4}."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Reactive Strike",
 					"entries": [
-						"While you're holding a {@item Quarterstaff|XPHB}, a {@item Spear|XPHB}, or a {@filter weapon that has the Heavy and Reach properties|items|type=melee weapon;ranged weapon|property=heavy;reach=sand}, you can take a {@variantrule Reaction|XPHB} to make one melee attack against a creature that enters the reach you have with that weapon."
+						"While you're holding a {@itemProperty P|XPHB|Polearm} Weapon, you can take a {@variantrule Reaction|XPHB} to make one melee attack against a creature that enters the reach you have with that weapon."
 					]
 				}
 			]
@@ -11418,7 +12312,7 @@
 		{
 			"name": "Protection",
 			"source": "XPHB",
-			"page": 209,
+			"page": 210,
 			"category": "FS",
 			"prerequisite": [
 				{
@@ -11428,7 +12322,14 @@
 				}
 			],
 			"entries": [
-				"When a creature you can see attacks a target other than you that is within 5 feet of you, you can take a {@variantrule Reaction|XPHB} to interpose your {@item Shield|XPHB} if you're holding one. You impose {@variantrule Disadvantage|XPHB} on the triggering attack roll and all other attack rolls against the target until the start of your next turn if you remain within 5 feet of the target."
+				"With this Fighting Style, you gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Ally's Shield",
+					"entries": [
+						"When a creature you can see attacks a target other than you that is within 5 feet of you, you can take a {@variantrule Reaction|XPHB} to impose {@variantrule Disadvantage|XPHB} on the triggering attack roll. You must be wielding a {@item Shield|XPHB} in order to use this benefit. The {@variantrule Disadvantage|XPHB} lasts on all other attack rolls against the target until the start of your next turn as long as you remain within 5 feet of the target."
+					]
+				}
 			]
 		},
 		{
@@ -11750,6 +12651,9 @@
 			"name": "Revenant Blade",
 			"source": "ERLW",
 			"page": 22,
+			"reprintedAs": [
+				"Revenant Blade|XPHB"
+			],
 			"prerequisite": [
 				{
 					"race": [
@@ -11777,6 +12681,58 @@
 					"items": [
 						"While you are holding a double-bladed scimitar with two hands, you gain a +1 bonus to Armor Class.",
 						"A double-bladed scimitar has the {@itemProperty F|PHB|finesse} property when you wield it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Revenant Blade",
+			"source": "XPHB",
+			"page": 201,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"proficiency": [
+						{
+							"weapon": "Dual Scimitar"
+						}
+					]
+				},
+				{
+					"level": 4,
+					"proficiency": [
+						{
+							"weapon": "Multi-Saber"
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"Your skills with either a {@item Dual Scimitar|XPHB} or a {@item Multi-Saber|XPHB} has grown with you and your confidence in wielding either of these unique Elven weapons. You gain the following benefits when you wield either of these weapons you are proficient in.",
+				{
+					"type": "entries",
+					"name": "Armor Class Bonus",
+					"entries": [
+						"You gain a +1 bonus to Armor Class."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Two-Handed Finesse",
+					"entries": [
+						"The weapon always has the {@itemProperty F|XPHB|Finesse} property when you wield it, regardless of its form."
 					]
 				}
 			]
@@ -12028,12 +12984,13 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have learned a number of spells that you can cast as rituals. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Ritual Spells",
 					"entries": [
-						"Choose a number of level 1 spells equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus} that have the {@filter Ritual tag|spells|level=1|components & miscellaneous=ritual}. You always have those spells prepared, and you can cast them with any spell slots you have. The spells' spellcasting ability is the ability increased by this feat. Whenever your {@variantrule Proficiency|XPHB|Proficiency Bonus} increases thereafter, you can add an additional level 1 spell with the {@variantrule Ritual|XPHB} tag to the spells always prepared with this feature."
+						"Choose a number of level 1 spells equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus} that have the {@filter Ritual tag|spells|level=1|components & miscellaneous=ritual}. You always have those spells prepared, and you can cast them with any spell slots you have. The spells' spellcasting ability is the ability increased by this feat. Whenever your {@variantrule Proficiency|XPHB|Proficiency Bonus} increases thereafter, you can add an additional level 1 spell with the {@variantrule Ritual|XPHB} tag to the spells always prepared with this feature.",
+						"{@b If you have a {@u Spellcasting} or {@u Pact Magic} feature}, you can cast any of your prepared spells that have the {@filter Ritual tag|spells|components & miscellaneous=ritual;!reprinted} as a {@variantrule Ritual|XPHB}."
 					]
 				},
 				{
@@ -12063,8 +13020,20 @@
 					]
 				}
 			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"int",
+							"wis",
+							"cha"
+						]
+					}
+				}
+			],
 			"additionalSpells": [
 				{
+					"ability": "inherit",
 					"innate": {
 						"_": {
 							"daily": {
@@ -12090,90 +13059,84 @@
 				}
 			],
 			"entries": [
-				"You've studied the magic of Giant runes, granting you the following benefits:",
+				"You've studied the magic of Giant runes, granting you the following benefits.",
 				{
-					"type": "list",
-					"style": "list-hang-notitle",
-					"items": [
+					"type": "entries",
+					"name": "Comprehend Languages",
+					"entries": [
+						"You learn the {@spell comprehend languages} spell. You can cast this spell without expending a spell slot, and you must finish a {@variantrule Long Rest} before you can cast it in this way again. You can also cast this spell using any spell slots you have."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Rune Magic",
+					"entries": [
+						"You know a number of runes equal to half your proficiency bonus (rounded down), chosen from the Rune Spells table and its associated 1st-level spell. Whenever you finish a {@variantrule Long Rest}, you can inscribe each rune you know onto one nonmagical weapon, armor, piece of clothing, or other object you touch. The rune's spell lasts on the object until you finish a {@variantrule Long Rest}. ",
+						"You can also invoke a rune inscribed on an object you are wearing or carrying and cast its associated spell without expending a spell slot or using material components. Once you cast the spell in this way, you can't do so again until you finish a {@variantrule Long Rest}. The spells' spellcasting ability is the ability increased by this feat. You can also cast the rune's associated spell using any spell slots you have while are wearing or carrying any rune-marked object.",
+						"Each time you gain a level, you can replace one of the runes you know with another one from the Rune Spells table.",
 						{
-							"type": "item",
-							"name": "Comprehend Languages",
-							"entries": [
-								"You learn the {@spell comprehend languages} spell. You can cast this spell without expending a spell slot, and you must finish a long rest before you can cast it in this way again. You can also cast this spell using any spell slots you have."
-							]
-						},
-						{
-							"type": "item",
-							"name": "Rune Magic",
-							"entries": [
-								"You know a number of runes equal to half your proficiency bonus (rounded down), chosen from the Rune Spells table. Whenever you finish a long rest, you can inscribe each rune you know onto one nonmagical weapon, armor, piece of clothing, or other object you touch. You temporarily learn the 1st-level spells that correspond to the runes you inscribed, as specified on the Rune Spells table, and you know those spells until you finish a long rest, when the runes fade. While you are wearing or carrying any rune-marked object, you can cast the spells associated with those runes using any spell slots you have.",
-								"You can also invoke a rune inscribed on an object you are wearing or carrying and cast its associated spell without expending a spell slot or using material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Your spellcasting ability for this feat is Intelligence, Wisdom, or Charisma (choose when you select this feat).",
-								"Each time you gain a level, you can replace one of the runes you know with another one from the Rune Spells table.",
-								{
-									"type": "table",
-									"colStyles": [
-										"col-2",
-										"col-10"
-									],
-									"colLabels": [
-										"Rune",
-										"Spell"
-									],
-									"rows": [
-										[
-											"Cloud",
-											"{@spell Fog cloud}"
-										],
-										[
-											"Death",
-											"{@spell Inflict wounds}"
-										],
-										[
-											"Dragon",
-											"{@spell Chromatic orb}"
-										],
-										[
-											"Enemy",
-											"{@spell Disguise self}"
-										],
-										[
-											"Fire",
-											"{@spell Burning hands}"
-										],
-										[
-											"Friend",
-											"{@spell Speak with animals}"
-										],
-										[
-											"Frost",
-											"{@spell Armor of Agathys}"
-										],
-										[
-											"Hill",
-											"{@spell Goodberry}"
-										],
-										[
-											"Journey",
-											"{@spell Longstrider}"
-										],
-										[
-											"King",
-											"{@spell Command}"
-										],
-										[
-											"Mountain",
-											"{@spell Entangle}"
-										],
-										[
-											"Stone",
-											"{@spell Sanctuary}"
-										],
-										[
-											"Storm",
-											"{@spell Thunderwave}"
-										]
-									]
-								}
+							"type": "table",
+							"colStyles": [
+								"col-2",
+								"col-10"
+							],
+							"colLabels": [
+								"Rune",
+								"Spell"
+							],
+							"rows": [
+								[
+									"Cloud",
+									"{@spell Fog cloud}"
+								],
+								[
+									"Death",
+									"{@spell Inflict wounds}"
+								],
+								[
+									"Dragon",
+									"{@spell Chromatic orb}"
+								],
+								[
+									"Enemy",
+									"{@spell Disguise self}"
+								],
+								[
+									"Fire",
+									"{@spell Burning hands}"
+								],
+								[
+									"Friend",
+									"{@spell Speak with animals}"
+								],
+								[
+									"Frost",
+									"{@spell Armor of Agathys}"
+								],
+								[
+									"Hill",
+									"{@spell Goodberry}"
+								],
+								[
+									"Journey",
+									"{@spell Longstrider}"
+								],
+								[
+									"King",
+									"{@spell Command}"
+								],
+								[
+									"Mountain",
+									"{@spell Entangle}"
+								],
+								[
+									"Stone",
+									"{@spell Sanctuary}"
+								],
+								[
+									"Storm",
+									"{@spell Thunderwave}"
+								]
 							]
 						}
 					]
@@ -12198,8 +13161,27 @@
 			"srd52": true,
 			"basicRules2024": true,
 			"category": "O",
+			"ability": [
+				{
+					"str": 1
+				}
+			],
 			"entries": [
-				"You've trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon's damage dice twice and use either roll against the target."
+				"You've trained to deal particularly damaging strikes. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Damage Options",
+					"entries": [
+						"Once per turn when you hit a target with a {@action Attack|XPHB|Melee Attack}, you can roll the attack's damage dice twice and use either roll against the target."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Brutal Crit",
+					"entries": [
+						"Whenever you score a {@variantrule Critical Hit|XPHB} with a {@action Attack|XPHB|Melee Attack}, you roll the weapon's damage die three times instead of two."
+					]
+				}
 			]
 		},
 		{
@@ -12373,11 +13355,12 @@
 				}
 			],
 			"entries": [
-				"Fortune favors you when someone tries to strike you. You gain the following benefits:",
+				"Fortune favors you when someone tries to strike you. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"When a creature you can see hits you with an attack roll, you can use your reaction to force that creature to reroll. Once you use this ability, you can't use it again until you roll initiative at the start of combat or until you finish a short or long rest."
+					"type": "entries",
+					"name": "Reactive Reroll (Once per Combat, Short or Long Rest)",
+					"entries": [
+						"When a creature you can see hits you with an {@action Attack|XPHB} roll, you can use your {@variantrule Reaction|XPHB} to force that creature to reroll. Once you use this ability, you can't use it again until you roll {@variantrule Initiative|XPHB} at the start of combat or until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
 					]
 				}
 			]
@@ -12525,12 +13508,12 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are a powerful combatant. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Guardian",
 					"entries": [
-						"Immediately after a creature within 5 feet of you takes the {@action Disengage|XPHB} action or hits a target other than you with an attack, you can make an {@action Opportunity Attack|XPHB} against that creature."
+						"Immediately after a creature within 5 feet of you takes the {@action Disengage|XPHB} action or hits a target other than you with an attack, you can use your {variantrule Reaction|XPHB} to make an {@action Opportunity Attack|XPHB} against that creature."
 					]
 				},
 				{
@@ -12663,7 +13646,7 @@
 					"type": "entries",
 					"name": "Shadow Magic",
 					"entries": [
-						"Choose one {@filter level 1 spell from the Illusion or Necromancy|spells|level=1|school=I;N} school of magic. You always have that spell and the {@spell Invisibility|XPHB} spell prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a {@variantrule Long Rest|XPHB}. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat."
+						"You learn the {@spell Invisibility|XPHB} spell and one {@filter level 1 spell from the Illusion or Necromancy|spells|level=1|school=I;N} school of magic. Both spells are always prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a {@variantrule Long Rest|XPHB}. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the ability increased by this feat."
 					]
 				}
 			]
@@ -12759,12 +13742,12 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have mastered ranged weapons and can make shots that others find impossible. You gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Bypass Cover",
+					"name": "Long Shots",
 					"entries": [
-						"Your ranged attacks with weapons ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}."
+						"Attacking at long range doesn't impose {@variantrule Disadvantage|XPHB} on your attack rolls with Ranged weapons."
 					]
 				},
 				{
@@ -12776,9 +13759,21 @@
 				},
 				{
 					"type": "entries",
-					"name": "Long Shots",
+					"name": "Bypass Cover",
 					"entries": [
-						"Attacking at long range doesn't impose {@variantrule Disadvantage|XPHB} on your attack rolls with Ranged weapons."
+						"Your attacks with Ranged weapons ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Archery|XPHB} Fighting Style,",
+									"entry": "when you hit a target who has {@variantrule Cover|XPHB|Half} or {@variantrule Cover|XPHB|Three-Quarters Cover}, you gain a bonus to the damage roll equal to half your {@variantrule Proficiency|XPHB|Proficiency Bonus} (round up)."
+								}	
+							]
+						}
 					]
 				}
 			]
@@ -12823,12 +13818,12 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"Your experience with a shield not only protects you, but you've learned to turn it into a weapon. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Shield Bash",
 					"entries": [
-						"If you attack a creature within 5 feet of you as part of the {@action Attack|XPHB} action and hit with a Melee weapon, you can immediately bash the target with your {@item Shield|XPHB} if it's equipped, forcing the target to make a Strength saving throw ({@dc 8} plus your Strength modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}). On a failed save, you either push the target 5 feet from you or cause it to have the {@condition Prone|XPHB} condition (your choice). You can use this benefit only once on each of your turns."
+						"If you attack a creature within 5 feet of you as part of the {@action Attack|XPHB} action and hit with a Melee weapon, you can immediately bash the target, as part of that same {@action Attack|XPHB}, with your {@item Shield|XPHB} if it's equipped, forcing the target to make a Strength saving throw ({@dc 8} plus your Strength modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}). On a failed save, you either push the target 5 feet from you or cause it to have the {@condition Prone|XPHB} condition (your choice). You can use this benefit only once on each of your turns."
 					]
 				},
 				{
@@ -12836,6 +13831,42 @@
 					"name": "Interpose Shield",
 					"entries": [
 						"If you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can take a {@variantrule Reaction|XPHB} to take no damage if you succeed on the saving throw and are holding a {@item Shield|XPHB}."
+					]
+				}
+			]
+		},
+		{
+			"name": "Simple Weapon Training",
+			"source": "XPHB",
+			"page": 207,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex"
+						]
+					}
+				}
+			],
+			"weaponProficiencies": [
+				{
+					"simple": true
+				}
+			],
+			"entries": [
+				"You have taken the time to expand your skillset with a wider range of common weapons. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Weapon Proficiency",
+					"entries": [
+						"You gain proficiency with all {@filter Simple weapons|items|type=simple weapon}."
 					]
 				}
 			]
@@ -13067,7 +14098,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are expert at slinking through shadows. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Blindsight",
@@ -13077,16 +14108,16 @@
 				},
 				{
 					"type": "entries",
-					"name": "Fog of War",
+					"name": "Hidden",
 					"entries": [
-						"You exploit the distractions of battle, gaining {@variantrule Advantage|XPHB} on any Dexterity ({@skill Stealth|XPHB}) check you make as part of the {@action Hide|XPHB} action during combat."
+						"You can take the {@action Hide|XPHB} action as a {@variantrule Bonus Action|XPHB}. While you are in {@variantrule Dim Light|XPHB}, {@variantrule Darkness|XPHB}, or any {@variantrule Lightly Obscured|XPHB|Lightly} or {@variantrule Heavily Obscured|XPHB} environment, you have {@variantrule Advantage|XPHB} on the check made to {@action Hide|XPHB}."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Sniper",
 					"entries": [
-						"If you make an attack roll while hidden and the roll misses, making the attack roll doesn't reveal your location."
+						"If you make an attack roll while {@condition Hidden|XPHB} and the roll misses, you maintain the {@condition Hidden|XPHB} condition as your location is not revealed."
 					]
 				}
 			]
@@ -13146,7 +14177,7 @@
 					"type": "entries",
 					"name": "Hamstring",
 					"entries": [
-						"Once per turn when you hit a creature with an attack that deals Slashing damage, you can reduce the {@variantrule Speed|XPHB} of that creature by 10 feet until the start of your next turn."
+						"Once per turn when you hit a creature with an attack that deals Slashing damage, you can reduce the {@variantrule Speed|XPHB} of that creature by 10 feet until the start of your next turn. This speed reduction operates separately from the {@itemMastery Slow|XPHB} weapon property."
 					]
 				},
 				{
@@ -13238,6 +14269,68 @@
 			]
 		},
 		{
+			"name": "Specialized Training",
+			"source": "XPHB",
+			"page": 208,
+			"category": "G",
+			"prerequisite": [
+				{
+					"level": 4,
+					"ability": [
+						{
+							"str": 13
+						}
+					]
+				},
+				{
+					"level": 4,
+					"ability": [
+						{
+							"dex": 13
+						}
+					]
+				}
+			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con",
+							"wis"
+						],
+						"amount": 1
+					}
+				}
+			],
+			"weaponProficiencies": [
+				{
+					"choose": {
+						"fromFilter": "type=specialized weapon;mundane weapon|miscellaneous=mundane",
+						"count": 4
+					}
+				}
+			],
+			"entries": [
+				"You have studied and trained with various Weapon Masters of unique and unseen weaponry. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Specialized Weapon Proficiency",
+					"entries": [
+						"You gain proficiency in a number of Specialized Weapons."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Preferred Mastery",
+					"entries": [
+						"You always know that weapon’s mastery property. It does not count against your known mastery properties if you have the weapon mastery class feature."
+					]
+				}
+			]
+		},
+		{
 			"name": "Speedy",
 			"source": "XPHB",
 			"page": 208,
@@ -13274,7 +14367,7 @@
 				"Speed"
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You are exceptionally speedy and agile. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Speed Increase",
@@ -13470,19 +14563,19 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have learned techniques to enhance your attacks with ranged spells. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Bypass Cover",
 					"entries": [
-						"Your attack rolls for spells ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}."
+						"Your attack rolls for ranged spells ignore {@variantrule Cover|XPHB|Half Cover} and {@variantrule Cover|XPHB|Three-Quarters Cover}."
 					]
 				},
 				{
 					"type": "entries",
 					"name": "Casting in Melee",
 					"entries": [
-						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on your attack rolls with spells."
+						"Being within 5 feet of an enemy doesn't impose {@variantrule Disadvantage|XPHB} on your ranged spell attacks."
 					]
 				},
 				{
@@ -13663,13 +14756,26 @@
 				}
 			],
 			"entries": [
-				"You are uncommonly nimble for your race. You gain the following benefits:",
+				"You are uncommonly nimble for your race. You gain the following benefits.",
 				{
-					"type": "list",
-					"items": [
-						"Increase your walking speed by 5 feet.",
-						"You gain proficiency in the {@skill Acrobatics} or {@skill Athletics} skill (your choice).",
-						"You have advantage on any Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) check you make to escape from being {@condition grappled}."
+					"type": "entries",
+					"name": "Increased Speed",
+					"entries": [
+						"Increase your {@variantrule Speed|XPHB|Walking Speed} by 5 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Skill Proficiency",
+					"entries": [
+						"You gain {@variantrule Proficiency|XPHB} in the {@skill Acrobatics} or {@skill Athletics} skill (your choice)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Escaping Grapples",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on any Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) check you make to escape from being {@condition grappled}."
 					]
 				}
 			]
@@ -14694,27 +15800,24 @@
 			"source": "XPHB",
 			"page": 202,
 			"category": "O",
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"con"
+						],
+						"amount": 1
+					}
+				}
+			],
 			"weaponProficiencies": [
 				{
 					"improvised": true
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
-				{
-					"type": "entries",
-					"name": "Enhanced Unarmed Strike",
-					"entries": [
-						"When you hit with your {@variantrule Unarmed Strike|XPHB} and deal damage, you can deal Bludgeoning damage equal to {@damage 1d4} plus your Strength modifier instead of the normal damage of an {@variantrule Unarmed Strike|XPHB}."
-					]
-				},
-				{
-					"type": "entries",
-					"name": "Damage Rerolls",
-					"entries": [
-						"Whenever you roll a damage die for your {@variantrule Unarmed Strike|XPHB}, you can reroll the die if it rolls a 1, and you must use the new roll."
-					]
-				},
+				"You are accustomed to the rough-and-tumble fighting, using whatever weapons happen to be at hand. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Improvised Weaponry",
@@ -14724,9 +15827,16 @@
 				},
 				{
 					"type": "entries",
-					"name": "Push",
+					"name": "Enhanced Strike: Attacks and Damage",
 					"entries": [
-						"When you hit a creature with an {@variantrule Unarmed Strike|XPHB} as part of the {@action Attack|XPHB} action on your turn, you can deal damage to the target and also push it 5 feet away from you. You can use this benefit only once per turn."
+						"When you hit with your {@action Attack|XPHB|Unarmed Strike Attack}, you can deal Bludgeoning damage equal to {@damage 1d4} plus your Strength modifier instead of its normal damage. Additionally, whenever you roll a damage die for your {@action Attack|XPHB|Unarmed Strike Attack}, you can reroll the die if it rolls a 1, and you must use the new roll."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Punch and Push",
+					"entries": [
+						"When you hit a creature with an {@variantrule Unarmed Attack|XPHB} as part of the {@action Attack|XPHB} action on your turn, you can use the {@variantrule Unarmed Attack|XPHB|Strike Attack} and {@variantrule Unarmed Attack|XPHB|Shove} effects on the same {@action Attack|XPHB}. You can use this benefit only once per turn."
 					]
 				}
 			]
@@ -14919,19 +16029,74 @@
 			]
 		},
 		{
-			"name": "Thrown Weapon Fighting",
+			"name": "Thrown Arms",
 			"source": "XPHB",
-			"page": 210,
-			"category": "FS",
+			"page": 209,
+			"category": "G",
 			"prerequisite": [
 				{
-					"feature": [
-						"Fighting Style"
+					"level": 4,
+					"ability": [
+						{
+							"str": 13
+						}
+					]
+				},
+				{
+					"level": 4,
+					"ability": [
+						{
+							"dex": 13
+						}
 					]
 				}
 			],
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex"
+						],
+						"amount": 1
+					}
+				}
+			],
 			"entries": [
-				"When you hit with a ranged attack roll using a weapon that has the {@itemProperty T|XPHB|Thrown} property, you gain a +2 bonus to the damage roll."
+				"Throwing weapons have become second nature to you. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "More Thrown Weapons",
+					"entries": [
+						"Any non-Heavy one-handed melee weapon that does not already have the {@itemProperty T|XPHB|Thrown} weapon property, and is not a {@item Whip|XPHB}, now has the {@itemProperty T|XPHB|Thrown} weapon property. They have a normal range of 20 feet and a long range of 60 feet for you. Attempting to throw a melee weapon that is {@itemProperty H|XPHB|Heavy} or {@itemProperty 2H|XPHB|Two-Handed}, is subjected to DM's discretion and rules."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Multidraw",
+					"entries": [
+						"You can draw or stow any number of weapons that you throw on your turn, as long as they are also {@itemProperty L|XPHB|Light} weapons."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Boomerang",
+					"entries": [
+						"When you miss on a ranged attack with a {@itemProperty L|XPHB|Light} {@itemProperty T|XPHB|Thrown} melee weapon, the weapon will {@i \"boomerang\"} back to you by the end of your turn, as long as you have a free hand to catch it and nothing else preventing you from doing so.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Hurler|XPHB|} Fighting Style,",
+									"entry": "when you {@variantrule Critical Hit|XPHB|Crit} on a ranged attack roll with any {@itemProperty L|XPHB|Light} {@itemProperty T|XPHB|Thrown} melee weapon, the weapon will also return to you by the end of your turn."
+								}	
+							]
+						}
+					]
+				}
 			]
 		},
 		{
@@ -15005,8 +16170,29 @@
 			"source": "XPHB",
 			"page": 202,
 			"category": "O",
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex",
+							"con",
+							"int",
+							"wis",
+							"cha"
+						]
+					}
+				}
+			],
 			"entries": [
-				"Your {@variantrule Hit Points|XPHB|Hit Point} maximum increases by an amount equal to twice your character level when you gain this feat. Whenever you gain a character level thereafter, your {@variantrule Hit Points|XPHB|Hit Point} maximum increases by an additional 2 {@variantrule Hit Points|XPHB}."
+				"You are difficult to knock down. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Health Increases",
+					"entries": [
+						"Your {@variantrule Hit Points|XPHB|Hit Point} maximum increases by an amount equal to twice your character level when you gain this feat. Whenever you gain a character level thereafter, your {@variantrule Hit Points|XPHB|Hit Point} maximum increases by an additional 2 {@variantrule Hit Points|XPHB}."
+					]
+				}
 			]
 		},
 		{
@@ -15179,23 +16365,67 @@
 			]
 		},
 		{
-			"name": "Two-Weapon Fighting",
+			"name": "Two-Weapon Champ",
 			"source": "XPHB",
-			"page": 210,
-			"srd52": true,
-			"basicRules2024": true,
-			"category": "FS",
+			"page": 209,
+			"category": "G",
 			"prerequisite": [
 				{
-					"feature": [
-						"Fighting Style"
+					"level": 4,
+					"ability": [
+						{
+							"str": 13
+						}
+					]
+				},
+				{
+					"level": 4,
+					"ability": [
+						{
+							"dex": 13
+						}
 					]
 				}
 			],
-			"entries": [
-				"When you make an extra attack as a result of using a weapon that has the {@itemProperty L|XPHB|Light} property, you can add your ability modifier to the damage of that attack if you aren't already adding it to the damage."
+			"ability": [
+				{
+					"choose": {
+						"from": [
+							"str",
+							"dex"
+						]
+					}
+				}
 			],
-			"hasFluffImages": true
+			"entries": [
+				"You are a master at fighting while wielding two-weapons. You gain the following benefits.",
+				{
+					"type": "entries",
+					"name": "Quick Draw",
+					"entries": [
+						"You can draw or stow two weapons that lack the {@itemProperty 2H|XPHB|Two-Handed} property when you would normally be able to draw or stow only one."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Enhanced Two-Weapon Fighting",
+					"entries": [
+						"When you engage in {@action Two-Weapon Fighting|XPHB}, you can do so while wielding one melee weapon that lacks the {@itemProperty 2H|XPHB|Two-Handed} and {@itemProperty H|XPHB|Heavy} property, and one {@itemProperty L|XPHB|Light Weapon}. You choose which weapon is in your main-hand for the {@action Attack|XPHB} and which weapon is in your off-hand for the {@variantrule Bonus Action|XPHB} attack. You don't add your ability modifier to the extra attack's damage unless that modifier is negative.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"nameDot": false,
+									"name": "With the {@feat Dual Wielding|XPHB|} Fighting Style,",
+									"entry": "you can add your modifier to the damage of the extra attack per the guidelines of your fighting style. Additionally, you gain a +1 bonus to your AC when you wield two weapons."
+								}	
+							]
+						}
+					]
+				}
+			]
 		},
 		{
 			"name": "Tyro of the Gauntlet",
@@ -15218,23 +16448,6 @@
 						"When you take the {@action Ready|XPHB} action, the next attack roll made against you has {@variantrule Disadvantage|XPHB} before the start of your next turn."
 					]
 				}
-			]
-		},
-		{
-			"name": "Unarmed Fighting",
-			"source": "XPHB",
-			"page": 210,
-			"category": "FS",
-			"prerequisite": [
-				{
-					"feature": [
-						"Fighting Style"
-					]
-				}
-			],
-			"entries": [
-				"When you hit with your {@variantrule Unarmed Strike|XPHB} and deal damage, you can deal Bludgeoning damage equal to {@damage 1d6} plus your Strength modifier instead of the normal damage of an {@variantrule Unarmed Strike|XPHB}. If you aren't holding any weapons or a {@item Shield|XPHB} when you make the attack roll, the {@dice d6} becomes a {@dice d8}.",
-				"At the start of each of your turns, you can deal {@damage 1d4} Bludgeoning damage to one creature {@condition Grappled|XPHB} by you."
 			]
 		},
 		{
@@ -15446,12 +16659,12 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have practiced casting spells in the midst of combat. You gain the following benefits.",
 				{
 					"type": "entries",
-					"name": "Concentration",
+					"name": "Concentration Adept",
 					"entries": [
-						"You have {@variantrule Advantage|XPHB} on Constitution saving throws that you make to maintain {@status Concentration|XPHB}."
+						"You have {@variantrule Advantage|XPHB} on Constitution saving throws that you make to maintain {@status Concentration|XPHB}. If you don't succeed, you can use your {@variantrule Reaction|XPHB} to add your Spellcasting Modifier to the highest roll in an attempt to maintain {@status Concentration|XPHB}."
 					]
 				},
 				{
@@ -15646,7 +16859,7 @@
 				}
 			],
 			"entries": [
-				"You gain the following benefits.",
+				"You have practiced extensively with certain weapons, learning how to wield it in a way that others can’t. You gain the following benefits.",
 				{
 					"type": "entries",
 					"name": "Mastery Property",

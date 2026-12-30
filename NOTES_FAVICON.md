@@ -1,5 +1,5 @@
-## Favicon update - 1.114.2 (probably)
-Website favicons have been subtly redone by jpcranford (aka ldsmadman), based on the original logo by Fantom and Cyanomouss.
+## Favicon update - 1.115 (probably)
+Website favicons have been subtly redone by jpcranford (aka ldsmadman), based on the original logo by Fantom and Cyanomouss and then updated for CC5etools by MessyLyssa.
 
 Here's a quick breakdown of what the new icons look like:
 
@@ -21,7 +21,7 @@ Here's a quick breakdown of what the new icons look like:
 
 _**Not pictured, but updated:** Android splash screen, Windows Start Menu tiles, standalone app mode_
 
-SVG designs were completed within Illustrator, and final sizes generated with Sketch. All source files have been included in a ZIP file [here](./favicon_source_files.zip), with the changes detailed below for the curious.
+SVG designs were completed within Inkscape. All source files have been included in a ZIP file [here](./favicon_source_files.zip), with the changes detailed below for the curious.
 
 ### New HTML code
 This is the code that should now be in every page's `<head>` section.
@@ -39,12 +39,12 @@ This is the code that should now be in every page's `<head>` section.
 
 <!-- Chrome Web App Icons -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="application-name" content="5etools">
-<meta name="theme-color" content="#006bc4">
+<meta name="application-name" content="CCR5etools">
+<meta name="theme-color" content="#00829a">
 
 <!-- Windows Start Menu tiles -->
 <meta name="msapplication-config" content="browserconfig.xml"/>
-<meta name="msapplication-TileColor" content="#006bc4">
+<meta name="msapplication-TileColor" content="#00829a">
 
 <!-- Apple Touch Icons -->
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180x180.png">
@@ -52,15 +52,15 @@ This is the code that should now be in every page's `<head>` section.
 <link rel="apple-touch-icon" sizes="167x167" href="apple-touch-icon-167x167.png">
 <link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152x152.png">
 <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png">
-<meta name="apple-mobile-web-app-title" content="5etools">
+<meta name="apple-mobile-web-app-title" content="CCR5etools">
 
 <!-- macOS Safari Pinned Tab and Touch Bar -->
-<link rel="mask-icon" href="safari-pinned-tab.svg" color="#006bc4">
+<link rel="mask-icon" href="safari-pinned-tab.svg" color="#00829a">
 ```
 
 ### More changes
-- **Favicon:** The stroke color has been changed to match the app icon. This has the added benefit of making it easier to see while in dark mode.
+- **Favicon:** The color used has been updated to a different shade of blue, leaning teal. This has the added benefit of differentiating between the official 5etools Sites and our original copy of it.
 - **App icon:** The text has been resized within the app icon to give more spacing around the edge. (Apple's "official" app icon design grid came in handy here.) Also, a *slight* gradient was applied to give it some almost-imperceptible pop.
-- **Goodbye, pirate hat:** The icon with the pirate hat has been replaced. It was cheeky, but definitely not the impression we want to give off. <!-- TODO: Delete the /icon folder, wherever it is, since it's not used anymore -->
+- **Goodbye, pirate hat:** The icon with the pirate hat has been replaced. It was cheeky, but definitely not the impression we want to give off. <!-- TODO: Find a way to incorporate this pirate hat logo as the OGs prefer to get rid of it, while we embrace it. -->
 - **Android splash screen:** When launching it from the home screen on Android, 5etools now gets a fancy splash screen.
 - **Better standalone mode:** After adding 5etools to your device's home screen (or installing it in your browser as an app), it now behaves like its own app, including showing up in your app switcher as "5etools." It did this before, but now it should behave a little nicer. Depending on your platform, it might even show a back button now.

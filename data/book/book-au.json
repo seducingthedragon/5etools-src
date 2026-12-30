@@ -6328,6 +6328,11 @@
 								],
 								[
 									"Rare",
+									"{@item Magic Gem|AU}",
+									"No"
+								],
+								[
+									"Rare",
 									"{@item Namer's Needle|AU}",
 									"No"
 								],
@@ -6539,6 +6544,12 @@
 						{
 							"type": "statblock",
 							"name": "Magewright's Gloves",
+							"tag": "item",
+							"source": "AU"
+						},
+						{
+							"type": "statblock",
+							"name": "Magic Gem",
 							"tag": "item",
 							"source": "AU"
 						},
@@ -6907,6 +6918,38 @@
 													"{@item +3 Armor|XDMG}"
 												],
 												[
+													"{@item +1 Dragonkin Weapon|XDMG}",
+													"{@item +2 Dragonkin Weapon|XDMG}"
+												],
+												[
+													"{@item +2 Dragonkin Weapon|XDMG}",
+													"{@item +3 Dragonkin Weapon|XDMG}"
+												],
+												[
+													"{@item +1 Hunter's Bracers|XDMG}",
+													"{@item +2 Hunter's Bracers|XDMG}"
+												],
+												[
+													"{@item +2 Hunter's Bracers|XDMG}",
+													"{@item +3 Hunter's Bracers|XDMG}"
+												],
+												[
+													"{@item +1 Moon Sickle|XDMG}",
+													"{@item +2 Moon Sickle|XDMG}"
+												],
+												[
+													"{@item +2 Moon Sickle|XDMG}",
+													"{@item +3 Moon Sickle|XDMG}"
+												],
+												[
+													"{@item +1 Rod of the Pact Keeper|XDMG}",
+													"{@item +2 Rod of the Pact Keeper|XDMG}"
+												],
+												[
+													"{@item +2 Rod of the Pact Keeper|XDMG}",
+													"{@item +3 Rod of the Pact Keeper|XDMG}"
+												],
+												[
 													"{@item +1 Shield|XDMG}",
 													"{@item +2 Shield|XDMG}"
 												],
@@ -6915,12 +6958,20 @@
 													"{@item +3 Shield|XDMG}"
 												],
 												[
-													"{@item +1 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper (Uncommon)}",
-													"{@item +2 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper (Rare)}"
+													"{@item +1 Spiked Collar|XDMG}",
+													"{@item +2 Spiked Collar|XDMG}"
 												],
 												[
-													"{@item +2 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper (Rare)}",
-													"{@item +3 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper (Very Rare)}"
+													"{@item +2 Spiked Collar|XDMG}",
+													"{@item +3 Spiked Collar|XDMG}"
+												],
+												[
+													"{@item +1 Studded Collar|XDMG}",
+													"{@item +2 Studded Collar|XDMG}"
+												],
+												[
+													"{@item +2 Studded Collar|XDMG}",
+													"{@item +3 Studded Collar|XDMG}"
 												],
 												[
 													"{@item +1 Wand of the War Mage|XDMG}",
@@ -6937,6 +6988,30 @@
 												[
 													"{@item +2 Weapon|XDMG}",
 													"{@item +3 Weapon|XDMG}"
+												],
+												[
+													"{@item +1 Wild Staff|XDMG}",
+													"{@item +2 Wild Staff|XDMG}"
+												],
+												[
+													"{@item +2 Wild Staff|XDMG}",
+													"{@item +3 Wild Staff|XDMG}"
+												],
+												[
+													"{@item +1 Wraps of Unarmed Power|XDMG}",
+													"{@item +2 Wraps of Unarmed Power|XDMG}"
+												],
+												[
+													"{@item +2 Wraps of Unarmed Power|XDMG}",
+													"{@item +3 Wraps of Unarmed Power|XDMG}"
+												],
+												[
+													"Any Other +1 Variant Item",
+													"Its Related +2 Variant Item"
+												],
+												[
+													"Any Other +2 Variant Item",
+													"Its Related +3 Variant Item"
 												]
 											]
 										}
@@ -7654,6 +7729,1905 @@
 							"tag": "creature",
 							"source": "AU",
 							"style": "narrow"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "section",
+			"name": "Magical Tattoos",
+			"page": 151,
+			"id": "700",
+			"entries": [
+				{
+					"type": "insetReadaloud",
+					"name": "To My Dearest Family who are Interested in Helping Create this Chapter and Formalize Magical Tattoos",
+					"entries": [
+						"This section is NOT in the actual book source at all. This chapter is a creation by yours truly as it made more sense to add it here than in the {@book Dungeon Master's Guide|XDMG}. Plus I already made a lot of changes there, especially with the magic items table and did not have the strength to redo those all over again in order to include these tattoos. If you are interested in helping me strengthen this chapter and the new items, I would greatly appreciate the feedback as this is my first rough draft and it is a lot of work.",
+						"{@b PLEASE NOTE THAT EVERYTHING REGARDING MAGICAL TATTOOS ARE UP FOR DEBATE. THAT INCLUDES EVERYTHING WITHIN THIS CHAPTER AS WELL AS MAGICAL TATTOOS FOUND IN THE ITEMS TAB!}",
+						{
+							"type": "entries",
+							"name": "The TLDR of Important Information and Changes",
+							"entries": [
+								"Below is a list of important information, rule changes, items, etc., that I proposed throughout this chapter in order for you to understand the word vomit before you.",
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 2,
+									"items": [
+										{
+											"type": "item",
+											"name": "Attunement to Tattoos",
+											"entry": "If Attuning to a magical tattoo, it must happen during the tattooing process only. You cannot attune to a magical tattoo after the fact."
+										},
+										{
+											"type": "item",
+											"name": "New Tools and Artisan's Kit (Mundane)",
+											"entry": "Added a Tattooist's Kit as a new Artisan's Kit that will require proficiency with. Additionally, added supplementary needles (3 types) and ink palette variations."
+										},
+										{
+											"type": "item",
+											"name": "Related Magical Items",
+											"entry": "Fancy Sketchbook and Tattoo gun made by the fabulous Gnomish Artificers, because who else would make these."
+										},
+										{
+											"type": "item",
+											"name": "Enchanted Inks",
+											"entry": "Magical Tattoo Ink that makes the Magical Tattoos magical, but may require additional resources for improved enhancements outside of aethetics"
+										},
+										{
+											"type": "item",
+											"name": "Alternative Palettes and Enchanted Inks",
+											"entry": "A Placeholder item that is meant for specialized inks in order to \"tattoo\" someone who does not have skin. Primarily for Beastfolks, Reptillian-like Folks, Thri-Keens, Constructs, etc."
+										},
+										{
+											"type": "item",
+											"name": "Magical Tattoo Properties",
+											"entry": "Item properties that dictate primarily, the max number of tattoos within this property any one individual may have. Also referenced as Categories."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Resources for Reviewing Items",
+							"entries": [
+								"If you are interested in reviewing and comparing the items directly, a recommended outline is provided below.",
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										{
+											"type": "item",
+											"name": "General Items Review",
+											"entry": "Right Click this hyperlink and open it in a new tab. It'll take you to the Item's page with specified filters already in place. I removed the Reprinted restriction, in order to allow you to see the Tasha's Tattoos that are currently present and compare them with the reprinted ones I added to this source."
+										},
+										{
+											"type": "item",
+											"name": "Focused Items Review",
+											"entry": "If you want to just focus on the tools added, Click Here!. If you want to just focus on the tattoos themselves, Click Here! Both links will take you to the Item's page with the specified filters in place."
+										},
+										{
+											"type": "item",
+											"name": "Homebrew Inspiration",
+											"entry": "Want to see the Homebrew Sources I used for Inspiration and support? Click the following link: {@link 5eTools State File with Homebrew Tattoo Sources|https://drive.dakotaraine.xyz/file/#/2/file/5tDpPcNVuYKrUYyiJ7omsHlR/}, and download the json document. Please let me know if you are having any trouble this with part. Then go to {@link Our Main 5eTools|5etools.dakotaraine.xyz} page and click the {@b SETTINGS} tab. In its dropdown menu, click {@b Load State from File}, and upload the downloaded json file. It'll inport the Homebrew Sources I used plus set up the Items page with a Filter that focuses only on those sources. There are 6 books total, but not all of them had items, so feel free to check out the Books tab in order to review the source material itself."
+										},
+										{
+											"type": "item",
+											"name": "Table Set Up",
+											"entry": "I also copied two tables from the Homebrew source called \"Tattoos: a 5th Edition Sourcebook\" where the creator choose not to make individual enchanted tattoo items, but two rollable tables; one for Minor Magical Properties and another for Advantageous Enchantments. I really liked this idea for my own piece of mind, but the need to reprint Tasha's tattoos in order to remove Attunement is strong. I'm open to ideas on whether one, or the other, or even both, are worth pursuing as the main focal point of our new magical tattoos."
+										}
+									]
+								},
+								{
+									"type": "variantSub",
+									"name": "A Final Note on the Magical Tattoo Items",
+									"entries": [
+										"There will be duplicate effects and uses. This is because I found at least two approaches for a similar effect that I liked and for this First Draft, I choose to include all in order to gain your input. The two most common ones I can think of as an example are the {@item Armored Tattoos|AU} and the {@item Thick Skin Tattoos|AU}. Both grant a bonus while Unarmored but in different ways."
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Goals, Plans, and My Deepest Appreciation",
+							"entries": [
+								"This portion of the update will take the longest of all. I plan for this chapter, and its added items, to be constantly reviewed and updated through this sites many versions.",
+								"{@b My Goals} for this section is for us to finalize this chapter and its items by time I am nearly completed with all major revisions, where any updates to this site focuses on new sources and information published by WotC is added and incorporated, aka the maintenance portion of this site.",
+								"{@b My Plans} involves each significant version update involves a chunk of standard information found on this site, plus some revisions within this topic, followed by a Foundry focus on making sure those are up to date with our changes, but not including the tattoos within the Foundry documents until the end. This would allow changes regarding this chapter and items to be done at a steady pace and segmented, in order to allow any updates to be finalized before revising again."
+							]
+						},
+						{
+							"type": "abilityGeneric",
+							"text": "{@b Thank you all for your help and I cant wait for our characters to be inked the fuck up!}"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "About Magical Tattoos",
+					"page": 151,
+					"id": "701",
+					"entries": [
+						"Tattoo magic is an incredibly old form of magic, and is a form of art utilized by many different cultures across the multiverse. The designs and function of these tattoos varies wildly between peoples, races, species, countries, continents, and planes. While not all tattoos are magical, it is a widespread practice with various styles, both in art and application. Depending on the world you are playing in, this could include Marks, such as in Eberron, Scarification, permanent Henna, War Paint, etc.",
+						"With this update to magical tattoos, this chapter discusses tools, the new Artisan's Toolkit, costs, toolkit upgrades, and the tattoo effects themselves. The biggest change is the reduction of attunement. Magically tattoos will still require {@variantrule Attunement|XPHB}, but only for higher level enhancements and specific situations. Due to this, attuning to a magical tattoo works slightly different.",
+						{
+							"type": "statblock",
+							"tag": "variantrule",
+							"source": "AU",
+							"name": "Attunement: Tattoos"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Tools and Costs",
+					"page": 151,
+					"id": "703",
+					"entries": [
+						"With the addition of Magical tattoos, a new artisan's toolkit and related tools have been added. Additionally, its important to think about the costs and resources of getting a magical tattoo as we move forward with the idea that a magical tattoo should always take up an attunement slot, nor should it be treated like a spell scroll.",
+						{
+							"type": "entries",
+							"name": "Artisan Kit and its Upgrades",
+							"page": 151,
+							"id": "704",
+							"entries": [
+								"We have added a new Artisan Kit and other tools that can be used to upgrade the contents of this kit for those who want to provide tattoos. This new kit is the {@item Tattooist's Kit|AU} and proficiency can be gained with it through training, detailed below. Currently, there is no Background that provides this proficiency but those will be upgraded soon. All related items are detailed below.",
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 2,
+									"items": [
+										"{@item Tattooist's Kit|AU}",
+										"{@item Tattoo Kit Upgrades|AU}",
+										"{@item Tattoo Needles|AU}",
+										"{@item Tattoo Palettes|AU}",
+										"{@item Alternative Tattoo Palettes|AU}",
+										"{@item Enchanted Inks|AU}",
+										"{@item Elemental Inks|AU}",
+										"{@item Alternative Enchanted Inks|AU}",
+										"{@item Enchanted Sketchbook|AU}",
+										"{@item Gnomish Tattooing Machine|AU}"
+									]
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattooist's Kit",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Kit Upgrades",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Needles, Bone",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Needles, Steel",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Needles, Gold",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Palettes",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Palette, Grayscale",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Palette, Basic",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Palette, Rainbow",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Tattoo Palette, Advanced",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Alternative Tattoo Palettes",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Enchanted Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Dancing Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Glowing Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Invisible Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Metal-Lic Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Prismatic Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Stardust Ink",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Air",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Earth",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Fire",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Water",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Ash",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Ice",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Magma",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Elemental Ink, Ooze",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Alternative Enchanted Inks",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Enchanted Sketchbook",
+									"source": "AU",
+									"style": "narrow"
+								},
+								{
+									"type": "statblock",
+									"tag": "item",
+									"name": "Gnomish Tattooing Machine",
+									"source": "AU",
+									"style": "narrow"
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"name": "The Costs of a Magical Tattoo",
+							"page": 156,
+							"id": "705",
+							"entries": [
+								"Getting a tattoo, either mundane or magical, costs a lot of time and gold, however, due to the variation in techniques, ink, purpose, and world, it is difficult to set a specific cost and time value. This will fall under the DM's responsibility of determining the best cost and duration.",
+								"When it comes to magical tattoos, the cost and time increases based on how enhanced the tattoo is. See the table below for an approximation on the increased resources and the use of attunement.",
+								{
+									"type": "table",
+									"caption": "Average Magical Tattoo Cost and Time Compared to Mundane Tattoos",
+									"colLabels": [
+										"Type of Magical Tattoo",
+										"Cost Increase",
+										"Time Increase",
+										"Attunement Required?"
+									],
+									"colStyles": [
+										"col-4",
+										"col-3-4 text-center",
+										"col-3-4 text-center",
+										"col-1-2 text-center"
+									],
+									"rows": [
+										[
+											"Common to Uncommon Enhanced Tattoos",
+											"+{@dice 1d4x10} GP",
+											"+{@dice 1d4} Hours",
+											"No"
+										],
+										[
+											"Uncommon to Rare Enhanced Tattoos",
+											"+{@dice 1d6x20} GP",
+											"+{@dice 1d4+2} Hours",
+											"Usually No"
+										],
+										[
+											"Rare to Very Rare Enhanced Tattoos",
+											"+{@dice 1d8x50} GP",
+											"+{@dice 1d6+4} Hours",
+											"Varies"
+										],
+										[
+											"Very Rare to Legendary Enhanced Tattoos",
+											"+{@dice 1d10x100} GP",
+											"+{@dice 1d8+4} Hours",
+											"Yes"
+										]
+									]
+								},
+								{
+									"type": "entries",
+									"name": "Combining Enhancements",
+									"page": 156,
+									"id": "706",
+									"entries": [
+										"More often than not, people may want even more customization with there tattoos, including the combining of enhancements. This is possible, however, mixing enhancements will increase their level category, which will increase the cost and time it takes to get the tattoo done, and increases the chances that the tattoo will require attunement. See the table below for this break-down. Reminder that these guidelines are just that, guidelines. How the act of combining enhancements primarily depends on the specific enhancements themselves as each category may not necessarily have the exact same mechanical impact as one another, even if similar.",
+										{
+											"type": "table",
+											"caption": "Impacts of Combining Enhancements",
+											"colLabels": [
+												"Enhancement Combination",
+												"New Enhancement Category",
+												"Chance for Required Attunement"
+											],
+											"colStyles": [
+												"col-4",
+												"col-4 text-center",
+												"col-4 text-center"
+											],
+											"rows": [
+												[
+													"2-3 Common/Uncommon Enhancements",
+													"Uncommon/Rare Enhanced Tattoo",
+													"{@chance 30}"
+												],
+												[
+													"3-4 Common/Uncommon Enhancements",
+													"Rare/Very Rare Enhanced Tattoo",
+													"{@chance 65}"
+												],
+												[
+													"4-5 Common/Uncommon Enhancements",
+													"Very Rare/Legendary Enhanced Tattoo",
+													"{@chance 100}"
+												],
+												[
+													"2-3 Uncommon/Rare Enhancements",
+													"Rare/Very Rare Enhanced Tattoo",
+													"{@chance 55}"
+												],
+												[
+													"3-4 Uncommon/Rare Enhancements",
+													"Very Rare/Legendary Enhanced Tattoo",
+													"{@chance 100}"
+												],
+												[
+													"2 Rare/Very Rare Enhancements",
+													"Very Rare/Legendary Enhanced Tattoo",
+													"{@chance 100}"
+												],
+												[
+													"2 or more Different Enhancement Categories",
+													"DM Dependent",
+													"DM Dependent"
+												]
+											]
+										},
+										"Additionally, you cannot combine two Massive Enhancements with each other for one tattoo, and combining any one enhancement (major or lower) with a Massive Enhancement will always end up a Massively Enhanced Tattoo."
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"name": "How Many is Too Many?",
+							"page": 156,
+							"id": "707",
+							"entries": [
+								"When it comes to the amount of tattoos a character can have, the answer varies due to a number of factors. The maximum number of tattoos is dependent on the character's size and the size of the tattoos as one has only so much surface area to decorate. With the removal of attunement from magical tattoos, that number does become a concern for DM's. While each world, character, storyteller, and timeline varies drastically, the DM has the final say, however, here are our recommended guidelines on the matter, based off of the Properties for a Magical Tattoo.",
+								{
+									"type": "table",
+									"caption": "Tattoo Properties",
+									"colLabels": [
+										"Property",
+										"Max Allowed",
+										"About Property"
+									],
+									"colStyles": [
+										"col-2",
+										"col-4",
+										"col-6"
+									],
+									"rows": [
+										[
+											"{@itemProperty ET2|AU|Enchanted Tattoo}",
+											"Dependent on how much canvas, resources, funds, attunement, and other enchanted tattoos",
+											"General category for Magical Tattoos, used for those that do not fall under another category."
+										],
+										[
+											"{@itemProperty AT2|AU|Absorbing Tattoo}",
+											"Max 3, regardless of Attunement Status",
+											"Damage Resistance Tattoo with bonus 1/Dawn benefit if Attuned"
+										],
+										[
+											"{@itemProperty ACT2|AU|Armored Tattoo}",
+											"One Only",
+											"Granting increased Unarmored AC using armor-like formulas."
+										],
+										[
+											"{@itemProperty BT2|AU|Branded Tattoo}",
+											"One Only",
+											"Branded by Planar Energy and experience"
+										],
+										[
+											"{@itemProperty CT2|AU|Class Tattoo}",
+											"Max 2, with only 1 allowed to not be Attuned to IF it is your own class",
+											"General marking of station with general class-related enhancements"
+										],
+										[
+											"{@itemProperty EMT2|AU|Elemental Tattoo}",
+											"Varies, primarily dependent on 1 Primary Element bond plus its two related Para-Elements",
+											"Elemental-related enhancements, benefits, etc."
+										],
+										[
+											"{@itemProperty EsT2|AU|Enspelled Tattoo}",
+											"Max 3, regardless of attunement and spell level",
+											"Not Consumed Spell Scroll with 1/Day spell casting"
+										],
+										[
+											"{@item School of Magic Tattoos}",
+											"Follows the {@itemProperty EsT2|AU|Enspelled Tattoo}, however may limit it to 1 or 2.",
+											"Variation of the {@item Enspelled Tattoos|AU}, focusing on the school of magic and granting access to 2 spells instead of 1."
+										],
+										[
+											"{@item Thick Skin Tattoos}",
+											"Only One per the {@itemProperty ACT2|AU|Armored Tattoo} Property, however it will all count as one when stacked together",
+											"AC Bonus to Flat AC that can be applied to Natural Armor or Unarmored Defense but NOT to any worn armor. Can wear Armor but only the one that provides the Highest AC will be used."
+										],
+										[
+											"{@itemProperty VT2|AU|Variant Spell Tattoo}",
+											"Max is based off of the other property/type applied to the same tattoo",
+											"Secondary Property that will overlap with other types, excluding {@itemProperty EsT2|AU|Enspelled Tattoo} due to similarities. Property is meant to designate the differences between the two."
+										]
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Common Magical Tattoos",
+					"page": 156,
+					"id": "709",
+					"entries": [
+						"Common Magical Tattoos are tattoos that use {@item Enchanted Inks|AU} that may or may not have additional enhancements added. These tattoos typically do not require any attunement, however, a very small handful of them provide Attunement as an option. These tattoos are easy to obtain, as long as the Enchanted Inks are present. The added Common Magical Tattoos are listed below.",
+						{
+							"type": "entries",
+							"name": "List of Common Magical Tattoos",
+							"entries": [
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 3,
+									"items": [
+										"{@item Dancing Tattoo|AU|Dancing} {@i (ink only)}",
+										"{@item Darkvision Tattoo|AU|Darkvision}",
+										"{@item Elemental Aura Tattoo|AU|Elemental Aura} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Elemental Tattoo|AU|Elemental} {@i (ink only)}",
+										"{@item Enspelled Tattoo (Cantrip)|AU|Enspelled (Cantrip)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Enspelled Tattoo (1st Level)|AU|Enspelled (1st Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Glowing Tattoo|AU|Glowing} {@i (ink only)}",
+										"{@item Masquerade Tattoo|AU|Masquerade}",
+										"{@item Metal-Lic Tattoo|AU|Metal-Lic} {@i (ink only)}",
+										"{@item Prismatic Tattoo|AU|Prismatic} {@i (ink only)}",
+										"{@item Quill Tattoo|AU|Quill}",
+										"{@item School of Magic Tattoo (1st Level)|AU|School of Magic (1st Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Stardust Tattoo|AU|Stardust} {@i (ink only)}"
+									]
+								}
+							]
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Dancing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Darkvision Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Elemental Aura Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Elemental Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Enspelled Tattoo (Cantrip)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Enspelled Tattoo (1st Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Glowing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Masquerade Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Metal-Lic Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Prismatic Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Quill Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "School of Magic Tattoo (1st Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Stardust Tattoo",
+							"source": "AU",
+							"style": "inset"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Uncommon Magical Tattoos",
+					"page": 157,
+					"id": "70a",
+					"entries": [
+						"Uncommon Magical Tattoos are tattoos that use {@item Enchanted Inks|AU} and additional resources for specific enhancements. These tattoos typically do not require any attunement, however, some have Attunement as an option, requirement, or based on certain guidelines. These tattoos are somewhat easy to obtain, as long as the Enchanted Inks are present plus additional resources for their enhancements. The added Uncommon Magical Tattoos are listed below.",
+						{
+							"type": "entries",
+							"name": "List of Uncommon Magical Tattoos",
+							"entries": [
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 3,
+									"items": [
+										"{@item Adaman-Tot Tattoo|AU|Adaman-Tot}",
+										"{@item Alter Self Tattoo|AU|Alter Self}",
+										"{@item Bludgeoned Absorbing Tattoo|AU|Bludgeoned Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Bond of Connection|AU|Bond of Connection}",
+										"{@item Charming Tattoo|AU|Charming}",
+										"{@item Chilly Ironed Tattoo|AU|Chilly Ironed}",
+										"All {@item Class Tattoos|AU}",
+										"{@item Control Heat Tattoo|AU|Control Heat} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Enspelled Tattoo (2nd Level)|AU|Enspelled (2nd Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Enspelled Tattoo (3rd Level)|AU|Enspelled (3rd Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Familiar Tattoo|AU|Familiar}",
+										"{@item Flashlight Tattoo|AU|Flashlight}",
+										"{@item Goodnight Tattoo|AU|Goodnight}",
+										"{@item Hands-Off Tattoo|AU|Hands-Off}",
+										"{@item Hidden Quill Tattoo|AU|Hidden Quill}",
+										"{@item Intuitive Tattoo|AU|Intuitive}",
+										"{@item Invisible Tattoo|AU|Invisible} {@i (ink only)}",
+										"{@item Lightly Armored Tattoo|AU|Lightly Armored} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item Magical Strike Tattoo|AU|Magical Strike}",
+										"{@item Mithra-Light Tattoo|AU|Mithra-Light}",
+										"{@item Mold Land Tattoo|AU|Mold Land} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Night Sky Reflection Tattoo|AU|Night Sky Reflection}",
+										"{@item Para-Elementalism Tattoo|AU|Para-Elementalism} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Pierced Absorbing Tattoo|AU|Pierced Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Quick Healing Tattoo|AU|Quick Healing}",
+										"{@item Quick Silvered Tattoo|AU|Quick Silvered}",
+										"{@item Quick Zap Tattoo|AU|Quick Zap}",
+										"{@item Rainbow Quill Tattoo|AU|Rainbow Quill}",
+										"{@item S-O-S Tattoo|AU|S-O-S}",
+										"{@item School of Magic Tattoo (2nd Level)|AU|School of Magic (2nd Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Sculpt Water Tattoo|AU|Sculpt Water} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Second Guessing Tattoo|AU|Second Guessing}",
+										"{@item Slashed Absorbing Tattoo|AU|Slashed Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Strobe Tattoo|AU|Strobe}",
+										"{@item +1 Thick Skin Tattoo|AU|Thick Skin Tattoo, +1} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item +2 Thick Skin Tattoo|AU|Thick Skin Tattoo, +2} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item Whistling Message Tattoo|AU|Whistling Message}",
+										"{@item Windry Tattoo|AU|Windy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Wings of Ink Tattoo|AU|Wings of Ink}"
+									]
+								}
+							]
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Adaman-Tot Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Alter Self Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Artificer Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Barbarian Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Bard Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Bludgeoned Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Bond of Connection Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Charming Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Chilly Ironed Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Cleric Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Control Heat Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Druid Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Enspelled Tattoo (2nd Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Enspelled Tattoo (3rd Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Familiar Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Fighter Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Flashlight Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Goodnight Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Hands-Off Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Hidden Quill Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Intuitive Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Invisible Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Lightly Armored Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Magical Strike Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Mithra-Light Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Mold Land Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Monk Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Night Sky Reflection Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Paladin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Para-Elementalism Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Pierced Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Quick Healing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Quick Silvered Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Quick Zap Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Rainbow Quill Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Ranger Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Rogue Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "S-O-S Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "School of Magic Tattoo (2nd Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Sculpt Water Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Second Guessing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Slashed Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Sorcerer Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Strobe Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+1 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+2 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Warlock Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Whistling Message Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Windy Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Wings of Ink Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Wizard Tattoo",
+							"source": "AU",
+							"style": "inset"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Rare Magical Tattoos",
+					"page": 159,
+					"id": "70b",
+					"entries": [
+						"Rare Magical Tattoos are tattoos that use {@item Enchanted Inks|AU} and additional resources for specific enhancements. These tattoos vary on Attunement status. These tattoos are somewhat harder to obtain, due to the additional resources necessary for their enhancements. The added Rare Magical Tattoos are listed below.",
+						{
+							"type": "entries",
+							"name": "List of Rare Magical Tattoos",
+							"entries": [
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 3,
+									"items": [
+										"{@item Acid Absorbing Tattoo|AU|Acid Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Adamantined Tattoo|AU|Adamantined}",
+										"{@item Airy Tattoo|AU|Airy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Ashy Tattoo|AU|Ashy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Audible Tattoo|AU|Audible}",
+										"{@item Big Flashlight Tattoo|AU|Big Flashlight}",
+										"{@item Bond of Commitment Tattoo|AU|Bond of Commitment}",
+										"All {@item Branded Tattoos|AU}",
+										"{@item Coiled Tattoo|AU|Coiled}",
+										"{@item Cold Absorbing Tattoo|AU|Cold Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Cold Ironed Tattoo|AU|Cold Ironed}",
+										"{@item Earthy Tattoo|AU|Earthy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Enspelled Tattoo (4th Level)|AU|Enspelled (4th Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Enspelled Tattoo (5th Level)|AU|Enspelled (5th Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Fiery Tattoo|AU|Fiery} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Fire Absorbing Tattoo|AU|Fire Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Icey Tattoo|AU|Icey} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Librarian's Tattoo|AU|Librarian's}",
+										"{@item Lightning Absorbing Tattoo|AU|Lightning Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Lucky Tattoo|AU|Lucky}",
+										"{@item Mithralled Tattoo|AU|Mithralled}",
+										"{@item Moderately Armored Tattoo|AU|Moderately Armored} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item Molten Tattoo|AU|Molten} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Necrotic Absorbing Tattoo|AU|Necrotic Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Oozy Tattoo|AU|Oozy} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Poison Absorbing Tattoo|AU|Poison Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Psychic Absorbing Tattoo|AU|Psychic Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Radiant Absorbing Tattoo|AU|Radiant Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item School of Magic Tattoo (3rd Level)|AU|School of Magic (3rd Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item School of Magic Tattoo (4th Level)|AU|School of Magic (4th Level)} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Silvered Tattoo|AU|Silvered}",
+										"{@item +3 Thick Skin Tattoo|AU|Thick Skin Tattoo, +3} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item +4 Thick Skin Tattoo|AU|Thick Skin Tattoo, +4} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item Thunder Absorbing Tattoo|AU|Thunder Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Truesighted Tattoo|AU|Truesighted}",
+										"{@item Watery Tattoo|AU|Watery} {@i ({@itemProperty EMT2|AU|Elemental Type})}"
+									]
+								}
+							]
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Acid Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Adamantined Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Airy Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Ashy Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Audible Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Big Flashlight Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Bond of Commitment Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Chaotic Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Coiled Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Cold Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Cold Ironed Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Earthy Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Enspelled Tattoo (4th Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Enspelled Tattoo (5th Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Environment Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Faerie Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Fiery Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Fire Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Heavenly Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Hellish Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Icey Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Librarian's Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Lightning Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Lucky Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Mithralled Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Moderately Armored Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Molten Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Necrotic Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Oozy Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Orderly Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Poison Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Psychic Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Radiant Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "School of Magic Tattoo (3rd Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "School of Magic Tattoo (4th Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Shadow Branded Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Silvered Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+3 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+4 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Thunder Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Truesighted Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Watery Tattoo",
+							"source": "AU",
+							"style": "inset"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Very Rare Magical Tattoos",
+					"page": 160,
+					"id": "70c",
+					"entries": [
+						"Very Rare Magical Tattoos are tattoos that use {@item Enchanted Inks|AU} and additional resources for specific enhancements. These tattoos almost always require Attunement. These tattoos are quite difficult to obtain, due to the additional resources necessary for their enhancements. The added Very Rare Magical Tattoos are listed below.",
+						{
+							"type": "entries",
+							"name": "List of Rare Magical Tattoos",
+							"entries": [
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 3,
+									"items": [
+										"{@item Avalanche Tattoo|AU|Avalanche} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Force Absorbing Tattoo|AU|Force Absorbing} {@i ({@itemProperty AT2|AU|Absorbing Type})}",
+										"{@item Galewinds Tattoo|AU|Galewinds} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Ghost Step Tattoo|AU|Ghost Step}",
+										"{@item Grime Tattoo|AU|Grime} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Heavily Armored Tattoo|AU|Heavily Armored} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item Inferno Tattoo|AU|Inferno} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Lifewell Tattoo|AU|Lifewell}",
+										"{@item School of Magic Tattoo (5th Level)|AU} {@i ({@itemProperty EsT2|AU|Enspelled Type})}",
+										"{@item Smog Tattoo|AU|Smog} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Techtonic Tattoo|AU|Techtonic} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item +5 Thick Skin Tattoo|AU|Thick Skin Tattoo, +5} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item +6 Thick Skin Tattoo|AU|Thick Skin Tattoo, +6} {@i ({@itemProperty ACT2|AU|Armored Type})}",
+										"{@item Volcanic Tattoo|AU|Volcanic} {@i ({@itemProperty EMT2|AU|Elemental Type})}",
+										"{@item Whirlpool Tattoo|AU|Whirlpool} {@i ({@itemProperty EMT2|AU|Elemental Type})}"
+									]
+								}
+							]
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Avalanche Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Force Absorbing Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Galewinds Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Ghost Step Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Grime Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Heavily Armored Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Inferno Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Lifewell Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "School of Magic Tattoo (5th Level)",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Smog Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Techtonic Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+5 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+6 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Volcanic Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Whirlpool Tattoo",
+							"source": "AU",
+							"style": "inset"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Legendary Magical Tattoos",
+					"page": 160,
+					"id": "70d",
+					"entries": [
+						"Legendary Magical Tattoos are tattoos that use {@item Enchanted Inks|AU} and additional resources for specific enhancements. These tattoos always require attunement, however, if an Adventurer earns these tattoos, the tattoo may Attune to the adventurer instead. These tattoos are extremely hard to obtain, as they are often tied to a full body part design only accessible in one or two locations. The added Legendary Magical Tattoos are listed below.",
+						{
+							"type": "entries",
+							"name": "List of Rare Magical Tattoos",
+							"entries": [
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										"{@item Blood Fury Tattoo|AU|Blood Fury}",
+										"{@item +7 Thick Skin Tattoo|AU|Thick Skin Tattoo, +7} {@i ({@itemProperty ACT2|AU|Armored Type})}"
+									]
+								}
+							]
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "Blood Fury Tattoo",
+							"source": "AU",
+							"style": "inset"
+						},
+						{
+							"type": "statblock",
+							"tag": "item",
+							"name": "+7 Thick Skin Tattoo",
+							"source": "AU",
+							"style": "inset"
+						}
+					]
+				},
+				{
+					"type": "section",
+					"name": "Custom Creations for Magical Tattoos",
+					"page": 161,
+					"id": "710",
+					"entries": [
+						"There are many magical tattoos that can be created and one glimpse into the Homebrewing Community and you'll see all the creative ideas people have regarding the effects of magical tattoos. While many tattoos have already been provided in this book, this section is provided as a place for new ideas to take shape.",
+						{
+							"type": "entries",
+							"name": "Placeholder Tattoos",
+							"page": 161,
+							"id": "711",
+							"entries": [
+								"A {@itemProperty PHT2|AU|Placeholder Tattoo} is a magical tattoo property and group of items that is strictly narrative base. They can created by Enchanted Inks and applied by a professional Tattooist, or, a player can gain them as a magical mark that appears when their powers level up. Since they do not require the involvement of a Tattooist, they can appear as quickly as possible. They also do not grant powers the player does not already have access to. Listed below are some frequently accessible {@item Placeholder Tattoos|AU}, and this list can be expanded on upon your decision to do so.",
+								{
+									"type": "list",
+									"style": "list-hang-notitle",
+									"columns": 2,
+									"items": [
+										"{@item Channeling Divinity Tattoo|AU}",
+										"{@item Dragonmark Tattoo|AU}",
+										"{@item Engineering Tattoo|AU}",
+										"{@item Feats Tattoo|AU}",
+										"{@item Invocation Tattoo|AU}",
+										"{@item Metamagic Tattoo|AU}",
+										"{@item Wild Shape Tattoo|AU}"
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Stolen Tables",
+							"page": 161,
+							"id": "712",
+							"entries": [
+								"Below are two subsections with a table each that I copied from the \"Tattoos: a 5th Edition Sourcebook\" homebrew that utilized rolling tables instead of individual tattoo item entries. I do really like this but didn't find it until after I already had 146 new items added, all from this self-created chapter. I plan on finding a way to keep these tables and maintain some tattoo items themselves, however I will not be doing that while I'm still in the process of finishing this first draft. I'd like to do that soon though.",
+								{
+									"type": "entries",
+									"name": "Minor Magical Properties",
+									"page": 161,
+									"id": "713",
+									"entries": [
+										"{@i Author messyLyssa's statement.} Minor Magical Properties are properties a magical tattoo can have that do not provide any mechanic benefit to the player, although they can provide excellent storytelling opportunities. If a player wants a random property, have them roll {@dice 1d20} to determine what property they end up with. If a shop does a wide variety of properties, you can roll any number of D20s you'd like to determine which properties a shop has access to as a whole.",
+										{
+											"type": "table",
+											"caption": "Magic Tattoo's Minor Properties",
+											"colLabels": [
+												"1d20",
+												"Enchantment"
+											],
+											"colStyles": [
+												"col-2 text-center",
+												"col-10 text-left"
+											],
+											"rows": [
+												[
+													"01",
+													"The tattoo glows faintly in the dark"
+												],
+												[
+													"02",
+													"The tattoo is animated, and moves in a semblance of life"
+												],
+												[
+													"03",
+													"The tattoo roams around the body at will"
+												],
+												[
+													"04",
+													"The tattoo changes depending on its owners mood"
+												],
+												[
+													"05",
+													"The tattoo is only visible under moonlight"
+												],
+												[
+													"06",
+													"The tattoo burns like a brand when touched by someone other than its owner"
+												],
+												[
+													"07",
+													"The tattoo only appears when a particular password is spoken"
+												],
+												[
+													"08",
+													"The tattoo refers to some future event, unknown to the tattoos owner"
+												],
+												[
+													"09",
+													"The tattoo becomes more detailed to an observer as they get to know its owner"
+												],
+												[
+													"10",
+													"The tattoo makes an appropriate ambient sound at the owners will"
+												],
+												[
+													"11",
+													"The tattoo changes according to the time of day"
+												],
+												[
+													"12",
+													"The tattoo glitters and shifts as if it were made of gemstones"
+												],
+												[
+													"13",
+													"The tattoo is the clour of dull iron, and rusts if it gets wet"
+												],
+												[
+													"14",
+													"The tattoo repels dirt"
+												],
+												[
+													"15",
+													"The tattoo is shy, and will try to hide from view"
+												],
+												[
+													"16",
+													"The tattoo is bold, and will try to always be on show"
+												],
+												[
+													"17",
+													"The tattoo changes according to the weather"
+												],
+												[
+													"18",
+													"The tattoo orientates itself to point north"
+												],
+												[
+													"19",
+													"The tattoo looks slightly different to everyone who views it"
+												],
+												[
+													"20",
+													"The tattoo grows more complicated to reflect the owner's accomplishments"
+												]
+											]
+										}
+									]
+								},
+								{
+									"type": "entries",
+									"name": "Advantageous Enchantments",
+									"page": 162,
+									"id": "714",
+									"entries": [
+										"Roll a d20 to determine the tattoos enchantment. These enchantments are significant enough to lend visible properties to the tattoos, which can be recognised by those familiar with these sort of enchantmnets. The specific nature of the enchantment can be determined with a DC15 Investigation check, or a DC10 Arcana check. As these enchantments draw their magical power from their owner, a normal creature is limited to two tattoos with significant enchantments. Otherwise, the creature risks adverse side effects such as exhaustion, unintended magical consequences or the magical tattoos beginning to squabble amongst themselves.",
+										{
+											"type": "table",
+											"caption": "Advantageous Enchantments",
+											"colLabels": [
+												"1d20",
+												"Design",
+												"Effect"
+											],
+											"colStyles": [
+												"col-1 text-center",
+												"col-3 text-center",
+												"col-8 text-left"
+											],
+											"rows": [
+												[
+													"01",
+													"Glowing",
+													"Twice a day, a touch can activate this tattoo. It illuminates as if the cantrip {@spell Light|XPHB} has been cast on it"
+												],
+												[
+													"02",
+													"Electrified",
+													"Once per day, if another creature touches this tattoo the owner can cast the cantrip {@spell Shocking Grasp|XPHB} against that creature. The owner makes a ranged spell attack against the creature, on a hit the creature takes {@dice 1d8} lightning damage"
+												],
+												[
+													"03",
+													"Fortified",
+													"The tattoo grants advantage on CON saving throws"
+												],
+												[
+													"04",
+													"Mighty",
+													"The tattoo grants advantage on STR saving throws"
+												],
+												[
+													"05",
+													"Delicate",
+													"The tattoo grants advantage on DEX saving throws"
+												],
+												[
+													"06",
+													"Intricate",
+													"The tattoo grants advantage on INT saving throws"
+												],
+												[
+													"07",
+													"Ancient",
+													"The tattoo grants advantage on WIS saving throws"
+												],
+												[
+													"08",
+													"Distinctive",
+													"The tattoo grants advantage on CHA saving throws"
+												],
+												[
+													"09",
+													"Threatening",
+													"The tattoo grants +2 to {@skill Intimidation|XPHB} checks against creatures that can see it"
+												],
+												[
+													"10",
+													"Charming",
+													"The tattoo grants +2 to {@skill Persuasion|XPHB} checks against creatures that can see it"
+												],
+												[
+													"11",
+													"Shadowy",
+													"If this tattoo is placed on a hand or an arm, it gives plus +2 to {@skill Sleight of Hand|XPHB} checks made with that hand"
+												],
+												[
+													"12",
+													"Vibrant",
+													"Once per day, this tattoo can be touched by the owner or another creature to heal the owner for 2d4 hit points. Once this affect has been used, the tattoo fades to be almost invisible until the owner completes a long rest"
+												],
+												[
+													"13",
+													"Obscured",
+													"The tattoo grants a +2 bonus to {@skill Stealth|XPHB} checks when it is covered by clothing or armour or similarly hidden from view"
+												],
+												[
+													"14",
+													"Wary",
+													"The tattoo adds +2 to its owner's passive perception when it is exposed"
+												],
+												[
+													"15",
+													"Weird",
+													"Once per day, you can force a creature that can see this tattoo to make a DC 15 WIS saving throw. On a failed save the creature is {@condition Frightened|XPHB} of you for one hour, or until they can no longer see the tattoo"
+												],
+												[
+													"16",
+													"Illuminating",
+													"This tattoo grants its owner {@sense Darkvision|XPHB} for 60ft"
+												],
+												[
+													"17",
+													"Sacred",
+													"The tattoo grants +1 to {@skill Religion|XPHB} checks. Once per day, you may touch this tattoo to another creature to cast the cantrip {@spell Spare the Dying|XPHB}."
+												],
+												[
+													"18",
+													"Wakeful",
+													"The owner of this tattoo cannot be magically put to sleep"
+												],
+												[
+													"19",
+													"Pure",
+													"This tattoo grants the owner advantage on saving throws against being poisoned, and resistance to poison damage"
+												],
+												[
+													"20",
+													"Lucky",
+													"This tattoo grants a +2 bonus to any skill that is being used in a game of chance. Once per day, you may reroll a 1 that you roll on a d20 for an attack roll, ability check or saving throw"
+												]
+											]
+										}
+									]
+								}
+							]
 						}
 					]
 				}

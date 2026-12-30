@@ -6623,7 +6623,7 @@
 									"page": 72,
 									"id": "177",
 									"entries": [
-										"You can make a limited number of shots with a Reload weapon. You must then reload the weapon as an action or a Bonus Action."
+										"You can make a limited number of shots with a Reload weapon. You must then reload the weapon as an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB}."
 									]
 								},
 								{
@@ -24711,6 +24711,58 @@
 						},
 						{
 							"type": "entries",
+							"name": "Magic Items and Attunement",
+							"page": 216,
+							"id": "470",
+							"entries": [
+								"Currently, players can attune to 3 times, with some being able to attune to 4. At this time, approximately more than half, closer to 60% of all magic items requires, or suggests, {@variantrule Attunement|XPHB}, If you want to explore the possibility of expanding this without giving too much to players, here's a variant rule on Attunement.",
+								{
+									"type": "entries",
+									"name": "Attuning to Players",
+									"page": 216,
+									"id": "471",
+									"entries": [
+										"In order to address the balance between the number of items players can attune to in comparison to the amount of magical items that requires attunement, an item can Attune to the Player instead.",
+										{
+											"type": "list",
+											"style": "list-hang-notitle",
+											"items": [
+												{
+													"type": "item",
+													"name": "How Many Items can Attune to the Player?",
+													"entry": "It is recommended that only 1 item can attune to a player, without it using a player's attunement slot, with a maximum of 3, at your discretion."
+												},
+												{
+													"type": "item",
+													"name": "How many characters can an Item attune to?",
+													"entry": "Only 1. If you let an item attune to multiple characters, it should be based on shared environment, situations, etc. For example, the entire party or the immediate members of a family, etc. If this option is utilized, it should be noted that this would count for each individual character's One Item attuned to them."
+												},
+												{
+													"type": "item",
+													"name": "Which Items can Attune to Characters?",
+													"entries": [
+														"Items that can attune to characters should meet at least one of the following criterias. It can also be expanded on if you so choose.",
+														{
+															"type": "list",
+															"items": [
+																"The item is an {@filter Artifact|items|type=|rarity=artifact}.",
+																"The item has {@filter Sentience|items|type=|miscellaneous=sentient;!reprinted}.",
+																"It is an {@filter Evolving Item|items|type=|property=evolving item} that has reached its final form.",
+																"It is a {@filter Very Rare|items|type=|rarity=!none;!common;!uncommon;!rare;!artifact;!varies;!unknown;!unknown (magic);!other} or rarer magical item of significance that would benefit all party members, regardless of remaining attunement slots.",
+																"It is a magical item that you (via NPC) want to gift to a player for reasons of your choosing."
+															]
+														},
+														"Additionally, if an item is gifted or granted to a player from a Divine Being or an extremely powerful one, such as one you would make a pact to, that item's attunement to it should not be necessary."
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "entries",
 							"name": "Magic Item Categories",
 							"page": 216,
 							"id": "417",
@@ -24929,7 +24981,16 @@
 											"page": 217,
 											"id": "423",
 											"entries": [
-												"If a magic weapon has the {@itemProperty AF|XDMG|Ammunition} property, ammunition fired from it is considered magical for the purpose of any rule that cares whether a weapon is magical or not."
+												"If a magic weapon has the {@itemProperty AF|XDMG|Ammunition} property, ammunition fired from it is considered magical for the purpose of any rule that cares whether a weapon is magical or not. Additionally, firing a magical piece of ammunition from a magical weapon, may or may not gain the benefits of both, per your perview."
+											]
+										},
+										{
+											"type": "entries",
+											"name": "Ammo Provided",
+											"page": 217,
+											"id": "460",
+											"entries": [
+												"If a magic weapon has the {@itemProperty AP|XDMG|Ammo Provided} property, it means that the weapon will produce its own ammunition, without needing any piece loaded in. It will usually maintain its range from its base item, or will list its range within the item's description."
 											]
 										}
 									]
@@ -26306,6 +26367,7 @@
 							"type": "list",
 							"columns": 3,
 							"items": [
+								"{@item Adamantine Ammunition|XDMG}",
 								"{@item Adamantine Armor|XDMG}",
 								"{@item Adamantine Weapon|XDMG}",
 								"{@item Alchemy Jug|XDMG}",
@@ -26325,6 +26387,8 @@
 								"{@item Armor of Invulnerability|XDMG}",
 								"{@item Armor of Resistance|XDMG}",
 								"{@item Armor of Vulnerability|XDMG}",
+								"{@item Arrow of Faerie Fire|XDMG}",
+								"{@item Arrow of Returning|XDMG}",
 								"{@item Arrow-Catching Shield|XDMG}",
 								"{@item Axe of the Dwarvish Lords|XDMG}",
 								"{@item Baba Yaga's Dancing Broom|XDMG}",
@@ -26347,11 +26411,13 @@
 								"{@item Boots of Speed|XDMG}",
 								"{@item Boots of Striding and Springing|XDMG}",
 								"{@item Boots of the Winterlands|XDMG}",
+								"{@item Bow of Accuracy|XDMG}",
 								"{@item Bowl of Commanding Water Elementals|XDMG}",
 								"{@item Bracers of Archery|XDMG}",
 								"{@item Bracers of Defense|XDMG}",
 								"{@item Brazier of Commanding Fire Elementals|XDMG}",
 								"{@item Brooch of Shielding|XDMG}",
+								"{@item Broom of Cleaning|XDMG}",
 								"{@item Broom of Flying|XDMG}",
 								"{@item Candle of Invocation|XDMG}",
 								"{@item Candle of the Deep|XDMG}",
@@ -26375,6 +26441,11 @@
 								"{@item Cloak of the Manta Ray|XDMG}",
 								"{@item Clockwork Amulet|XDMG}",
 								"{@item Clothes of Mending|XDMG}",
+								"{@item Cold Iron Ammunition|XDMG}",
+								"{@item Cold Iron Shavings|XDMG}",
+								"{@item Cold Iron Spike|XDMG}",
+								"{@item Cold Iron Spikes|XDMG}",
+								"{@item Cold Iron Weapon|XDMG}",
 								"{@item Crystal Ball|XDMG}",
 								"{@item Cube of Force|XDMG}",
 								"{@item Cube of Summoning|XDMG}",
@@ -26392,6 +26463,7 @@
 								"{@item Dimensional Shackles|XDMG}",
 								"{@item Dragon Scale Mail|XDMG}",
 								"{@item Dragon Slayer|XDMG}",
+								"{@item Dragonkin Weapon|XDMG}",
 								"{@item Dread Helm|XDMG}",
 								"{@item Driftglobe|XDMG}",
 								"{@item Dust of Disappearance|XDMG}",
@@ -26400,7 +26472,7 @@
 								"{@item Dwarven Plate|XDMG}",
 								"{@item Dwarven Thrower|XDMG}",
 								"{@item Ear Horn of Hearing|XDMG}",
-								"{@item Efreeti Bottle|XDMG}",
+								"{@item Earring of Message|XDMG}",
 								"{@item Efreeti Chain|XDMG}",
 								"{@item Elemental Gem|XDMG}",
 								"{@item Elixir of Health|XDMG}",
@@ -26413,17 +26485,22 @@
 								"{@item Ersatz Eye|XDMG}",
 								"{@item Eversmoking Bottle|XDMG}",
 								"{@item Executioner's Axe|XDMG}",
+								"{@item Explorer's Machete|XDMG}",
 								"{@item Eye and Hand of Vecna|XDMG}",
 								"{@item Eyes of Charming|XDMG}",
 								"{@item Eyes of Minute Seeing|XDMG}",
 								"{@item Eyes of the Eagle|XDMG}",
+								"{@item Fairy Dust|XDMG}",
 								"{@item Figurine of Wondrous Power|XDMG}",
 								"{@item Flame Tongue|XDMG}",
 								"{@item Folding Boat|XDMG}",
 								"{@item Frost Brand|XDMG}",
+								"{@item Funeral Marchers|XDMG}",
 								"{@item Gauntlets of Ogre Power|XDMG}",
 								"{@item Gem of Brightness|XDMG}",
 								"{@item Gem of Seeing|XDMG}",
+								"{@item Genie Bottle|XDMG}",
+								"{@item Genie Chain|XDMG}",
 								"{@item Giant Slayer|XDMG}",
 								"{@item Glamoured Studded Leather|XDMG}",
 								"{@item Gloves of Missile Snaring|XDMG}",
@@ -26449,6 +26526,7 @@
 								"{@item Horn of Valhalla|XDMG}",
 								"{@item Horseshoes of a Zephyr|XDMG}",
 								"{@item Horseshoes of Speed|XDMG}",
+								"{@item Hunter's Bracers|XDMG}",
 								"{@item Immovable Rod|XDMG}",
 								"{@item Instrument of Illusions|XDMG}",
 								"{@item Instrument of Scribing|XDMG}",
@@ -26474,6 +26552,7 @@
 								"{@item Medallion of Thoughts|XDMG}",
 								"{@item Mirror of Life Trapping|XDMG}",
 								"{@item Mithral Armor|XDMG}",
+								"{@item Moon Sickle|XDMG}",
 								"{@item Moonblade|XDMG}",
 								"{@item Moon-Touched Sword|XDMG}",
 								"{@item Mystery Key|XDMG}",
@@ -26530,19 +26609,24 @@
 								"{@item Prosthetic Limb|XDMG}",
 								"{@item Quaal's Feather Token|XDMG}",
 								"{@item Quarterstaff of the Acrobat|XDMG}",
+								"{@item Quill of Studiousness|XDMG}",
+								"{@item Quill of the Dead|XDMG}",
+								"{@item Quiver of Arrow Storing|XDMG}",
 								"{@item Quiver of Ehlonna|XDMG}",
+								"{@item Raven's Slumber|XDMG}",
 								"{@item Ring of Animal Influence|XDMG}",
-								"{@item Ring of Djinni Summoning|XDMG}",
 								"{@item Ring of Elemental Command|XDMG}",
 								"{@item Ring of Evasion|XDMG}",
 								"{@item Ring of Feather Falling|XDMG}",
 								"{@item Ring of Free Action|XDMG}",
+								"{@item Ring of Genie Summoning|XDMG}",
 								"{@item Ring of Invisibility|XDMG}",
 								"{@item Ring of Jumping|XDMG}",
 								"{@item Ring of Mind Shielding|XDMG}",
 								"{@item Ring of Protection|XDMG}",
 								"{@item Ring of Regeneration|XDMG}",
 								"{@item Ring of Resistance|XDMG}",
+								"{@item Ring of Shadows|XDMG}",
 								"{@item Ring of Shooting Stars|XDMG}",
 								"{@item Ring of Spell Storing|XDMG}",
 								"{@item Ring of Spell Turning|XDMG}",
@@ -26550,6 +26634,7 @@
 								"{@item Ring of Telekinesis|XDMG}",
 								"{@item Ring of the Ram|XDMG}",
 								"{@item Ring of Three Wishes|XDMG}",
+								"{@item Ring of Volley|XDMG}",
 								"{@item Ring of Warmth|XDMG}",
 								"{@item Ring of Water Walking|XDMG}",
 								"{@item Ring of X-Ray Vision|XDMG}",
@@ -26577,19 +26662,25 @@
 								"{@item Scroll of Titan Summoning|XDMG}",
 								"{@item Sending Stones|XDMG}",
 								"{@item Sentinel Shield|XDMG}",
+								"{@item Shadow Ink|XDMG}",
 								"{@item +1 Shield|XDMG}",
 								"{@item +2 Shield|XDMG}",
 								"{@item +3 Shield|XDMG}",
 								"{@item Shield of Expression|XDMG}",
 								"{@item Shield of Missile Attraction|XDMG}",
 								"{@item Shield of the Cavalier|XDMG}",
+								"{@item Shields of Corvids|XDMG}",
+								"{@item Silvered Ammunition|XDMG}",
 								"{@item Silvered Weapon|XDMG}",
+								"{@item Sketchy Quill|XDMG}",
 								"{@item Slippers of Spider Climbing|XDMG}",
 								"{@item Smoldering Armor|XDMG}",
 								"{@item Sovereign Glue|XDMG}",
+								"{@item Speedy Quill|XDMG}",
 								"{@item Spellguard Shield|XDMG}",
 								"{@item Spell Scroll|XDMG}",
 								"{@item Sphere of Annihilation|XDMG}",
+								"{@item Spiked Collar|XDMG}",
 								"{@item Spirit Board|XDMG}",
 								"{@item Staff of Adornment|XDMG}",
 								"{@item Staff of Birdcalls|XDMG}",
@@ -26609,6 +26700,7 @@
 								"{@item Staff of Withering|XDMG}",
 								"{@item Stone of Controlling Earth Elementals|XDMG}",
 								"{@item Stone of Good Luck|XDMG}",
+								"{@item Studded Collar|XDMG}",
 								"{@item Sun Blade|XDMG}",
 								"{@item Sword of Answering|XDMG}",
 								"{@item Sword of Kas|XDMG}",
@@ -26621,6 +26713,7 @@
 								"{@item Talisman of the Sphere|XDMG}",
 								"{@item Talisman of Ultimate Evil|XDMG}",
 								"{@item Talking Doll|XDMG}",
+								"{@item Tankard of Plenty|XDMG}",
 								"{@item Tankard of Sobriety|XDMG}",
 								"{@item Tentacle Rod|XDMG}",
 								"{@item Thunderous Greatclub|XDMG}",
@@ -26632,6 +26725,7 @@
 								"{@item Universal Solvent|XDMG}",
 								"{@item Veteran's Cane|XDMG}",
 								"{@item Vicious Weapon|XDMG}",
+								"{@item Vine Weapon|XDMG}",
 								"{@item Vorpal Sword|XDMG}",
 								"{@item Walloping Ammunition|XDMG}",
 								"{@item Wand of Binding|XDMG}",
@@ -26657,6 +26751,7 @@
 								"{@item Weapon of Warning|XDMG}",
 								"{@item Well of Many Worlds|XDMG}",
 								"{@item Whelm|XDMG}",
+								"{@item Wild Staff|XDMG}",
 								"{@item Wind Fan|XDMG}",
 								"{@item Winged Boots|XDMG}",
 								"{@item Wings of Flying|XDMG}",
@@ -26667,6 +26762,12 @@
 							"type": "entries",
 							"name": "A",
 							"entries": [
+								{
+									"type": "statblock",
+									"name": "Adamantine Ammunition",
+									"tag": "item",
+									"source": "XDMG"
+								},
 								{
 									"type": "statblock",
 									"name": "Adamantine Armor",
@@ -26783,6 +26884,18 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Arrow of Faerie Fire",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Arrow of Returning",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Arrow-Catching Shield",
 									"tag": "item",
 									"source": "XDMG"
@@ -26856,6 +26969,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Belt of Giant Strength",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Berserker Axe",
 									"tag": "item",
 									"source": "XDMG"
@@ -26916,6 +27035,18 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Bow of Accuracy",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Bowl of Commanding Water Elementals",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Bracers of Archery",
 									"tag": "item",
 									"source": "XDMG"
@@ -26928,7 +27059,19 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Brazier of Commanding Fire Elementals",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Brooch of Shielding",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Broom of Cleaning",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -26984,6 +27127,12 @@
 								{
 									"type": "statblock",
 									"name": "Cauldron of Rebirth",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Censer of Controlling Air Elementals",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -27068,6 +27217,36 @@
 								{
 									"type": "statblock",
 									"name": "Clothes of Mending",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Cold Iron Ammunition",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Cold Iron Shavings",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Cold Iron Spike",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Cold Iron Spikes",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Cold Iron Weapon",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -27182,6 +27361,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Dragonkin Weapon",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Dread Helm",
 									"tag": "item",
 									"source": "XDMG"
@@ -27221,12 +27406,6 @@
 									"name": "Dwarven Thrower",
 									"tag": "item",
 									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
-									"name": "Orb of Dragonkind",
-									"tag": "item",
-									"source": "XDMG"
 								}
 							],
 							"id": "199"
@@ -27237,31 +27416,13 @@
 							"entries": [
 								{
 									"type": "statblock",
-									"name": "Bowl of Commanding Water Elementals",
-									"tag": "item",
-									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
-									"name": "Brazier of Commanding Fire Elementals",
-									"tag": "item",
-									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
-									"name": "Censer of Controlling Air Elementals",
-									"tag": "item",
-									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
 									"name": "Ear Horn of Hearing",
 									"tag": "item",
 									"source": "XDMG"
 								},
 								{
 									"type": "statblock",
-									"name": "Efreeti Bottle",
+									"name": "Earring of Message",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -27321,6 +27482,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Erasable Quill",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Ersatz Eye",
 									"tag": "item",
 									"source": "XDMG"
@@ -27334,6 +27501,12 @@
 								{
 									"type": "statblock",
 									"name": "Executioner's Axe",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Explorer's Machete",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -27360,19 +27533,8 @@
 									"name": "Eyes of the Eagle",
 									"tag": "item",
 									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
-									"name": "Ring of Elemental Command",
-									"tag": "item",
-									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
-									"name": "Stone of Controlling Earth Elementals",
-									"tag": "item",
-									"source": "XDMG"
 								}
+								
 							],
 							"id": "19a"
 						},
@@ -27380,6 +27542,12 @@
 							"type": "entries",
 							"name": "F",
 							"entries": [
+								{
+									"type": "statblock",
+									"name": "Fairy Dust",
+									"tag": "item",
+									"source": "XDMG"
+								},
 								{
 									"type": "statblock",
 									"name": "Figurine of Wondrous Power",
@@ -27403,6 +27571,12 @@
 									"name": "Frost Brand",
 									"tag": "item",
 									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Funeral Marchers",
+									"tag": "item",
+									"source": "XDMG"
 								}
 							],
 							"id": "19b"
@@ -27411,12 +27585,6 @@
 							"type": "entries",
 							"name": "G",
 							"entries": [
-								{
-									"type": "statblock",
-									"name": "Belt of Giant Strength",
-									"tag": "item",
-									"source": "XDMG"
-								},
 								{
 									"type": "statblock",
 									"name": "Gauntlets of Ogre Power",
@@ -27432,6 +27600,18 @@
 								{
 									"type": "statblock",
 									"name": "Gem of Seeing",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Genie Bottle",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Genie Chain",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -27468,12 +27648,6 @@
 								{
 									"type": "statblock",
 									"name": "Goggles of Night",
-									"tag": "item",
-									"source": "XDMG"
-								},
-								{
-									"type": "statblock",
-									"name": "Potion of Giant Strength",
 									"tag": "item",
 									"source": "XDMG"
 								}
@@ -27595,6 +27769,12 @@
 								{
 									"type": "statblock",
 									"name": "Horseshoes of Speed",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Hunter's Bracers",
 									"tag": "item",
 									"source": "XDMG"
 								}
@@ -27785,6 +27965,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Moon Sickle",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Moon-Touched Sword",
 									"tag": "item",
 									"source": "XDMG"
@@ -27878,6 +28064,12 @@
 								{
 									"type": "statblock",
 									"name": "Orb of Direction",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Orb of Dragonkind",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28028,6 +28220,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Potion of Giant Strength",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Potion of Greater Invisibility",
 									"tag": "item",
 									"source": "XDMG"
@@ -28137,6 +28335,24 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Quill of Studiousness",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Quill of the Dead",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Quiver of Arrow Storing",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Quiver of Ehlonna",
 									"tag": "item",
 									"source": "XDMG"
@@ -28150,13 +28366,19 @@
 							"entries": [
 								{
 									"type": "statblock",
+									"name": "Raven's Slumber",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Ring of Animal Influence",
 									"tag": "item",
 									"source": "XDMG"
 								},
 								{
 									"type": "statblock",
-									"name": "Ring of Djinni Summoning",
+									"name": "Ring of Elemental Command",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28175,6 +28397,12 @@
 								{
 									"type": "statblock",
 									"name": "Ring of Free Action",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Ring of Genie Summoning",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28211,6 +28439,12 @@
 								{
 									"type": "statblock",
 									"name": "Ring of Resistance",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Ring of Shadows",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28253,6 +28487,12 @@
 								{
 									"type": "statblock",
 									"name": "Ring of Three Wishes",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Ring of Volley",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28427,6 +28667,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Shadow Ink",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "+1 Shield",
 									"tag": "item",
 									"source": "XDMG"
@@ -28463,7 +28709,25 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Shields of Corvids",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Silvered Ammunition",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Silvered Weapon",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Sketchy Quill",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28487,6 +28751,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Speedy Quill",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Spell Scroll",
 									"tag": "item",
 									"source": "XDMG"
@@ -28500,6 +28770,12 @@
 								{
 									"type": "statblock",
 									"name": "Sphere of Annihilation",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Spiked Collar",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28607,7 +28883,19 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Stone of Controlling Earth Elementals",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Stone of Good Luck",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Studded Collar",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28692,6 +28980,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Tankard of Plenty",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Tankard of Sobriety",
 									"tag": "item",
 									"source": "XDMG"
@@ -28767,6 +29061,12 @@
 								{
 									"type": "statblock",
 									"name": "Vicious Weapon",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
+									"name": "Vine Weapon",
 									"tag": "item",
 									"source": "XDMG"
 								},
@@ -28929,6 +29229,12 @@
 								},
 								{
 									"type": "statblock",
+									"name": "Wild Staff",
+									"tag": "item",
+									"source": "XDMG"
+								},
+								{
+									"type": "statblock",
 									"name": "Wind Fan",
 									"tag": "item",
 									"source": "XDMG"
@@ -28990,139 +29296,155 @@
 											"{@item Bead of Refreshment|XDMG}"
 										],
 										[
-											"05\u201307",
+											"05\u201306",
 											"{@item Candle of the Deep|XDMG}"
 										],
 										[
-											"08\u201310",
+											"07\u201308",
 											"{@item Cloak of Billowing|XDMG}"
 										],
 										[
-											"11\u201313",
+											"09\u201310",
 											"{@item Cloak of Many Fashions|XDMG}"
 										],
 										[
-											"14\u201315",
+											"11\u201312",
 											"{@item Clothes of Mending|XDMG}"
 										],
 										[
-											"16\u201317",
+											"13\u201314",
 											"{@item Dark Shard Amulet|XDMG}"
 										],
 										[
-											"18\u201319",
+											"15\u201318",
+											"{@item Earring of Message|XDMG}"
+										],
+										[
+											"19\u201320",
 											"{@item Enduring Spellbook|XDMG}"
 										],
 										[
-											"20\u201321",
+											"21\u201322",
+											"{@item Erasable Quill|XDMG}"
+										],
+										[
+											"23\u201324",
 											"{@item Ersatz Eye|XDMG}"
 										],
 										[
-											"22\u201324",
+											"25\u201326",
 											"{@item Hat of Vermin|XDMG}"
 										],
 										[
-											"25\u201327",
+											"27\u201330",
 											"{@item Hat of Wizardry|XDMG}"
 										],
 										[
-											"28\u201329",
+											"31\u201334",
 											"{@item Heward's Handy Spice Pouch|XDMG}"
 										],
 										[
-											"30\u201331",
+											"35\u201336",
 											"{@item Horn of Silent Alarm|XDMG}"
 										],
 										[
-											"32\u201333",
+											"37\u201338",
 											"{@item Instrument of Illusions|XDMG}"
 										],
 										[
-											"34\u201335",
+											"39\u201340",
 											"{@item Instrument of Scribing|XDMG}"
 										],
 										[
-											"36\u201337",
+											"41\u201344",
 											"{@item Lock of Trickery|XDMG}"
 										],
 										[
-											"38\u201340",
+											"45\u201346",
 											"{@item Mystery Key|XDMG}"
 										],
 										[
-											"41\u201342",
+											"47\u201350",
 											"{@item Orb of Direction|XDMG}"
 										],
 										[
-											"43\u201344",
+											"51\u201352",
 											"{@item Orb of Time|XDMG}"
 										],
 										[
-											"45\u201346",
+											"53\u201356",
 											"{@item Perfume of Bewitching|XDMG}"
 										],
 										[
-											"47\u201349",
+											"57\u201360",
 											"{@item Pipe of Smoke Monsters|XDMG}"
 										],
 										[
-											"50\u201352",
+											"61\u201362",
 											"{@item Potion of Climbing|XDMG}"
 										],
 										[
-											"53\u201355",
+											"63\u201366",
 											"{@item Potion of Comprehension|XDMG}"
 										],
 										[
-											"56\u201358",
+											"67\u201368",
 											"{@item Pot of Awakening|XDMG}"
 										],
 										[
-											"59\u201360",
+											"69\u201370",
 											"{@item Prosthetic Limb|XDMG}"
 										],
 										[
-											"61\u201364",
+											"71\u201374",
+											"{@item Quill of Studiousness|XDMG}"
+										],
+										[
+											"75\u201376",
 											"{@item Rival Coin|XDMG}"
 										],
 										[
-											"65\u201366",
+											"77\u201378",
 											"{@item Rope of Mending|XDMG}"
 										],
 										[
-											"67\u201368",
+											"79\u201380",
 											"{@item Ruby of the War Mage|XDMG}"
 										],
 										[
-											"69\u201382",
+											"81\u201384",
 											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Cantrip)|XDMG|cantrip} or {@item Spell Scroll (Level 1)|XDMG|level 1} spell)"
 										],
 										[
-											"83\u201384",
+											"85\u201386",
 											"{@item Staff of Adornment|XDMG}"
 										],
 										[
-											"85\u201386",
+											"87\u201388",
 											"{@item Staff of Birdcalls|XDMG}"
 										],
 										[
-											"87\u201389",
+											"89\u201390",
 											"{@item Staff of Flowers|XDMG}"
 										],
 										[
-											"90\u201392",
+											"91\u201392",
 											"{@item Talking Doll|XDMG}"
 										],
 										[
 											"93\u201394",
+											"{@item Tankard of Plenty|XDMG}"
+										],
+										[
+											"95\u201396",
 											"{@item Tankard of Sobriety|XDMG}"
 										],
 										[
-											"95\u201397",
+											"97\u201398",
 											"{@item Wand of Conducting|XDMG}"
 										],
 										[
-											"98\u201300",
+											"99\u201300",
 											"{@item Wand of Pyrotechnics|XDMG}"
 										]
 									],
@@ -29149,251 +29471,203 @@
 									],
 									"rows": [
 										[
-											"01",
+											"01\u201302",
 											"{@item Amulet of Proof against Detection and Location|XDMG}"
 										],
 										[
-											"02",
+											"03\u201304",
 											"{@item Baba Yaga's Dancing Broom|XDMG}"
 										],
 										[
-											"03\u201305",
-											"{@item Bag of Holding|XDMG}"
+											"05\u201306",
+											"Bag of {@item Bag of Holding|XDMG|Holding} or {@item Bag of Tricks|XDMG|Tricks}"
 										],
 										[
-											"06\u201307",
-											"{@item Bag of Tricks|XDMG}"
-										],
-										[
-											"08",
+											"07\u201308",
 											"{@item Brooch of Shielding|XDMG}"
 										],
 										[
-											"09",
+											"09\u201310",
 											"{@item Broom of Flying|XDMG}"
 										],
 										[
-											"10",
+											"11\u201312",
 											"{@item Cap of Water Breathing|XDMG}"
 										],
 										[
-											"11",
+											"13\u201314",
 											"{@item Circlet of Blasting|XDMG}"
 										],
 										[
-											"12\u201313",
-											"{@item Cloak of Protection|XDMG}"
-										],
-										[
-											"14",
-											"{@item Cloak of the Manta Ray|XDMG}"
-										],
-										[
-											"15",
-											"{@item Decanter of Endless Water|XDMG}"
-										],
-										[
-											"16",
-											"{@item Deck of Illusions|XDMG}"
+											"15\u201316",
+											"Clock of {@item Cloak of Protection|XDMG|Protection} or {@item Cloak of the Manta Ray|XDMG|the Manta Ray}"
 										],
 										[
 											"17\u201318",
-											"{@item Driftglobe|XDMG}"
+											"{@item Decanter of Endless Water|XDMG}"
 										],
 										[
 											"19\u201320",
-											"{@item Dust of Disappearance|XDMG}"
+											"{@item Deck of Illusions|XDMG}"
 										],
 										[
-											"21",
-											"{@item Dust of Dryness|XDMG}"
-										],
-										[
-											"22",
-											"{@item Dust of Sneezing and Choking|XDMG}"
+											"21\u201322",
+											"{@item Driftglobe|XDMG}"
 										],
 										[
 											"23\u201324",
+											"Dust of {@item Dust of Disappearance|XDMG|Disappearance}, {@item Dust of Dryness|XDMG|Dryness}, or {@item Dust of Sneezing and Choking|XDMG|Sneezing and Choking}"
+										],
+										[
+											"25\u201326",
 											"{@item Elemental Gem|XDMG}"
 										],
 										[
-											"25",
+											"27\u201328",
 											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Cantrip)|XDMG|cantrip} or {@item Enspelled Staff (Level 1)|XDMG|level 1} spell)"
 										],
 										[
-											"26",
+											"29\u201330",
 											"{@item Eversmoking Bottle|XDMG}"
 										],
 										[
-											"27",
-											"{@item Eyes of Charming|XDMG}"
+											"31\u201332",
+											"Eyes of {@item Eyes of Charming|XDMG|Charming} or {@item Eyes of Minute Seeing|XDMG|Minute Seeing}"
 										],
 										[
-											"28",
-											"{@item Eyes of Minute Seeing|XDMG}"
-										],
-										[
-											"29\u201330",
+											"33\u201334",
 											"{@item Figurine of Wondrous Power, Silver Raven|XDMG|Figurine of Wondrous Power (silver raven)}"
 										],
 										[
-											"31",
+											"35\u201336",
 											"{@item Gem of Brightness|XDMG}"
 										],
 										[
-											"32",
+											"37\u201338",
 											"{@item Hag Eye|XDMG}"
 										],
 										[
-											"33",
+											"39\u201340",
 											"{@item Hat of Disguise|XDMG}"
 										],
 										[
-											"34",
+											"41\u201342",
 											"{@item Headband of Intellect|XDMG}"
 										],
 										[
-											"35",
-											"{@item Helm of Comprehending Languages|XDMG}"
+											"43\u201344",
+											"Helm of {@item Helm of Comprehending Languages|XDMG|Comprehending Languages} or {@item Helm of Telepathy|XDMG|Telepathy}"
 										],
 										[
-											"36",
-											"{@item Helm of Telepathy|XDMG}"
-										],
-										[
-											"37",
+											"45\u201346",
 											"{@item Immovable Rod|XDMG}"
 										],
 										[
-											"38",
+											"47\u201348",
 											"{@item Lantern of Revealing|XDMG}"
 										],
 										[
-											"39",
+											"49\u201350",
 											"{@item Medallion of Thoughts|XDMG}"
 										],
 										[
-											"40",
+											"51\u201352",
 											"{@item Mithral Armor|XDMG}"
 										],
 										[
-											"41\u201342",
+											"53\u201354",
 											"{@item Necklace of Adaptation|XDMG}"
 										],
 										[
-											"43",
+											"55\u201356",
 											"{@item Oil of Slipperiness|XDMG}"
 										],
 										[
-											"44",
+											"57\u201358",
 											"{@item Pearl of Power|XDMG}"
 										],
 										[
-											"45",
+											"59\u201360",
 											"{@item Periapt of Health|XDMG}"
 										],
 										[
-											"46\u201347",
+											"61\u201362",
 											"{@item Philter of Love|XDMG}"
 										],
 										[
-											"48\u201349",
-											"{@item Potion of Animal Friendship|XDMG}"
+											"63\u201364",
+											"Potion of {@item Potion of Animal Friendship|XDMG|Animal Friendship}, {@item Potion of Fire Breath|XDMG|Fire Breath}, or {@item Potion of Hill Giant Strength|XDMG|Hill Giant Strength}"
 										],
 										[
-											"50\u201351",
-											"{@item Potion of Fire Breath|XDMG}"
+											"65\u201366",
+											"Potion of {@item Potion of Growth|XDMG|Growth}, {@item Potion of Poison|XDMG|Poison}, {@item Potion of Resistance|XDMG|Resistance}, or {@item Potion of Water Breathing|XDMG|Water Breathing}"
 										],
 										[
-											"52\u201353",
-											"{@item Potion of Hill Giant Strength|XDMG|Potion of Giant Strength (hill)}"
-										],
-										[
-											"54\u201355",
-											"{@item Potion of Growth|XDMG}"
-										],
-										[
-											"56\u201357",
-											"{@item Potion of Poison|XDMG}"
-										],
-										[
-											"58\u201359",
-											"{@item Potion of Resistance|XDMG}"
-										],
-										[
-											"60\u201361",
-											"{@item Potion of Water Breathing|XDMG}"
-										],
-										[
-											"62",
+											"67\u201368",
 											"{@item Quaal's Feather Token|XDMG} ({@item Quaal's Feather Token, Anchor|XDMG|anchor}, {@item Quaal's Feather Token, Fan|XDMG|fan}, or {@item Quaal's Feather Token, Tree|XDMG|tree})"
 										],
 										[
-											"63",
+											"69\u201370",
 											"{@item Ring of Mind Shielding|XDMG}"
 										],
 										[
-											"64\u201365",
+											"71\u201372",
 											"{@item Robe of Useful Items|XDMG}"
 										],
 										[
-											"66\u201367",
-											"{@item Rod of the Pact Keeper|XDMG}"
+											"73\u201374",
+											"{@item +1 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper, +1}"
 										],
 										[
-											"68\u201369",
+											"75\u201376",
 											"{@item Rope of Climbing|XDMG}"
 										],
 										[
-											"70",
+											"77\u201378",
 											"{@item Saddle of the Cavalier|XDMG}"
 										],
 										[
-											"71\u201372",
+											"79\u201380",
 											"{@item Sending Stones|XDMG}"
 										],
 										[
-											"73\u201374",
+											"81\u201382",
+											"{@item Shadow Ink|XDMG}"
+										],
+										[
+											"83\u201384",
+											"{@item Sketchy Quill|XDMG|Sketchy} or {@item Speedy Quill|XDMG|Speedy} Quill"
+										],
+										[
+											"85\u201386",
 											"{@item Slippers of Spider Climbing|XDMG}"
 										],
 										[
-											"75\u201382",
+											"87\u201388",
 											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 2)|XDMG|level 2} or {@item Spell Scroll (Level 3)|XDMG|level 3} spell)"
 										],
 										[
-											"83",
-											"{@item Staff of the Adder|XDMG}"
+											"89\u201390",
+											"Staff of the {@item Staff of the Adder|XDMG|Adder} or {@item Staff of the Python|XDMG|Python}"
 										],
 										[
-											"84",
-											"{@item Staff of the Python|XDMG}"
+											"91\u201392",
+											"Wand of {@item Wand of Magic Detection|XDMG|Magic Detection}, {@item Wand of Magic Missiles|XDMG|Magic Missiles}, or {@item Wand of Secrets|XDMG|Secrets}"
 										],
 										[
-											"85\u201388",
-											"{@item Wand of Magic Detection|XDMG}"
-										],
-										[
-											"89\u201391",
-											"{@item Wand of Magic Missiles|XDMG}"
-										],
-										[
-											"92\u201393",
-											"{@item Wand of Secrets|XDMG}"
-										],
-										[
-											"94\u201395",
+											"93\u201394",
 											"{@item +1 Wand of the War Mage|XDMG|Wand of the War Mage, +1}"
 										],
 										[
-											"96\u201397",
+											"95\u201396",
 											"{@item Wand of Web|XDMG}"
 										],
 										[
-											"98\u201399",
+											"97\u201398",
 											"{@item Wind Fan|XDMG}"
 										],
 										[
-											"00",
+											"99\u201300",
 											"{@item Winged Boots|XDMG}"
 										]
 									],
@@ -29420,220 +29694,160 @@
 									],
 									"rows": [
 										[
-											"01",
+											"01\u201302",
 											"{@item Bag of Beans|XDMG}"
 										],
 										[
-											"02\u201303",
+											"03\u201304",
 											"{@item Bead of Force|XDMG}"
 										],
 										[
-											"04",
-											"{@item Bowl of Commanding Water Elementals|XDMG}"
+											"05\u201308",
+											"Commanding Elementals: {@item Bowl of Commanding Water Elementals|XDMG|Bowl for Water}, {@item Brazier of Commanding Fire Elementals|XDMG|Brazier for Fire}, {@item Censer of Controlling Air Elementals|XDMG|Censer for Air}, or {@item Stone of Controlling Earth Elementals|XDMG|Stone for Earth}"
 										],
 										[
-											"05\u201306",
+											"09\u201310",
 											"{@item Bracers of Defense|XDMG}"
 										],
 										[
-											"07",
-											"{@item Brazier of Commanding Fire Elementals|XDMG}"
-										],
-										[
-											"08\u201309",
+											"11\u201312",
 											"{@item Cape of the Mountebank|XDMG}"
 										],
 										[
-											"10",
-											"{@item Censer of Controlling Air Elementals|XDMG}"
-										],
-										[
-											"11\u201312",
+											"13\u201314",
 											"{@item Chime of Opening|XDMG}"
 										],
 										[
-											"13\u201314",
+											"15\u201316",
 											"{@item Cloak of Displacement|XDMG}"
 										],
 										[
-											"15\u201316",
+											"17\u201318",
 											"{@item Cloak of the Bat|XDMG}"
 										],
 										[
-											"17",
-											"{@item Cube of Force|XDMG}"
+											"19\u201320",
+											"Cube of {@item Cube of Force|XDMG|Force} or {@item Cube of Summoning|XDMG|Summoning}"
 										],
 										[
-											"18",
-											"{@item Cube of Summoning|XDMG}"
-										],
-										[
-											"19",
+											"21-22",
 											"{@item Daern's Instant Fortress|XDMG}"
 										],
 										[
-											"20\u201321",
+											"23\u201324",
 											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 2)|XDMG|level 2} or {@item Enspelled Staff (Level 3)|XDMG|3} spell)"
 										],
 										[
-											"22\u201323",
+											"25\u201328",
 											"{@item Figurine of Wondrous Power|XDMG} ({@item Figurine of Wondrous Power, Bronze Griffon|XDMG|bronze griffon}, {@item Figurine of Wondrous Power, Ebony Fly|XDMG|ebony fly}, {@item Figurine of Wondrous Power, Golden Lions|XDMG|golden lions}, {@item Figurine of Wondrous Power, Ivory Goats|XDMG|ivory goats}, {@item Figurine of Wondrous Power, Marble Elephant|XDMG|marble elephant}, {@item Figurine of Wondrous Power, Onyx Dog|XDMG|onyx dog}, or {@item Figurine of Wondrous Power, Serpentine Owl|XDMG|serpentine owl})"
 										],
 										[
-											"24\u201325",
+											"29\u201330",
 											"{@item Folding Boat|XDMG}"
 										],
 										[
-											"26\u201327",
+											"31\u201332",
 											"{@item Gem of Seeing|XDMG}"
 										],
 										[
-											"28",
+											"33\u201334",
 											"{@item Helm of Teleportation|XDMG}"
 										],
 										[
-											"29\u201330",
+											"35\u201338",
 											"{@item Heward's Handy Haversack|XDMG}"
 										],
 										[
-											"31\u201332",
+											"39\u201342",
 											"{@item Horseshoes of Speed|XDMG}"
 										],
 										[
-											"33\u201334",
+											"43\u201344",
 											"{@item Ioun Stone, Reserve|XDMG|Ioun Stone (reserve)}"
 										],
 										[
-											"35",
+											"45\u201346",
 											"{@item Iron Bands of Bilarro|XDMG}"
 										],
 										[
-											"36",
+											"47\u201350",
 											"{@item Mantle of Spell Resistance|XDMG}"
 										],
 										[
-											"37\u201338",
+											"51\u201352",
 											"{@item Necklace of Fireballs|XDMG}"
 										],
 										[
-											"39",
+											"53\u201354",
 											"{@item Oil of Etherealness|XDMG}"
 										],
 										[
-											"40",
+											"55\u201356",
 											"{@item Portable Hole|XDMG}"
 										],
 										[
-											"41\u201342",
-											"{@item Potion of Clairvoyance|XDMG}"
+											"57\u201360",
+											"Potion of {@item Potion of Clairvoyance|XDMG|Clairvoyance}, {@item Potion of Diminution|XDMG|Diminution}, or {@item Potion of Gaseous Form|XDMG|Gaseous Form}"
 										],
 										[
-											"43\u201344",
-											"{@item Potion of Diminution|XDMG}"
+											"61\u201364",
+											"Potion of Giant Strength: {@item Potion of Fire Giant Strength|XDMG|Fire}, {@item Potion of Frost Giant Strength|XDMG|Frost} or {@item Potion of Stone Giant Strength|XDMG|Stone}"
 										],
 										[
-											"45\u201346",
-											"{@item Potion of Gaseous Form|XDMG}"
-										],
-										[
-											"47",
-											"{@item Potion of Fire Giant Strength|XDMG|Potion of Giant Strength (fire)}"
-										],
-										[
-											"48\u201349",
-											"{@item Potion of Giant Strength|XDMG} ({@item Potion of Frost Giant Strength|XDMG|frost} or {@item Potion of Stone Giant Strength|XDMG|stone})"
-										],
-										[
-											"50\u201351",
-											"{@item Potion of Heroism|XDMG}"
-										],
-										[
-											"52\u201353",
-											"{@item Potion of Invisibility|XDMG}"
-										],
-										[
-											"54\u201355",
-											"{@item Potion of Invulnerability|XDMG}"
-										],
-										[
-											"56\u201357",
-											"{@item Potion of Mind Reading|XDMG}"
-										],
-										[
-											"58\u201359",
-											"{@item Quaal's Feather Token|XDMG} ({@item Quaal's Feather Token, Bird|XDMG|bird}, {@item Quaal's Feather Token, Swan Boat|XDMG|swan boat}, or {@item Quaal's Feather Token, Whip|XDMG|whip})"
-										],
-										[
-											"60\u201361",
-											"{@item Ring of Feather Falling|XDMG}"
-										],
-										[
-											"62",
-											"{@item Ring of Spell Storing|XDMG}"
-										],
-										[
-											"63",
-											"{@item Ring of X-ray Vision|XDMG}"
-										],
-										[
-											"64\u201365",
-											"{@item Robe of Eyes|XDMG}"
-										],
-										[
-											"66",
-											"{@item Rod of Rulership|XDMG}"
+											"65\u201366",
+											"Potion of {@item Potion of Heroism|XDMG|Heroism} or {@item Potion of Invisibility|XDMG|Invisibility}"
 										],
 										[
 											"67\u201368",
-											"{@item +2 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper, +2}"
+											"Potion of {@item Potion of Invulnerability|XDMG|Invulnerability} or {@item Potion of Mind Reading|XDMG|Mind Reading}"
 										],
 										[
-											"69\u201370",
-											"{@item Scroll of Protection|XDMG}"
+											"69\u201372",
+											"{@item Quaal's Feather Token|XDMG} ({@item Quaal's Feather Token, Bird|XDMG|bird}, {@item Quaal's Feather Token, Swan Boat|XDMG|swan boat}, or {@item Quaal's Feather Token, Whip|XDMG|whip})"
 										],
 										[
-											"71\u201375",
-											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 4)|XDMG|level 4} or {@item Spell Scroll (Level 5)|XDMG|level 5} spell)"
+											"73\u201374",
+											"{@item Quill of the Dead|XDMG}"
 										],
 										[
-											"76\u201377",
-											"{@item Staff of Charming|XDMG}"
+											"75\u201378",
+											"Ring of {@item Ring of Feather Falling|XDMG|Feather Falling}, {@item Ring of Spell Storing|XDMG|Spell Storing}, or {@item Ring of X-ray Vision|XDMG|X-Ray Vision}"
 										],
 										[
-											"78\u201379",
-											"{@item Staff of Swarming Insects|XDMG}"
+											"79\u201380",
+											"{@item Robe of Eyes|XDMG}"
 										],
 										[
-											"80\u201381",
-											"{@item Staff of Withering|XDMG}"
-										],
-										[
-											"82",
-											"{@item Stone of Controlling Earth Elementals|XDMG}"
+											"81\u201382",
+											"{@item Rod of Rulership|XDMG}"
 										],
 										[
 											"83\u201384",
-											"{@item Wand of Binding|XDMG}"
+											"{@item +2 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper, +2}"
 										],
 										[
 											"85\u201386",
-											"{@item Wand of Fear|XDMG}"
+											"{@item Scroll of Protection|XDMG}"
 										],
 										[
 											"87\u201390",
-											"{@item Wand of Fireballs|XDMG}"
+											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 4)|XDMG|level 4} or {@item Spell Scroll (Level 5)|XDMG|level 5} spell)"
 										],
 										[
-											"91\u201394",
-											"{@item Wand of Lightning Bolts|XDMG}"
+											"91\u201392",
+											"Staff of {@item Staff of Charming|XDMG|Charming}, {@item Staff of Swarming Insects|XDMG|Swarming Insects}, or {@item Staff of Withering|XDMG|Withering}"
+										],
+										[
+											"93\u201394",
+											"Wand of {@item Wand of Binding|XDMG|Binding} or {@item Wand of Fear|XDMG|Fear}"
 										],
 										[
 											"95\u201396",
-											"{@item +2 Wand of the War Mage|XDMG|Wand of the War Mage, +2}"
+											"Wand of {@item Wand of Fireballs|XDMG|Fireballs}, {@item Wand of Lightning Bolts|XDMG|Lightning Bolts}, or {@item Wand of Wonder|XDMG|Wonder}"
 										],
 										[
 											"97\u201398",
-											"{@item Wand of Wonder|XDMG}"
+											"{@item +2 Wand of the War Mage|XDMG|Wand of the War Mage, +2}"
 										],
 										[
 											"99\u201300",
@@ -29671,155 +29885,155 @@
 											"{@item Bag of Devouring|XDMG}"
 										],
 										[
-											"05\u201306",
+											"05\u201308",
 											"{@item Carpet of Flying|XDMG}"
 										],
 										[
-											"07\u201308",
+											"09\u201310",
 											"{@item Cauldron of Rebirth|XDMG}"
 										],
 										[
-											"09\u201310",
+											"11\u201312",
 											"{@item Cloak of Arachnida|XDMG}"
 										],
 										[
-											"11\u201312",
+											"13\u201314",
 											"{@item Crystal Ball|XDMG}"
 										],
 										[
-											"13",
+											"15\u201316",
 											"{@item Dancing Sword|XDMG}"
 										],
 										[
-											"14",
-											"{@item Efreeti Bottle|XDMG}"
-										],
-										[
-											"15\u201316",
+											"17\u201318",
 											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 4)|XDMG|level 4} or {@item Enspelled Staff (Level 5)|XDMG|5} spell)"
 										],
 										[
-											"17\u201318",
+											"19\u201320",
 											"{@item Figurine of Wondrous Power, Obsidian Steed|XDMG|Figurine of Wondrous Power (obsidian steed)}"
 										],
 										[
-											"19\u201320",
-											"{@item Hat of Many Spells|XDMG}"
-										],
-										[
-											"21\u201322",
-											"{@item Helm of Brilliance|XDMG}"
-										],
-										[
-											"23\u201324",
-											"{@item Horseshoes of a Zephyr|XDMG}"
+											"21\u201324",
+											"{@item Genie Bottle|XDMG}: ({@item Dao Bottle|XDMG|Dao}, {@item Djinni Bottle|XDMG|Djinni}, {@item Efreeti Bottle|XDMG|Efreeti}, or {@item Marid Bottle|XDMG|Marid})"
 										],
 										[
 											"25\u201326",
-											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Absorption|XDMG|absorption}, {@item Ioun Stone, Fortitude|XDMG|fortitude}, {@item Ioun Stone, Intellect|XDMG|intellect}, or {@item Ioun Stone, Leadership|XDMG|leadership})"
+											"{@item Hat of Many Spells|XDMG}"
 										],
 										[
 											"27\u201328",
+											"{@item Helm of Brilliance|XDMG}"
+										],
+										[
+											"29\u201332",
+											"{@item Horseshoes of a Zephyr|XDMG}"
+										],
+										[
+											"33\u201336",
+											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Absorption|XDMG|absorption}, {@item Ioun Stone, Fortitude|XDMG|fortitude}, {@item Ioun Stone, Intellect|XDMG|intellect}, or {@item Ioun Stone, Leadership|XDMG|leadership})"
+										],
+										[
+											"37\u201338",
 											"{@item Manual of Golems|XDMG} ({@item Manual of Clay Golems|XDMG|clay}, {@item Manual of Flesh Golems|XDMG|flesh}, {@item Manual of Iron Golems|XDMG|iron}, or {@item Manual of Stone Golems|XDMG|stone})"
 										],
 										[
-											"29",
+											"39\u201340",
 											"{@item Mirror of Life Trapping|XDMG}"
 										],
 										[
-											"30\u201331",
+											"41\u201342",
 											"{@item Nolzur's Marvelous Pigments|XDMG}"
 										],
 										[
-											"32\u201334",
+											"43\u201344",
 											"{@item Oil of Sharpness|XDMG}"
 										],
 										[
-											"35\u201338",
+											"45\u201348",
 											"{@item Potion of Flying|XDMG}"
 										],
 										[
-											"39\u201342",
+											"49\u201350",
 											"{@item Potion of Cloud Giant Strength|XDMG|Potion of Giant Strength (cloud)}"
 										],
 										[
-											"43\u201346",
+											"51\u201354",
 											"{@item Potion of Greater Invisibility|XDMG}"
 										],
 										[
-											"47\u201349",
+											"55\u201356",
 											"{@item Potion of Longevity|XDMG}"
 										],
 										[
-											"50\u201353",
+											"57\u201360",
 											"{@item Potion of Speed|XDMG}"
 										],
 										[
-											"54\u201357",
+											"61\u201362",
 											"{@item Potion of Vitality|XDMG}"
 										],
 										[
-											"58\u201359",
+											"63\u201366",
+											"{@item Raven's Slumber|XDMG}"
+										],
+										[
+											"67\u201368",
 											"{@item Ring of Regeneration|XDMG}"
 										],
 										[
-											"60\u201361",
+											"69\u201370",
 											"{@item Ring of Shooting Stars|XDMG}"
 										],
 										[
-											"62\u201363",
+											"71\u201372",
 											"{@item Ring of Telekinesis|XDMG}"
 										],
 										[
-											"64\u201365",
+											"73\u201374",
 											"{@item Robe of Scintillating Colors|XDMG}"
 										],
 										[
-											"66\u201367",
+											"75\u201376",
 											"{@item Robe of Stars|XDMG}"
 										],
 										[
-											"68\u201369",
-											"{@item Rod of Absorption|XDMG}"
+											"77\u201378",
+											"Rod of {@item Rod of Absorption|XDMG|Absorption} or {@item Rod of Security|XDMG|Security}"
 										],
 										[
-											"70\u201371",
-											"{@item Rod of Security|XDMG}"
-										],
-										[
-											"72\u201373",
+											"79\u201380",
 											"{@item +3 Rod of the Pact Keeper|XDMG|Rod of the Pact Keeper, +3}"
 										],
 										[
-											"74\u201385",
+											"81\u201384",
 											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 6)|XDMG|level 6}, {@item Spell Scroll (Level 7)|XDMG|level 7}, or {@item Spell Scroll (Level 8)|XDMG|level 8} spell)"
 										],
 										[
-											"86\u201387",
+											"85\u201386",
 											"{@item Staff of Fire|XDMG}"
 										],
 										[
-											"88\u201389",
+											"87\u201388",
 											"{@item Staff of Frost|XDMG}"
 										],
 										[
-											"90",
+											"89\u201390",
 											"{@item Staff of Power|XDMG}"
 										],
 										[
-											"91\u201392",
+											"91\u201394",
 											"{@item Staff of Thunder and Lightning|XDMG}"
 										],
 										[
-											"93\u201394",
+											"95\u201396",
 											"{@item Tome of Clear Thought|XDMG}"
 										],
 										[
-											"95\u201397",
+											"97\u201398",
 											"{@item Wand of Polymorph|XDMG}"
 										],
 										[
-											"98\u201300",
+											"99\u201300",
 											"{@item +3 Wand of the War Mage|XDMG|Wand of the War Mage, +3}"
 										]
 									],
@@ -29866,75 +30080,71 @@
 											"{@item Crystal Ball of True Seeing|XDMG}"
 										],
 										[
-											"21\u201322",
+											"21\u201324",
 											"{@item Cubic Gate|XDMG}"
 										],
 										[
-											"23",
+											"24\u201328",
 											"{@item Deck of Many Things|XDMG}"
 										],
 										[
-											"24\u201327",
+											"29\u201332",
 											"{@item Enspelled Staff|XDMG} (level 6, 7, or 8 spell)"
 										],
 										[
-											"28\u201331",
+											"33\u201336",
 											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Greater Absorption|XDMG|greater absorption}, {@item Ioun Stone, Mastery|XDMG|mastery}, or {@item Ioun Stone, Regeneration|XDMG|regeneration})"
 										],
 										[
-											"32\u201333",
+											"37\u201340",
 											"{@item Iron Flask|XDMG}"
 										],
 										[
-											"34\u201341",
+											"41\u201344",
 											"{@item Potion of Storm Giant Strength|XDMG|Potion of Storm Giant Strength (storm)}"
 										],
 										[
-											"42\u201345",
-											"{@item Ring of Djinni Summoning|XDMG}"
+											"45\u201348",
+											"{@item Ring of Genie Summoning|XDMG} ({@item Ring of Dao Summoning|XDMG|Dao}, {@item Ring of Djinni Summoning|XDMG|Djinni}, {@item Ring of Efreeti Summoning|XDMG|Efreeti}, {@item Ring of Marid Summoning|XDMG|Marid}) or {@item Ring of Elemental Command|XDMG} ({@item Ring of Elemental Command (Air)|XDMG|air}, {@item Ring of Elemental Command (Earth)|XDMG|earth}, {@item Ring of Elemental Command (Fire)|XDMG|fire}, or {@item Ring of Elemental Command (Water)|XDMG|water})"
 										],
 										[
-											"46\u201349",
-											"{@item Ring of Elemental Command|XDMG} ({@item Ring of Elemental Command (Air)|XDMG|air}, {@item Ring of Elemental Command (Earth)|XDMG|earth}, {@item Ring of Elemental Command (Fire)|XDMG|fire}, or {@item Ring of Elemental Command (Water)|XDMG|water})"
-										],
-										[
-											"50\u201353",
+											"49\u201352",
 											"{@item Ring of Invisibility|XDMG}"
 										],
 										[
-											"54\u201357",
+											"53\u201356",
 											"{@item Ring of Spell Turning|XDMG}"
 										],
 										[
-											"58",
+											"57\u201360",
 											"{@item Ring of Three Wishes|XDMG}"
 										],
 										[
-											"59",
+											"61\u201364",
 											"{@item Robe of the Archmagi|XDMG}"
 										],
 										[
-											"60\u201361",
+											"65\u201368",
 											"{@item Scroll of Titan Summoning|XDMG}"
 										],
 										[
-											"62\u201365",
+											"69\u201372",
 											"{@item Sovereign Glue|XDMG}"
 										],
 										[
-											"66\u201383",
-											"{@item Spell Scroll (Level 9)|XDMG|Spell Scroll (level 9} spell)"
+											"73\u201376",
+											"{@item Spell Scroll (Level 9)|XDMG|Spell Scroll (level 9)} spell"
 										],
 										[
-											"84",
+											"77\u201380",
 											"{@item Sphere of Annihilation|XDMG}"
 										],
 										[
-											"85",
+											"81\u201384",
 											"{@item Staff of the Magi|XDMG}"
 										],
 										[
-											"86\u201388",
+											"85\u201388",
 											"{@item Talisman of the Sphere|XDMG}"
 										],
 										[
@@ -30002,7 +30212,7 @@
 										],
 										[
 											"51\u201360",
-											"{@item Silvered Weapon|XDMG}"
+											"Silvered {@item Silvered Ammunition|XDMG|Ammunition} or {@item Silvered Weapon|XDMG|Weapon}"
 										],
 										[
 											"61\u201370",
@@ -30045,86 +30255,102 @@
 									"rows": [
 										[
 											"01\u201304",
-											"{@item Adamantine Armor|XDMG}"
-										],
-										[
-											"05\u201308",
-											"{@item Adamantine Weapon|XDMG}"
-										],
-										[
-											"09\u201313",
 											"{@item +1 Ammunition|XDMG|Ammunition, +1}"
 										],
 										[
-											"14\u201318",
-											"{@item Bracers of Archery|XDMG}"
+											"05\u201308",
+											"{@item +1 Armor|XDMG|Armor, +1}"
 										],
 										[
-											"19\u201323",
+											"09\u201312",
+											"Arrow of {@item Arrow of Faerie Fire|XDMG|Faerie Fire} or {@item Arrow of Returning|XDMG|Returning}"
+										],
+										[
+											"13\u201316",
+											"{@item Bow of Accuracy|XDMG} or {@item Bracers of Archery|XDMG}"
+										],
+										[
+											"17\u201320",
+											"{@item +1 Dragonkin Weapon|XDMG|Dragonkin Weapon, +1}"
+										],
+										[
+											"21\u201324",
 											"{@item Enspelled Armor|XDMG} ({@item Enspelled Armor (Cantrip)|XDMG|cantrip} or {@item Enspelled Armor (Level 1)|XDMG|level 1} spell)"
 										],
 										[
-											"24\u201328",
+											"25\u201328",
 											"{@item Enspelled Weapon|XDMG} ({@item Enspelled Weapon (Cantrip)|XDMG|cantrip} or {@item Enspelled Weapon (Level 1)|XDMG|level 1} spell)"
 										],
 										[
-											"29\u201333",
+											"29\u201332",
+											"{@item Funeral Marchers|XDMG}"
+										],
+										[
+											"33\u201336",
 											"{@item Gauntlets of Ogre Power|XDMG}"
 										],
 										[
-											"34\u201338",
+											"37\u201340",
+											"+1 Druid and/or Ranger Spellcasting Focus: {@item +1 Hunter's Bracers|XDMG|Hunter's Bracers}, {@item +1 Moon Sickle|XDMG|Moon Sickle}, or {@item +1 Wild Staff|XDMG|Wild Staff}"
+										],
+										[
+											"41\u201344",
 											"{@item Javelin of Lightning|XDMG}"
 										],
 										[
-											"39\u201343",
-											"{@item Mariner's Armor|XDMG}"
+											"45\u201348",
+											"Armor: {@item Mariner's Armor|XDMG|Mariner's} or {@item Mithral Armor|XDMG|Mithral}"
 										],
 										[
-											"44\u201348",
-											"{@item Mithral Armor|XDMG}"
+											"49\u201352",
+											"Potion of {@item Potion of Hill Giant Strength|XDMG|Hill Giant Strength} or {@item Potion of Pugilism|XDMG|Pugilism}"
 										],
 										[
-											"49\u201353",
-											"{@item Potion of Hill Giant Strength|XDMG|Potion of Giant Strength (hill)}"
+											"53\u201356",
+											"Quiver of {@item Quiver of Arrow Storing|XDMG|Arrow Storing} or {@item Quiver of EhlEhlonna}"
 										],
 										[
-											"54\u201358",
-											"{@item Potion of Pugilism|XDMG}"
+											"57\u201360",
+											"{@item Ring of Volley|XDMG}"
 										],
 										[
-											"59\u201362",
-											"{@item Quiver of Ehlonna|XDMG}"
-										],
-										[
-											"63\u201366",
+											"61\u201364",
 											"{@item Saddle of the Cavalier|XDMG}"
 										],
 										[
-											"67\u201371",
+											"65\u201368",
 											"{@item Sentinel Shield|XDMG}"
 										],
 										[
-											"72\u201376",
+											"69\u201372",
 											"{@item +1 Shield|XDMG|Shield, +1}"
 										],
 										[
-											"77\u201381",
+											"73\u201376",
+											"+1 Collars: {@item +1 Spiked Collar|XDMG|Spiked} or {@item +1 Studded Collar|XDMG|Studded}"
+										],
+										[
+											"77\u201380",
 											"{@item Sword of Vengeance|XDMG}"
 										],
 										[
-											"82\u201385",
+											"81\u201384",
 											"{@item Trident of Fish Command|XDMG}"
 										],
 										[
-											"86\u201390",
+											"85\u201388",
+											"{@item Vine Weapon|XDMG}"
+										],
+										[
+											"89\u201392",
 											"{@item +1 Weapon|XDMG|Weapon, +1}"
 										],
 										[
-											"91\u201395",
+											"93\u201396",
 											"{@item Weapon of Warning|XDMG}"
 										],
 										[
-											"96\u201300",
+											"97\u201300",
 											"{@item +1 Wraps of Unarmed Power|XDMG|Wraps of Unarmed Power, +1}"
 										]
 									],
@@ -30151,120 +30377,136 @@
 									],
 									"rows": [
 										[
-											"01\u201303",
+											"01\u201302",
+											"Adamantine {@item Adamantine Ammunition|XDMG|Ammunition}, {@item Adamantine Armor|XDMG|Armor}, or {@item Adamantine Weapon|XDMG|Weapon}"
+										],
+										[
+											"03\u201304",
 											"{@item +2 Ammunition|XDMG|Ammunition, +2}"
 										],
 										[
-											"04\u201307",
-											"{@item +1 Armor|XDMG|Armor, +1}"
+											"05\u201306",
+											"{@item +2 Armor|XDMG|Armor, +2}"
 										],
 										[
-											"08\u201310",
+											"07\u201310",
 											"{@item Armor of Resistance|XDMG}"
 										],
 										[
-											"11\u201313",
+											"11\u201312",
 											"{@item Armor of Vulnerability|XDMG}"
 										],
 										[
-											"14\u201315",
+											"13\u201314",
 											"{@item Arrow-Catching Shield|XDMG}"
 										],
 										[
-											"16\u201318",
+											"15\u201316",
 											"{@item Belt of Hill Giant Strength|XDMG|Belt of Giant Strength (hill)}"
 										],
 										[
-											"19\u201320",
+											"17\u201318",
 											"{@item Berserker Axe|XDMG}"
+										],
+										[
+											"19\u201320",
+											"Cold Iron {@item Cold Iron Ammunition|XDMG|Ammunition}, {@item Cold Iron Armor|XDMG|Armor}, or {@item Cold Iron Weapon|XDMG|Weapon}"
 										],
 										[
 											"21\u201322",
 											"{@item Daern's Instant Fortress|XDMG}"
 										],
 										[
-											"23\u201325",
+											"23\u201326",
 											"{@item Dagger of Venom|XDMG}"
 										],
 										[
-											"26\u201328",
+											"27\u201328",
 											"{@item Dragon Slayer|XDMG}"
 										],
 										[
-											"29\u201331",
+											"29\u201330",
+											"{@item +2 Dragonkin Weapon|XDMG|Dragonkin Weapon, +2}"
+										],
+										[
+											"31\u201334",
 											"{@item Elven Chain|XDMG}"
 										],
 										[
-											"32\u201334",
+											"35\u201336",
 											"{@item Enspelled Armor|XDMG} ({@item Enspelled Armor (Level 2)|XDMG|level 2} or {@item Enspelled Armor (Level 3)|XDMG|3} spell)"
 										],
 										[
-											"35\u201337",
+											"37\u201338",
 											"{@item Enspelled Weapon|XDMG} ({@item Enspelled Weapon (Level 2)|XDMG|level 2} or {@item Enspelled Weapon (Level 3)|XDMG|3} spell)"
 										],
 										[
-											"38\u201340",
+											"39\u201342",
 											"{@item Flame Tongue|XDMG}"
 										],
 										[
-											"41\u201343",
+											"43\u201344",
 											"{@item Giant Slayer|XDMG}"
 										],
 										[
-											"44\u201346",
+											"45\u201348",
 											"{@item Horn of Blasting|XDMG}"
 										],
 										[
-											"47\u201348",
+											"49\u201350",
 											"{@item Horn of Valhalla|XDMG} ({@item Horn of Valhalla, Brass|XDMG|brass} or {@item Horn of Valhalla, Silver|XDMG|silver})"
 										],
 										[
-											"49\u201351",
+											"51\u201354",
+											"+2 Druid and/or Ranger Spellcasting Focus:{@item +2 Hunter's Bracers|XDMG|Hunter's Bracers}, {@item +2 Moon Sickle|XDMG|Moon Sickle}, or {@item +2 Wild Staff|XDMG|Wild Staff}"
+										],
+										[
+											"55\u201356",
 											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Protection|XDMG|protection})"
 										],
 										[
-											"52\u201354",
+											"57\u201358",
 											"{@item Mace of Disruption|XDMG}"
 										],
 										[
-											"55\u201357",
+											"59\u201360",
 											"{@item Mace of Smiting|XDMG}"
 										],
 										[
-											"58\u201360",
+											"61\u201362",
 											"{@item Mace of Terror|XDMG}"
 										],
 										[
-											"61\u201363",
-											"{@item Potion of Fire Giant Strength|XDMG|Potion of Giant Strength (fire)}"
+											"63\u201366",
+											"Potion of Giant Strength: {@item Potion of Fire Giant Strength|XDMG|fire}, {@item Potion of Frost Giant Strength|XDMG|frost}, or {@item Potion of Stone Giant Strength|XDMG|stone}"
 										],
 										[
-											"64\u201366",
-											"{@item Potion of Giant Strength|XDMG} ({@item Potion of Frost Giant Strength|XDMG|frost} or {@item Potion of Stone Giant Strength|XDMG|stone})"
-										],
-										[
-											"67\u201369",
+											"67\u201370",
 											"{@item Potion of Heroism|XDMG}"
 										],
 										[
-											"70\u201372",
+											"71\u201372",
 											"{@item Potion of Invulnerability|XDMG}"
 										],
 										[
-											"73\u201375",
+											"73\u201376",
 											"{@item Ring of Protection|XDMG}"
 										],
 										[
-											"76\u201378",
+											"77\u201378",
 											"{@item Ring of the Ram|XDMG}"
 										],
 										[
-											"79\u201381",
+											"79\u201380",
 											"{@item +2 Shield|XDMG|Shield, +2}"
 										],
 										[
-											"82\u201384",
+											"81\u201382",
 											"{@item Shield of Missile Attraction|XDMG}"
+										],
+										[
+											"83\u201384",
+											"+2 Collars: {@item +2 Spiked Collar|XDMG|Spiked} or {@item +2 Studded Collar|XDMG|Studded}"
 										],
 										[
 											"85\u201386",
@@ -30280,18 +30522,18 @@
 										],
 										[
 											"91\u201392",
-											"{@item Tentacle Rod|XDMG}"
+											"{@item TentacleRod|XDMG}"
 										],
 										[
 											"93\u201394",
 											"{@item Vicious Weapon|XDMG}"
 										],
 										[
-											"95\u201397",
+											"95\u201398",
 											"{@item +2 Weapon|XDMG|Weapon, +2}"
 										],
 										[
-											"98\u201300",
+											"99\u201300",
 											"{@item +2 Wraps of Unarmed Power|XDMG|Wraps of Unarmed Power, +2}"
 										]
 									],
@@ -30318,135 +30560,103 @@
 									],
 									"rows": [
 										[
-											"01\u201303",
-											"{@item +3 Ammunition|XDMG|Ammunition, +3}"
+											"01\u201304",
+											"{@item +3 Ammunition|XDMG|} or {@item Ammunition of Slaying|XDMG}"
 										],
 										[
-											"04\u201306",
-											"{@item Ammunition of Slaying|XDMG}"
+											"05\u201308",
+											"{@item Animated Shield|XDMG}, {@item Shield of the Cavalier|XDMG}, or {@item Spellguard Shield|XDMG}"
 										],
 										[
-											"07\u201309",
-											"{@item Animated Shield|XDMG}"
+											"09\u201312",
+											"{@item +3 Armor|XDMG|Armor, +3}"
 										],
 										[
-											"10\u201312",
-											"{@item +2 Armor|XDMG|Armor, +2}"
+											"13\u201316",
+											"Belt of Giant Strength: {@item Belt of Fire Giant Strength|XDMG|fire}, {@item Belt of Frost Giant Strength|XDMG|frost}, or {@item Belt of Stone Giant Strength|XDMG|stone}"
 										],
 										[
-											"13\u201314",
-											"{@item Belt of Fire Giant Strength|XDMG|Belt of Giant Strength (fire)}"
+											"17\u201320",
+											"{@item Dancing Sword|XDMG}, {@item Scimitar of Speed|XDMG}, or {@item Sword of Sharpness|XDMG}"
 										],
 										[
-											"15\u201317",
-											"{@item Belt of Giant Strength|XDMG} ({@item Belt of Frost Giant Strength|XDMG|frost} or {@item Belt of Stone Giant Strength|XDMG|stone})"
+											"21\u201324",
+											"{@item Demon Armor|XDMG} or {@item Dragon Scale Mail|XDMG}"
 										],
 										[
-											"18\u201319",
-											"{@item Dancing Sword|XDMG}"
+											"25\u201328",
+											"{@item +3 Dragonkin Weapon|XDMG|Dragonkin Weapon, +3}"
 										],
 										[
-											"20\u201322",
-											"{@item Demon Armor|XDMG}"
+											"29\u201332",
+											"{@item Dwarven Plate|XDMG} or {@item Dwarven Thrower|XDMG}"
 										],
 										[
-											"23\u201325",
-											"{@item Dragon Scale Mail|XDMG}"
+											"33\u201336",
+											"{@item Energy Bow|XDMG} or {@item Oathbow|XDMG}"
 										],
 										[
-											"26\u201328",
-											"{@item Dwarven Plate|XDMG}"
-										],
-										[
-											"29\u201331",
-											"{@item Dwarven Thrower|XDMG}"
-										],
-										[
-											"32\u201334",
-											"{@item Energy Bow|XDMG}"
-										],
-										[
-											"35\u201337",
+											"37\u201340",
 											"{@item Enspelled Armor|XDMG} ({@item Enspelled Armor (Level 4)|XDMG|level 4} or {@item Enspelled Armor (Level 5)|XDMG|5} spell)"
 										],
 										[
-											"38\u201340",
+											"41\u201344",
 											"{@item Enspelled Weapon|XDMG} ({@item Enspelled Weapon (Level 4)|XDMG|level 4} or {@item Enspelled Weapon (Level 5)|XDMG|5} spell)"
 										],
 										[
-											"41\u201343",
+											"45\u201348",
 											"{@item Executioner's Axe|XDMG}"
 										],
 										[
-											"44\u201346",
-											"{@item Frost Brand|XDMG}"
+											"49\u201352",
+											"{@item Frost Brand|XDMG} or {@item Nine Lives Stealer|XDMG}"
 										],
 										[
-											"47\u201349",
+											"53\u201356",
 											"{@item Horn of Valhalla, Bronze|XDMG|Horn of Valhalla (bronze)}"
 										],
 										[
-											"50\u201352",
+											"57\u201360",
+											"+3 Druid and/or Ranger Spellcasting Focus: {@item +3 Hunter's Bracers|XDMG|Hunter's Bracers}, {@item +3 Moon Sickle|XDMG|Moon Sickle}, or {@item +3 Wild Staff|XDMG|Wild Staff}"
+										],
+										[
+											"51\u201364",
 											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Strength|XDMG|strength})"
 										],
 										[
-											"53\u201355",
+											"65\u201368",
 											"{@item Lute of Thunderous Thumping|XDMG}"
 										],
 										[
-											"56\u201358",
+											"69\u201372",
 											"{@item Manual of Gainful Exercise|XDMG}"
 										],
 										[
-											"59\u201361",
-											"{@item Nine Lives Stealer|XDMG}"
-										],
-										[
-											"62\u201364",
-											"{@item Oathbow|XDMG}"
-										],
-										[
-											"65\u201368",
+											"73\u201376",
 											"{@item Oil of Sharpness|XDMG}"
 										],
 										[
-											"69\u201372",
+											"77\u201380",
 											"{@item Potion of Cloud Giant Strength|XDMG|Potion of Giant Strength (cloud)}"
 										],
 										[
-											"73\u201375",
-											"{@item Quarterstaff of the Acrobat|XDMG}"
+											"81\u201384",
+											"{@item Quarterstaff of the Acrobat|XDMG} or {@item Thunderous Greatclub|XDMG}"
 										],
 										[
-											"76\u201378",
-											"{@item Scimitar of Speed|XDMG}"
-										],
-										[
-											"79\u201382",
+											"85\u201388",
 											"{@item +3 Shield|XDMG|Shield, +3}"
 										],
 										[
-											"83\u201385",
-											"{@item Shield of the Cavalier|XDMG}"
+											"89\u201392",
+											"+3 Collars: {@item +3 Spiked Collar|XDMG|Spiked} or {@item +3 Studded Collar|XDMG|Studded}"
 										],
 										[
-											"86\u201388",
-											"{@item Spellguard Shield|XDMG}"
-										],
-										[
-											"89\u201391",
-											"{@item Sword of Sharpness|XDMG}"
-										],
-										[
-											"92\u201394",
-											"{@item Thunderous Greatclub|XDMG}"
-										],
-										[
-											"95\u201397",
+											"93\u201396",
 											"{@item +3 Weapon|XDMG|Weapon, +3}"
 										],
 										[
-											"98\u201300",
+											"97\u201300",
 											"{@item +3 Wraps of Unarmed Power|XDMG|Wraps of Unarmed Power, +3}"
 										]
 									],
@@ -30473,75 +30683,75 @@
 									],
 									"rows": [
 										[
-											"01\u201306",
+											"01–10",
 											"{@item +3 Armor|XDMG|Armor, +3}"
 										],
 										[
-											"07\u201312",
+											"11–15",
 											"{@item Armor of Invulnerability|XDMG}"
 										],
 										[
-											"13\u201318",
+											"16–20",
 											"{@item Belt of Cloud Giant Strength|XDMG|Belt of Giant Strength (cloud)}"
 										],
 										[
-											"19\u201321",
+											"21–25",
 											"{@item Belt of Storm Giant Strength|XDMG|Belt of Giant Strength (storm)}"
 										],
 										[
-											"22\u201327",
+											"26–30",
 											"{@item Defender|XDMG}"
 										],
 										[
-											"28\u201333",
-											"{@item Efreeti Chain|XDMG}"
-										],
-										[
-											"34\u201339",
+											"31–35",
 											"{@item Enspelled Armor|XDMG} (level 6, 7, or 8 spell)"
 										],
 										[
-											"40\u201345",
+											"36–40",
 											"{@item Enspelled Weapon|XDMG} (level 6, 7, or 8 spell)"
 										],
 										[
-											"46\u201351",
+											"41–45",
+											"{@item Genie Chain|XDMG}: {@item Dao Chain|XDMG|Dao}, {@item Djinni Chain|XDMG|Djinni}, {@item Efreeti Chain|XDMG|Efreeti}, {@item Marid Chain|XDMG|Marid}"
+										],
+										[
+											"46–50",
 											"{@item Hammer of Thunderbolts|XDMG}"
 										],
 										[
-											"52\u201356",
+											"51–55",
 											"{@item Holy Avenger|XDMG}"
 										],
 										[
-											"57\u201362",
+											"56–60",
 											"{@item Horn of Valhalla, Iron|XDMG|Horn of Valhalla (iron)}"
 										],
 										[
-											"63\u201368",
+											"61–65",
 											"{@item Luck Blade|XDMG}"
 										],
 										[
-											"69\u201372",
+											"66–70",
 											"{@item Moonblade|XDMG}"
 										],
 										[
-											"73\u201378",
+											"71–75",
 											"{@item Plate Armor of Etherealness|XDMG}"
 										],
 										[
-											"79\u201387",
+											"76–85",
 											"{@item Potion of Storm Giant Strength|XDMG|Potion of Giant Strength (storm)}"
 										],
 										[
-											"88\u201390",
+											"86–90",
 											"{@item Rod of Lordly Might|XDMG}"
 										],
 										[
-											"91\u201395",
+											"91–95",
 											"{@item Sword of Answering|XDMG}"
 										],
 										[
-											"96\u201300",
+											"96–00",
 											"{@item Vorpal Sword|XDMG}"
 										]
 									],
@@ -30588,131 +30798,151 @@
 											"{@item Boots of False Tracks|XDMG}"
 										],
 										[
-											"07\u201308",
+											"07\u201310",
+											"{@item Broom of Cleaning|XDMG}"
+										],
+										[
+											"11\u201312",
 											"{@item Candle of the Deep|XDMG}"
 										],
 										[
-											"09\u201310",
+											"13\u201314",
 											"{@item Charlatan's Die|XDMG}"
 										],
 										[
-											"11\u201313",
+											"15\u201316",
 											"{@item Cloak of Many Fashions|XDMG}"
 										],
 										[
-											"14\u201315",
+											"17\u201318",
 											"{@item Clockwork Amulet|XDMG}"
 										],
 										[
-											"16\u201317",
+											"19\u201320",
 											"{@item Ear Horn of Hearing|XDMG}"
 										],
 										[
-											"18\u201319",
+											"21\u201322",
+											"{@item Earring of Message|XDMG}"
+										],
+										[
+											"23\u201326",
+											"{@item Erasable Quill|XDMG}"
+										],
+										[
+											"27\u201328",
 											"{@item Ersatz Eye|XDMG}"
 										],
 										[
-											"20\u201321",
+											"29\u201332",
 											"{@item Heward's Handy Spice Pouch|XDMG}"
 										],
 										[
-											"22\u201323",
+											"33\u201334",
 											"{@item Horn of Silent Alarm|XDMG}"
 										],
 										[
-											"24\u201325",
+											"35\u201336",
 											"{@item Instrument of Illusions|XDMG}"
 										],
 										[
-											"26\u201327",
+											"37\u201338",
 											"{@item Instrument of Scribing|XDMG}"
 										],
 										[
-											"28\u201329",
+											"39\u201342",
 											"{@item Lock of Trickery|XDMG}"
 										],
 										[
-											"30\u201332",
+											"43\u201346",
 											"{@item Moon-Touched Sword|XDMG}"
 										],
 										[
-											"33\u201334",
+											"47\u201348",
 											"{@item Mystery Key|XDMG}"
 										],
 										[
-											"35\u201336",
+											"49\u201350",
 											"{@item Orb of Direction|XDMG}"
 										],
 										[
-											"37\u201338",
+											"51\u201352",
 											"{@item Orb of Time|XDMG}"
 										],
 										[
-											"39\u201340",
+											"53\u201354",
 											"{@item Perfume of Bewitching|XDMG}"
 										],
 										[
-											"41\u201342",
+											"55\u201358",
 											"{@item Pipe of Smoke Monsters|XDMG}"
 										],
 										[
-											"43\u201344",
+											"59\u201360",
 											"{@item Pole of Angling|XDMG}"
 										],
 										[
-											"45\u201346",
+											"61\u201362",
 											"{@item Pole of Collapsing|XDMG}"
 										],
 										[
-											"47\u201352",
+											"63\u201366",
 											"{@item Potion of Climbing|XDMG}"
 										],
 										[
-											"53\u201358",
+											"67\u201368",
 											"{@item Potion of Comprehension|XDMG}"
 										],
 										[
-											"59\u201374",
+											"69\u201372",
 											"{@item Potion of Healing|XDMG}"
 										],
 										[
-											"75\u201376",
+											"73\u201374",
 											"{@item Prosthetic Limb|XDMG}"
 										],
 										[
-											"77\u201378",
-											"{@item Rope of Mending|XDMG}"
+											"75\u201378",
+											"{@item Quill of Studiousness|XDMG}"
 										],
 										[
 											"79\u201380",
-											"{@item Staff of Birdcalls|XDMG}"
+											"{@item Rope of Mending|XDMG}"
 										],
 										[
 											"81\u201382",
-											"{@item Sylvan Talon|XDMG}"
+											"{@item Staff of Birdcalls|XDMG}"
 										],
 										[
 											"83\u201384",
-											"{@item Talking Doll|XDMG}"
+											"{@item Sylvan Talon|XDMG}"
 										],
 										[
 											"85\u201386",
-											"{@item Tankard of Sobriety|XDMG}"
+											"{@item Talking Doll|XDMG}"
 										],
 										[
 											"87\u201390",
+											"{@item Tankard of Plenty|XDMG}"
+										],
+										[
+											"91\u201392",
+											"{@item Tankard of Sobriety|XDMG}"
+										],
+										[
+											"93\u201394",
 											"{@item Veteran's Cane|XDMG}"
 										],
 										[
-											"91\u201393",
+											"95\u201396",
 											"{@item Walloping Ammunition|XDMG}"
 										],
 										[
-											"94\u201396",
+											"97\u201398",
 											"{@item Wand of Conducting|XDMG}"
 										],
 										[
-											"97\u201300",
+											"99\u201300",
 											"{@item Wand of Pyrotechnics|XDMG}"
 										]
 									],
@@ -30743,60 +30973,68 @@
 											"{@item Alchemy Jug|XDMG}"
 										],
 										[
-											"03\u201306",
+											"03\u201304",
 											"{@item +1 Ammunition|XDMG|Ammunition, +1}"
 										],
 										[
-											"07\u201310",
+											"05\u201306",
+											"{@item Arrow of Returning|XDMG}"
+										],
+										[
+											"07\u201308",
 											"{@item Bag of Holding|XDMG}"
 										],
 										[
-											"11\u201312",
+											"09\u201310",
 											"{@item Boots of Elvenkind|XDMG}"
 										],
 										[
-											"13\u201314",
+											"11\u201312",
 											"{@item Boots of Striding and Springing|XDMG}"
 										],
 										[
-											"15\u201316",
+											"13\u201314",
 											"{@item Boots of the Winterlands|XDMG}"
 										],
 										[
-											"17\u201318",
+											"15\u201316",
 											"{@item Broom of Flying|XDMG}"
 										],
 										[
-											"19\u201320",
+											"17\u201318",
 											"{@item Cap of Water Breathing|XDMG}"
 										],
 										[
-											"21\u201322",
+											"19\u201320",
 											"{@item Cloak of Elvenkind|XDMG}"
 										],
 										[
-											"23\u201324",
+											"21\u201322",
 											"{@item Cloak of Protection|XDMG}"
 										],
 										[
-											"25\u201326",
+											"23\u201324",
 											"{@item Cloak of the Manta Ray|XDMG}"
 										],
 										[
-											"27",
+											"25\u201326",
+											"{@item Cold Iron Shavings|XDMG}"
+										],
+										[
+											"27\u201328",
+											"Individual {@item Cold Iron Spike|XDMG} or {@item Cold Iron Spikes|XDMG|10 Pack}"
+										],
+										[
+											"29\u201330",
 											"{@item Decanter of Endless Water|XDMG}"
 										],
 										[
-											"28\u201330",
+											"31\u201332",
 											"{@item Driftglobe|XDMG}"
 										],
 										[
-											"31\u201332",
-											"{@item Dust of Disappearance|XDMG}"
-										],
-										[
 											"33\u201334",
-											"{@item Dust of Dryness|XDMG}"
+											"Dust of {@item Dust of Disappearance|XDMG|Disappearance} or {@item Dust of Dryness|XDMG|Dryness}"
 										],
 										[
 											"35\u201336",
@@ -30808,107 +31046,127 @@
 										],
 										[
 											"39\u201340",
-											"{@item Eyes of Minute Seeing|XDMG}"
+											"{@item Explorer's Machete|XDMG}"
 										],
 										[
 											"41\u201342",
-											"{@item Eyes of the Eagle|XDMG}"
+											"{@item Eyes of Minute Seeing|XDMG}"
 										],
 										[
 											"43\u201344",
-											"{@item Gloves of Missile Snaring|XDMG}"
+											"{@item Eyes of the Eagle|XDMG}"
 										],
 										[
 											"45\u201346",
-											"{@item Gloves of Swimming and Climbing|XDMG}"
+											"{@item Fairy Dust|XDMG}"
 										],
 										[
 											"47\u201348",
-											"{@item Gloves of Thievery|XDMG}"
+											"{@item Gloves of Missile Snaring|XDMG}"
 										],
 										[
 											"49\u201350",
+											"{@item Gloves of Swimming and Climbing|XDMG}"
+										],
+										[
+											"51\u201352",
+											"{@item Gloves of Thievery|XDMG}"
+										],
+										[
+											"53\u201354",
 											"{@item Goggles of Night|XDMG}"
 										],
 										[
-											"51",
+											"55\u201356",
 											"{@item Hag Eye|XDMG}"
 										],
 										[
-											"52\u201354",
+											"57\u201358",
 											"{@item Helm of Comprehending Languages|XDMG}"
 										],
 										[
-											"55",
+											"59\u201360",
 											"{@item Immovable Rod|XDMG}"
 										],
 										[
-											"56\u201357",
+											"61\u201362",
 											"{@item Instrument of the Bards|XDMG} ({@item Instrument of the Bards, Doss Lute|XDMG|Doss lute}, {@item Instrument of the Bards, Fochlucan Bandore|XDMG|Fochlucan bandore}, or {@item Instrument of the Bards, Mac-Fuirmidh Cittern|XDMG|Mac-Fuirmidh cittern})"
 										],
 										[
-											"58\u201359",
+											"63\u201364",
 											"{@item Lantern of Revealing|XDMG}"
 										],
 										[
-											"60\u201361",
+											"65\u201366",
 											"{@item Nature's Mantle|XDMG}"
 										],
 										[
-											"62\u201363",
+											"67\u201368",
 											"{@item Oil of Slipperiness|XDMG}"
 										],
 										[
-											"64\u201365",
+											"69\u201370",
 											"{@item Pipes of Haunting|XDMG}"
 										],
 										[
-											"66\u201367",
+											"71\u201372",
 											"{@item Pipes of the Sewers|XDMG}"
 										],
 										[
-											"68\u201371",
+											"73\u201374",
 											"{@item Potion of Growth|XDMG}"
 										],
 										[
-											"72\u201380",
+											"75\u201376",
 											"{@item Potion of Greater Healing|XDMG|Potion of Healing (greater)}"
 										],
 										[
-											"81\u201384",
+											"77\u201378",
 											"{@item Potion of Water Breathing|XDMG}"
 										],
 										[
-											"85\u201386",
+											"79\u201380",
 											"{@item Quaal's Feather Token|XDMG} ({@item Quaal's Feather Token, Anchor|XDMG|anchor}, {@item Quaal's Feather Token, Fan|XDMG|fan}, or {@item Quaal's Feather Token, Tree|XDMG|tree})"
 										],
 										[
-											"87\u201388",
-											"{@item Ring of Jumping|XDMG}"
+											"81\u201382",
+											"Ring of {@item Ring of Jumping|XDMG|Jumping} or {@item Ring of Swimming|XDMG|Swimming}"
 										],
 										[
-											"89\u201390",
-											"{@item Ring of Swimming|XDMG}"
+											"83\u201384",
+											"Ring of {@item Ring of Shadows|XDMG|Shadows} or {@item Ring of Warmth|XDMG|Warmth}"
 										],
 										[
-											"91\u201392",
-											"{@item Ring of Warmth|XDMG}"
-										],
-										[
-											"93\u201394",
+											"85\u201386",
 											"{@item Robe of Useful Items|XDMG}"
 										],
 										[
-											"95\u201396",
+											"87\u201388",
 											"{@item Rope of Climbing|XDMG}"
 										],
 										[
-											"97\u201398",
+											"89\u201390",
+											"{@item Shadow Ink|XDMG}"
+										],
+										[
+											"91\u201392",
+											"{@item Shields of Corvids|XDMG}"
+										],
+										[
+											"93\u201394",
+											"{@item Sketchy Quill|XDMG|Sketchy} or {@item Speedy Quill|XDMG|Speedy} Quill"
+										],
+										[
+											"95\u201396",
 											"{@item Stone of Good Luck|XDMG}"
 										],
 										[
-											"99\u201300",
+											"97\u201398",
 											"{@item Wand of Secrets|XDMG}"
+										],
+										[
+											"99\u201300",
+											"{@item +1 Wild Staff|XDMG|Wild Staff, +1}"
 										]
 									],
 									"data": {
@@ -31002,32 +31260,36 @@
 											"{@item Potion of Gaseous Form|XDMG}"
 										],
 										[
-											"69\u201376",
+											"69\u201372",
 											"{@item Potion of Superior Healing|XDMG|Potion of Healing (superior)}"
 										],
 										[
-											"77\u201380",
+											"73\u201376",
 											"{@item Quaal's Feather Token|XDMG} ({@item Quaal's Feather Token, Bird|XDMG|bird}, {@item Quaal's Feather Token, Swan Boat|XDMG|swan boat}, or {@item Quaal's Feather Token, Whip|XDMG|whip})"
 										],
 										[
+											"77\u201380",
+											"{@item Quill of the Dead|XDMG}"
+										],
+										[
 											"81\u201384",
-											"{@item Ring of Evasion|XDMG}"
+											"Ring of {@item Ring of Evasion|XDMG|Evasion} or {@item Ring of Free Action|XDMG|Free Action}"
 										],
 										[
 											"85\u201388",
-											"{@item Ring of Free Action|XDMG}"
-										],
-										[
-											"89\u201392",
 											"{@item Rope of Entanglement|XDMG}"
 										],
 										[
-											"93\u201396",
+											"89\u201392",
 											"{@item Staff of Healing|XDMG}"
 										],
 										[
-											"97\u201300",
+											"93\u201396",
 											"{@item Wand of Enemy Detection|XDMG}"
+										],
+										[
+											"97\u201300",
+											"{@item +2 Wild Staff|XDMG|Wild Staff, +2}"
 										]
 									],
 									"data": {
@@ -31053,60 +31315,68 @@
 									],
 									"rows": [
 										[
-											"01\u201307",
+											"01\u201305",
 											"{@item +3 Ammunition|XDMG|Ammunition, +3}"
 										],
 										[
-											"08\u201314",
+											"06\u201311",
 											"{@item Bag of Devouring|XDMG}"
 										],
 										[
-											"15\u201321",
+											"12\u201321",
 											"{@item Carpet of Flying|XDMG}"
 										],
 										[
-											"22\u201328",
+											"22\u201327",
 											"{@item Enspelled Weapon|XDMG} ({@item Enspelled Weapon (Level 4)|XDMG|level 4} or {@item Enspelled Weapon (Level 5)|XDMG|5} spell)"
 										],
 										[
-											"29\u201335",
+											"28\u201332",
 											"{@item Horseshoes of a Zephyr|XDMG}"
 										],
 										[
-											"36\u201342",
+											"33\u201338",
 											"{@item Instrument of the Bards, Anstruth Harp|XDMG|Instrument of the Bards (Anstruth harp)}"
 										],
 										[
-											"43\u201349",
+											"39\u201344",
 											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Agility|XDMG|agility})"
 										],
 										[
-											"50\u201356",
+											"45\u201350",
 											"{@item Lute of Thunderous Thumping|XDMG}"
 										],
 										[
-											"57\u201363",
+											"51\u201356",
 											"{@item Manual of Quickness of Action|XDMG}"
 										],
 										[
-											"64\u201370",
+											"57\u201362",
 											"{@item Nolzur's Marvelous Pigments|XDMG}"
 										],
 										[
-											"71\u201377",
+											"63\u201368",
 											"{@item Potion of Flying|XDMG}"
 										],
 										[
-											"78\u201386",
+											"69\u201373",
 											"{@item Potion of Supreme Healing|XDMG|Potion of Healing (supreme)}"
 										],
 										[
-											"87\u201393",
+											"74\u201379",
 											"{@item Potion of Speed|XDMG}"
 										],
 										[
-											"94\u201300",
+											"80\u201389",
+											"{@item Raven's Slumber|XDMG}"
+										],
+										[
+											"90\u201395",
 											"{@item Tome of Leadership and Influence|XDMG}"
+										],
+										[
+											"96\u201300",
+											"{@item +3 Wild Staff|XDMG|Wild Staff, +3}"
 										]
 									],
 									"data": {
@@ -31132,27 +31402,27 @@
 									],
 									"rows": [
 										[
-											"01\u201317",
+											"01\u201320",
 											"{@item Enspelled Weapon|XDMG} (level 6, 7, or 8 spell)"
 										],
 										[
-											"18\u201334",
+											"21\u201335",
 											"{@item Instrument of the Bards|XDMG} ({@item Instrument of the Bards, Ollamh Harp|XDMG|Ollamh harp})"
 										],
 										[
-											"35\u201354",
+											"36\u201355",
 											"{@item Sovereign Glue|XDMG}"
 										],
 										[
-											"55\u201370",
+											"56\u201370",
 											"{@item Sphere of Annihilation|XDMG}"
 										],
 										[
-											"71\u201383",
+											"71\u201390",
 											"{@item Talisman of the Sphere|XDMG}"
 										],
 										[
-											"84\u201300",
+											"91\u201300",
 											"{@item Universal Solvent|XDMG}"
 										]
 									],
@@ -31187,32 +31457,36 @@
 									],
 									"rows": [
 										[
-											"01\u201308",
+											"01\u201310",
 											"{@item Ear Horn of Hearing|XDMG}"
 										],
 										[
-											"09\u201328",
+											"11\u201320",
 											"{@item Potion of Healing|XDMG}"
 										],
 										[
-											"29\u201336",
+											"21\u201330",
 											"{@item Pot of Awakening|XDMG}"
 										],
 										[
-											"37\u201344",
+											"31\u201340",
 											"{@item Ruby of the War Mage|XDMG}"
 										],
 										[
-											"45\u201352",
+											"41\u201350",
 											"{@item Shield of Expression|XDMG}"
 										],
 										[
-											"53\u201360",
+											"51\u201360",
 											"{@item Smoldering Armor|XDMG}"
 										],
 										[
-											"61\u201380",
-											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Cantrip)|XDMG|cantrip} or {@item Spell Scroll (Level 1)|XDMG|level 1} spell)"
+											"61\u201370",
+											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Cantrip)|XDMG|cantrip})"
+										],
+										[
+											"71\u201380",
+											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 1)|XDMG|level 1} spell)"
 										],
 										[
 											"81\u201390",
@@ -31247,63 +31521,75 @@
 									"rows": [
 										[
 											"01\u201305",
-											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Cantrip)|XDMG|cantrip} or {@item Enspelled Staff (Level 1)|XDMG|level 1} spell)"
+											"{@item +1 Armor|XDMG|Armor, +1}"
 										],
 										[
 											"06\u201310",
-											"{@item Keoghtom's Ointment|XDMG}"
+											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Cantrip)|XDMG|cantrip})"
 										],
 										[
 											"11\u201315",
-											"{@item Mariner's Armor|XDMG}"
+											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 1)|XDMG|level 1} spell)"
 										],
 										[
 											"16\u201320",
-											"{@item Nature's Mantle|XDMG}"
+											"{@item Keoghtom's Ointment|XDMG}"
 										],
 										[
 											"21\u201325",
-											"{@item Pearl of Power|XDMG}"
+											"{@item Mariner's Armor|XDMG}"
 										],
 										[
 											"26\u201330",
-											"{@item Periapt of Health|XDMG}"
+											"{@item +1 Moon Sickle|XDMG|Moon Sickle, +1}"
 										],
 										[
 											"31\u201335",
-											"{@item Periapt of Wound Closure|XDMG}"
+											"{@item Nature's Mantle|XDMG}"
 										],
 										[
 											"36\u201340",
+											"{@item Pearl of Power|XDMG}"
+										],
+										[
+											"41\u201345",
+											"{@item Periapt of Health|XDMG}"
+										],
+										[
+											"46\u201350",
+											"{@item Periapt of Wound Closure|XDMG}"
+										],
+										[
+											"51\u201355",
 											"{@item Potion of Animal Friendship|XDMG}"
 										],
 										[
-											"41\u201355",
+											"56\u201360",
 											"{@item Potion of Greater Healing|XDMG|Potion of Healing (greater)}"
 										],
 										[
-											"56\u201360",
+											"61\u201365",
 											"{@item Potion of Resistance|XDMG}"
 										],
 										[
-											"61\u201365",
+											"66\u201370",
 											"{@item Ring of Water Walking|XDMG}"
 										],
 										[
-											"66\u201370",
+											"71\u201375",
 											"{@item Sending Stones|XDMG}"
 										],
 										[
-											"71\u201380",
-											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 2)|XDMG|level 2} or {@item Spell Scroll (Level 3)|XDMG|level 3} spell)"
+											"76\u201380",
+											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 2)|XDMG|level 2} spell)"
 										],
 										[
 											"81\u201385",
-											"{@item Staff of the Adder|XDMG}"
+											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 3)|XDMG|level 3} spell)"
 										],
 										[
 											"86\u201390",
-											"{@item Staff of the Python|XDMG}"
+											"Staff of the {@item Staff of the Adder|XDMG|Adder} or {@item Staff of the Python|XDMG|Python}"
 										],
 										[
 											"91\u201395",
@@ -31337,119 +31623,99 @@
 									],
 									"rows": [
 										[
-											"01\u201303",
+											"01\u201304",
 											"{@item Amulet of Health|XDMG}"
 										],
 										[
-											"04\u201307",
-											"{@item +1 Armor|XDMG|Armor, +1}"
+											"05\u201308",
+											"{@item +2 Armor|XDMG|Armor, +2}"
 										],
 										[
-											"08\u201309",
+											"09\u201312",
 											"{@item Bowl of Commanding Water Elementals|XDMG}"
 										],
 										[
-											"10\u201311",
+											"13\u201316",
 											"{@item Brazier of Commanding Fire Elementals|XDMG}"
 										],
 										[
-											"12\u201313",
+											"17\u201320",
 											"{@item Censer of Controlling Air Elementals|XDMG}"
 										],
 										[
-											"14\u201316",
+											"21\u201324",
 											"{@item Elixir of Health|XDMG}"
 										],
 										[
-											"17\u201319",
+											"25\u201328",
 											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 2)|XDMG|level 2} or {@item Enspelled Staff (Level 3)|XDMG|3} spell)"
 										],
 										[
-											"20\u201322",
+											"29\u201332",
 											"{@item Horn of Blasting|XDMG}"
 										],
 										[
-											"23\u201325",
+											"33\u201336",
 											"{@item Horn of Valhalla|XDMG} ({@item Horn of Valhalla, Brass|XDMG|brass} or {@item Horn of Valhalla, Silver|XDMG|silver})"
 										],
 										[
-											"26\u201328",
+											"37\u201340",
 											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Reserve|XDMG|reserve} or {@item Ioun Stone, Sustenance|XDMG|sustenance})"
 										],
 										[
-											"29\u201331",
-											"{@item Mace of Disruption|XDMG}"
+											"41\u201344",
+											"Mace of {@item Mace of Disruption|XDMG|Disruption}, {@item Mace of Smiting|XDMG|Smiting}, or {@item Mace of Terror|XDMG|Terror}"
 										],
 										[
-											"32\u201334",
-											"{@item Mace of Smiting|XDMG}"
+											"45\u201348",
+											"{@item +2 Moon Sickle|XDMG|Moon Sickle, +2}"
 										],
 										[
-											"35\u201337",
-											"{@item Mace of Terror|XDMG}"
-										],
-										[
-											"38\u201340",
+											"49\u201352",
 											"{@item Necklace of Prayer Beads|XDMG}"
 										],
 										[
-											"41\u201343",
+											"53\u201356",
 											"{@item Periapt of Proof against Poison|XDMG}"
 										],
 										[
-											"44\u201351",
+											"57\u201360",
 											"{@item Potion of Superior Healing|XDMG|Potion of Healing (superior)}"
 										],
 										[
-											"52\u201354",
-											"{@item Ring of Animal Influence|XDMG}"
+											"61\u201364",
+											"Ring of {@item Ring of Animal Influence|XDMG|Animal Influence}, {@item Ring of Resistance|XDMG|Resistance}, or {@item Ring of Spell Storing|XDMG|Spell Storing}"
 										],
 										[
-											"55\u201358",
-											"{@item Ring of Resistance|XDMG}"
-										],
-										[
-											"59\u201361",
-											"{@item Ring of Spell Storing|XDMG}"
-										],
-										[
-											"62\u201365",
+											"65\u201368",
 											"{@item Scroll of Protection|XDMG}"
 										],
 										[
-											"66\u201373",
+											"69\u201372",
 											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 4)|XDMG|level 4} or {@item Spell Scroll (Level 5)|XDMG|level 5} spell)"
 										],
 										[
-											"74\u201376",
+											"73\u201376",
 											"{@item Staff of Charming|XDMG}"
 										],
 										[
-											"77\u201379",
-											"{@item Staff of Healing|XDMG}"
+											"77\u201380",
+											"Staff of {@item Staff of Healing|XDMG|Healing} or {@item Staff of Withering|XDMG|Withering}"
 										],
 										[
-											"80\u201382",
-											"{@item Staff of Swarming Insects|XDMG}"
+											"81\u201384",
+											"Staff of {@item Staff of Swarming Insects|XDMG|Swarming Insects} or {@item Staff of the Woodlands|XDMG|the Woodlands}"
 										],
 										[
-											"83\u201385",
-											"{@item Staff of the Woodlands|XDMG}"
-										],
-										[
-											"86\u201388",
-											"{@item Staff of Withering|XDMG}"
-										],
-										[
-											"89\u201390",
+											"85\u201388",
 											"{@item Stone of Controlling Earth Elementals|XDMG}"
 										],
 										[
-											"91\u201393",
+											"89\u201392",
 											"{@item Tentacle Rod|XDMG}"
 										],
 										[
-											"94\u201396",
+											"93\u201396",
 											"{@item Wand of Paralysis|XDMG}"
 										],
 										[
@@ -31481,7 +31747,7 @@
 									"rows": [
 										[
 											"01\u201305",
-											"{@item +2 Armor|XDMG|Armor, +2}"
+											"{@item +3 Armor|XDMG|Armor, +3}"
 										],
 										[
 											"06\u201310",
@@ -31493,34 +31759,42 @@
 										],
 										[
 											"16\u201320",
-											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 4)|XDMG|level 4} or {@item Enspelled Staff (Level 5)|XDMG|5} spell)"
+											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 4)|XDMG|level 4} spell)"
 										],
 										[
 											"21\u201325",
-											"{@item Horn of Valhalla, Bronze|XDMG|Horn of Valhalla (bronze)}"
+											"{@item Enspelled Staff|XDMG} ({@item Enspelled Staff (Level 5)|XDMG|5} spell)"
 										],
 										[
 											"26\u201330",
-											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Insight|XDMG|insight})"
+											"{@item Horn of Valhalla, Bronze|XDMG|Horn of Valhalla (bronze)}"
 										],
 										[
 											"31\u201335",
+											"{@item Ioun Stone|XDMG} ({@item Ioun Stone, Insight|XDMG|insight})"
+										],
+										[
+											"36\u201340",
 											"{@item Manual of Bodily Health|XDMG}"
 										],
 										[
-											"36\u201343",
+											"41\u201345",
+											"{@item +3 Moon Sickle|XDMG|Moon Sickle, +3}"
+										],
+										[
+											"46\u201350",
 											"{@item Potion of Supreme Healing|XDMG|Potion of Healing (supreme)}"
 										],
 										[
-											"44\u201350",
+											"51\u201355",
 											"{@item Potion of Vitality|XDMG}"
 										],
 										[
-											"51\u201355",
+											"56\u201360",
 											"{@item Rod of Alertness|XDMG}"
 										],
 										[
-											"56\u201365",
+											"61\u201365",
 											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 6)|XDMG|level 6}, {@item Spell Scroll (Level 7)|XDMG|level 7}, or {@item Spell Scroll (Level 8)|XDMG|level 8} spell)"
 										],
 										[
@@ -31575,39 +31849,35 @@
 									],
 									"rows": [
 										[
-											"01\u201308",
+											"01\u201310",
 											"{@item Armor of Invulnerability|XDMG}"
 										],
 										[
-											"09\u201318",
-											"{@item +3 Armor|XDMG|Armor, +3}"
-										],
-										[
-											"19\u201327",
+											"11\u201320",
 											"{@item Enspelled Staff|XDMG} (level 6, 7, or 8 spell)"
 										],
 										[
-											"28\u201336",
+											"21\u201330",
 											"{@item Holy Avenger|XDMG}"
 										],
 										[
-											"37\u201345",
+											"31\u201340",
 											"{@item Horn of Valhalla, Iron|XDMG|Horn of Valhalla (iron)}"
 										],
 										[
-											"46\u201354",
+											"41\u201350",
 											"{@item Rod of Resurrection|XDMG}"
 										],
 										[
-											"55\u201363",
+											"51\u201360",
 											"{@item Scarab of Protection|XDMG}"
 										],
 										[
-											"64\u201372",
+											"61\u201370",
 											"{@item Scroll of Titan Summoning|XDMG}"
 										],
 										[
-											"73\u201380",
+											"71\u201380",
 											"{@item Spell Scroll|XDMG} ({@item Spell Scroll (Level 9)|XDMG|level 9} spell)"
 										],
 										[

@@ -8,7 +8,19 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"An ability check is a {@variantrule D20 Test|XPHB} that represents using one of the six abilities\u2014or a specific skill associated with an ability\u2014to overcome a challenge."
+				"An ability check is a {@variantrule D20 Test|XPHB} that represents using one of the six abilities\u2014or a specific skill associated with an ability\u2014to overcome a challenge.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Contested Rolls",
+							"entries": [
+								"Contested Rolls are ability checks made by you and another creature against one another and may also utilize skill proficiency if a DM asks for it. Who ever gets the highest roll will get the effect they're seeking or gets to avoid the effect being saught after, dependent on the situation that triggered the contest."
+							]
+						}
+					]
+				}
 			]
 		},
 		{
@@ -30,22 +42,24 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"On your turn, you can take one action. Choose which action to take from those below or from the special actions provided by your features. These actions are defined elsewhere in this glossary:",
+				"On your turn, you can take one action. Choose which action to take from those below or from the special actions provided by your features. These actions are defined elsewhere in this glossary and some may be used as a {@variantrule Bonus Action|XPHB} instead.",
 				{
 					"type": "list",
 					"style": "list-hang-notitle",
-					"columns": 4,
+					"columns": 5,
 					"items": [
 						"{@action Attack|XPHB}",
-						"{@action Dodge|XPHB}",
 						"{@action Dash|XPHB}",
-						"{@action Help|XPHB}",
 						"{@action Disengage|XPHB}",
+						"{@action Dodge|XPHB}",
+						"{@action Grapple [Unarmed Attack]|XPHB|Grapple}",
+						"{@action Help|XPHB}",
 						"{@action Hide|XPHB}",
 						"{@action Influence|XPHB}",
 						"{@action Magic|XPHB}",
 						"{@action Ready|XPHB}",
 						"{@action Search|XPHB}",
+						"{@action Shove [Unarmed Attack]|XPHB|Shove}",
 						"{@action Study|XPHB}",
 						"{@action Utilize|XPHB}"
 					]
@@ -82,6 +96,22 @@
 					"entries": [
 						"This option makes it easier for melee combatants to harry each other with opportunity attacks.",
 						"When a creature makes a melee attack, it can also mark its target. Until the end of the attacker's next turn, any opportunity attack it makes against the marked target has advantage. The opportunity attack doesn't expend the attacker's reaction, but the attacker can't make the attack if anything, such as the {@condition incapacitated} condition or the {@spell shocking grasp} spell, is preventing it from taking reactions. The attacker is limited to one opportunity attack per turn."
+					]
+				},
+				{
+					"name": "Move Through a Hostile's Space",
+					"type": "entries",
+					"entries": [
+						"When it comes to moving through a creature's space, it is often only allowed when moving through an ally's space, however, there are some options when it comes to moving through a hostile creature's space. In order to do so, you will need to succeed on a contested roll, have a minimum of 10 feet of movement available to do so, and use your Action to do so.",
+						"You can run through a hostile creature's space in one of the following ways:",
+						{
+							"type": "list",
+							"items": [
+								"Overrun - you make a Strength ({@skill Athletics}) check",
+								"Tumble - you make a Dexterity ({@skill Acrobatics}) check"
+							]
+						},
+						"The target can use either Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) to prevent you from moving through. When you succeed on the check by beating their check, you can move through the hostile creature's space once during that turn while the target maintains their position. If you're successful by only meeting their check, then you risk getting shoved aside 5 feet next to the intended space behind the creature and/or landing prone on the space right behind them."
 					]
 				},
 				{
@@ -292,7 +322,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"An attack roll is a {@variantrule D20 Test|XPHB} that represents making an attack with a weapon, an {@variantrule Unarmed Strike|XPHB}, or a spell."
+				"An attack roll is a {@variantrule D20 Test|XPHB} that represents making an attack with a weapon, an {@variantrule Unarmed Attack|XPHB}, or a spell."
 			]
 		},
 		{
@@ -315,6 +345,58 @@
 			"ruleType": "C",
 			"entries": [
 				"Some magic items require a creature to form a bond\u2014called Attunement\u2014with them before the creature can use an item's magical properties. A creature can have Attunement with no more than three magic items at a time."
+			]
+		},
+		{
+			"name": "Attunement: Tattoos",
+			"source": "AU",
+			"page": 151,
+			"ruleType": "O",
+			"entries": [
+				"When attuning to a magical tattoo, you only have one opportunity to do so, unlike with any other magical item. If you choose to, or required to, attune to a magical tattoo, you must do so during the tattooing process or risk losing out on all of its intended effects for the base enchanted ink property only. This is because the act of getting the tattoo is part of the act of connecting with its magic and having that ingrained within you. If you miss out on that intention, that magic is unable to connect with you and you lose the ability to attune to it at a later time."
+			]
+		},
+		{
+			"name": "Attuning to Players",
+			"source": "XDMG",
+			"page": 216,
+			"ruleType": "V",
+			"entries": [
+				"In order to address the balance between the number of items players can attune to in comparison to the amount of magical items that requires attunement, an item can Attune to the Player instead.",
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "How Many Items can Attune to the Player?",
+							"entry": "It is recommended that only 1 item can attune to a player, without it using a player's attunement slot, with a maximum of 3, at your discretion."
+						},
+						{
+							"type": "item",
+							"name": "How many characters can an Item attune to?",
+							"entry": "Only 1. If you let an item attune to multiple characters, it should be based on shared environment, situations, etc. For example, the entire party or the immediate members of a family, etc. If this option is utilized, it should be noted that this would count for each individual character's One Item attuned to them."
+						},
+						{
+							"type": "item",
+							"name": "Which Items can Attune to Characters?",
+							"entries": [
+								"Items that can attune to characters should meet at least one of the following criterias. It can also be expanded on if you so choose.",
+								{
+									"type": "list",
+									"items": [
+										"The item is an {@filter Artifact|items|type=|rarity=artifact}.",
+										"The item has {@filter Sentience|items|type=|miscellaneous=sentient;!reprinted}.",
+										"It is an {@filter Evolving Item|items|type=|property=evolving item} that has reached its final form.",
+										"It is a {@filter Very Rare|items|type=|rarity=!none;!common;!uncommon;!rare;!artifact;!varies;!unknown;!unknown (magic);!other} or rarer magical item of significance that would benefit all party members, regardless of remaining attunement slots.",
+										"It is a magical item that you (via NPC) want to gift to a player for reasons of your choosing."
+									]
+								},
+								"Additionally, if an item is gifted or granted to a player from a Divine Being or an extremely powerful one, such as one you would make a pact to, that item's attunement to it should not be necessary."
+							]
+						}
+					]
+				}
 			]
 		},
 		{
@@ -642,7 +724,7 @@
 				{
 					"type": "list",
 					"style": "list-hang-notitle",
-					"columns": 3,
+					"columns": 4,
 					"items": [
 						"{@condition Blinded|XPHB}",
 						"{@condition Charmed|XPHB}",
@@ -650,6 +732,7 @@
 						"{@condition Exhaustion|XPHB}",
 						"{@condition Frightened|XPHB}",
 						"{@condition Grappled|XPHB}",
+						"{@condition Hidden|XPHB}",
 						"{@condition Incapacitated|XPHB}",
 						"{@condition Invisible|XPHB}",
 						"{@condition Paralyzed|XPHB}",
@@ -1073,7 +1156,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A creature or an object that has a damage threshold has {@variantrule Immunity|XPHB} to all damage unless it takes an amount of damage from a single attack or effect equal to or greater than its damage threshold, in which case it takes that entire instance of damage. Any damage that fails to meet or exceed the damage threshold is superficial and doesn't reduce {@variantrule Hit Points|XPHB}. For example, if an object has a damage threshold of 10, the object takes no damage if 9 damage is dealt to it, since that damage fails to exceed the threshold. If the same object is dealt 11 damage, it takes all of that damage."
+				"A creature or an object that has a damage threshold has {@variantrule Immunity|XPHB} to all damage unless it takes an amount of damage from a single attack or effect equal to or greater than its damage threshold, in which case it takes that entire instance of damage. Any damage that fails to meet or exceed the damage threshold is superficial and doesn't reduce {@variantrule Hit Points|XPHB}. For example, if an object has a damage threshold of 10, the object takes no damage if 9 damage is dealt to it, since that damage fails to exceed the threshold. If the same object is dealt 11 damage, it takes all 11 points of damage."
 			]
 		},
 		{
@@ -1161,7 +1244,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"An area of Darkness is {@variantrule Heavily Obscured|XPHB}."
+				"An area of Darkness is {@variantrule Heavily Obscured|XPHB}. It does not require anything in the environment to obscure vision other than the lack of light."
 			]
 		},
 		{
@@ -1243,7 +1326,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"An area with Dim Light is {@variantrule Lightly Obscured|XPHB}."
+				"An area with Dim Light is {@variantrule Lightly Obscured|XPHB}. It does not require anything in the environment to obscure vision other than low light."
 			]
 		},
 		{
@@ -5616,6 +5699,16 @@
 				"A feat represents a talent or an area of expertise that gives a character special capabilities. It embodies training, experience, and abilities beyond what a class provides.",
 				"At certain levels, your class gives you the Ability Score Improvement feature. Using the optional feats rule, you can forgo taking that feature to take a feat of your choice instead. You can take each feat only once, unless the feat's description says otherwise.",
 				"You must meet any prerequisite specified in a feat to take that feat. If you ever lose a feat's prerequisite, you can't use that feat until you regain the prerequisite. For example, the Grappler feat requires you to have a Strength of 13 or higher. If your Strength is reduced below 13 somehow\u2014perhaps by a withering curse\u2014you can't benefit from the Grappler feat until your Strength is restored.",
+				"Additionally, you have the additional option of gaining Ability Score increases if the feat does not already come with one, however this is not the case with the {@feat Skilled} feat. The following is a recommended guideline to determine which ability gains the +1 bonus, however, the DM has the final say as to how this process is handled.",
+				{
+					"type": "list",
+					"items": [
+						"If the feat is related to spellcasting, the +1 bonus may go to Intelligence, Wisdom, 0r Charisma.",
+						"If the feat is purely martial based, the +1 bonus may go to Strength, Dexterity, or Constitution.",
+						"If the feat is general, such as the {@feat Resilient} feat, the +1 bonus may go to any ability.",
+						"If the feat focuses on a specific skill or ability, or is not purely spellcasting or purely martial based while still being specific in nature, the +1 bonus may go to the ability that best fits the feat in question."
+					]
+				},
 				"See the {@5etools Feats section|feats.html} for more information."
 			]
 		},
@@ -5737,7 +5830,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A creature can grapple another creature. Characters typically grapple by using an {@variantrule Unarmed Strike|XPHB}. Many {@variantrule Monster|XPHB|monsters} have special attacks that allow them to quickly grapple prey. However a grapple is initiated, it follows these rules.",
+				"A creature can grapple another creature. Characters typically grapple by using an {@variantrule Unarmed Attack|XPHB}. Many {@variantrule Monster|XPHB|monsters} have special attacks that allow them to quickly grapple prey. However a grapple is initiated, it follows these rules.",
 				{
 					"type": "entries",
 					"entries": [
@@ -5873,7 +5966,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"You have the {@condition Blinded|XPHB} condition while trying to see something in a Heavily Obscured space."
+				"You have the {@condition Blinded|XPHB} condition while trying to see something in a Heavily Obscured space. This requires something in the environment that impacts vision, such as large plumes of smoke, when light is not a factor."
 			]
 		},
 		{
@@ -6544,7 +6637,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"You have {@variantrule Disadvantage|XPHB} on Wisdom ({@skill Perception|XPHB}) checks to see something in a Lightly Obscured space."
+				"You have {@variantrule Disadvantage|XPHB} on Wisdom ({@skill Perception|XPHB}) checks to see something in a Lightly Obscured space. This requires something in the environment that impacts vision, such as rainfall, when light is not a factor."
 			]
 		},
 		{
@@ -6580,7 +6673,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A Long Rest is a period of extended downtime\u2014at least 8 hours\u2014available to any creature. During a Long Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch.",
+				"A Long Rest is a period of extended downtime available to any creature. During a Long Rest, you sleep for a minimum of 6 hours, with the option to perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch.",
 				"During sleep, you have the {@condition Unconscious|XPHB} condition. After you finish a Long Rest, you must wait at least 16 hours before starting another one.",
 				{
 					"type": "entries",
@@ -6589,39 +6682,39 @@
 							"type": "entries",
 							"name": "Benefits of the Rest",
 							"entries": [
-								"To start a Long Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}. When you finish the rest, you gain the following benefits:"
-							]
-						},
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
+								"To start a Long Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}. When you finish the rest, you gain the following benefits:",
 								{
-									"type": "item",
-									"name": "Regain All HP",
-									"entries": [
-										"You regain all lost {@variantrule Hit Points|XPHB} and all spent {@variantrule Hit Point Dice|XPHB}. If your Hit Point maximum was reduced, it returns to normal."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Ability Scores Restored",
-									"entries": [
-										"If any of your ability scores were reduced, they return to normal."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Exhaustion Reduced",
-									"entries": [
-										"If you have the {@condition Exhaustion|XPHB} condition, its level decreases by 1."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Special Feature",
-									"entries": [
-										"Some features are recharged by a Long Rest. If you have such a feature, it recharges in the way specified in its description."
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										{
+											"type": "item",
+											"name": "Regain All HP",
+											"entries": [
+												"You regain all lost {@variantrule Hit Points|XPHB} and all spent {@variantrule Hit Point Dice|XPHB}. If your Hit Point maximum was reduced, it returns to normal."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Ability Scores Restored",
+											"entries": [
+												"If any of your ability scores were reduced, they return to normal."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Exhaustion Reduced",
+											"entries": [
+												"If you have the {@condition Exhaustion|XPHB} condition, its level decreases by 1."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Special Feature",
+											"entries": [
+												"Some features are recharged by a Long Rest. If you have such a feature, it recharges in the way specified in its description."
+											]
+										}
 									]
 								}
 							]
@@ -6633,22 +6726,22 @@
 									"type": "entries",
 									"name": "Interrupting the Rest",
 									"entries": [
-										"A Long Rest is stopped by the following interruptions:"
+										"A Long Rest is stopped by the following interruptions:",
+										{
+											"type": "list",
+											"items": [
+												"Rolling {@variantrule Initiative|XPHB}",
+												"Casting a spell other than a cantrip",
+												"Taking any damage.",
+												"1 hour of walking or other physical exertion."
+											]
+										},
+										"If you rested at least 1 hour before the interruption you gain the benefits of a {@variantrule Short Rest|XPHB}.",
+										"You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish."
 									]
 								}
 							]
-						},
-						{
-							"type": "list",
-							"items": [
-								"Rolling {@variantrule Initiative|XPHB}",
-								"Casting a spell other than a cantrip",
-								"Taking any damage.",
-								"1 hour of walking or other physical exertion."
-							]
-						},
-						"If you rested at least 1 hour before the interruption you gain the benefits of a {@variantrule Short Rest|XPHB}.",
-						"You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish."
+						}
 					]
 				}
 			]
@@ -6892,6 +6985,48 @@
 					"name": "Curing Madness",
 					"entries": [
 						"A {@spell calm emotions} spell can suppress the effects of madness, while a {@spell lesser restoration} spell can rid a character of a short-term or long-term madness. Depending on the source of the madness, {@spell remove curse} or {@spell dispel evil and good||dispel evil} might also prove effective. A {@spell greater restoration} spell or more powerful magic is required to rid a character of indefinite madness."
+					]
+				}
+			]
+		},
+		{
+			"name": "Magic Items",
+			"source": "XDMG",
+			"page": 216,
+			"ruleType": "O",
+			"entries": [
+				"Rules for {@book identifying|XPHB|6|Identifying a Magic Item}, {@book attuning to|XPHB|6|Attunement}, and {@book using|XPHB|6|Wearing and Wielding Items} magic items appear in the {@book Player's Handbook|XPHB}. Additional rules are presented below.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"type": "entries",
+							"name": "Attunement Prerequisites",
+							"entries": [
+								"If a magic item has a class prerequisite, a creature must be a member of that class to attune to the item. If a creature must be a spellcaster to attune to an item, the creature qualifies if it can cast at least one spell using its traits or features, not by using a magic item or the like."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Items Made for Specific Creatures",
+							"entries": [
+								"Magic items that are meant to be worn tend to magically adjust themselves to the wearer. However, you can decide that a magic item doesn't adjust its size to fit any wearer. For example, a particular armorer might make items usable only by folk who are sized and shaped like dwarves."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Unusual Anatomy",
+							"entries": [
+								"Use your discretion to decide whether a creature can wear an item not made for its anatomy. A ring placed on a tentacle might work, but a yuan-ti with a snakelike tail instead of legs can't wear magic boots."
+							]
+						},
+						{
+							"type": "entries",
+							"name": "Paired Items",
+							"entries": [
+								"You can allow exceptions to the rule that paired items must both be worn. For example, a character with only one arm might be able to use a single {@item Gloves of Missile Snaring|XDMG|Glove of Missile Snaring} so long as the matching glove is on their person."
+							]
+						}
 					]
 				}
 			]
@@ -11840,7 +11975,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A Short Rest is a 1-hour period of downtime, during which a creature does nothing more strenuous than reading, talking, eating, or standing watch. To start a Short Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}.",
+				"A Short Rest is a short period of downtime, during which a creature does nothing more strenuous than reading, talking, eating, or standing watch. The duration of a short rest can vary and is at the DM's discretion, ranging from 10 minutes to 1 hour. To start a Short Rest, you must have at least 1 {@variantrule Hit Points|XPHB|Hit Point}.",
 				{
 					"type": "entries",
 					"entries": [
@@ -11848,30 +11983,26 @@
 							"type": "entries",
 							"name": "Benefits of the Rest",
 							"entries": [
-								"When you finish the rest, you gain the following benefits:"
-							]
-						}
-					]
-				},
-				{
-					"type": "entries",
-					"entries": [
-						{
-							"type": "list",
-							"style": "list-hang-notitle",
-							"items": [
+								"When you finish the rest, you gain the following benefits:",
 								{
-									"type": "item",
-									"name": "Spend Hit Point Dice",
-									"entries": [
-										"You can spend one or more of your {@variantrule Hit Point Dice|XPHB} to regain {@variantrule Hit Points|XPHB}. For each {@variantrule Hit Point Dice|XPHB|Hit Point Die} you spend in this way, roll the die and add your Constitution modifier to it. You regain {@variantrule Hit Points|XPHB} equal to the total (minimum of 1 Hit Point). You can decide to spend an additional {@variantrule Hit Point Dice|XPHB|Hit Point Die} after each roll."
-									]
-								},
-								{
-									"type": "item",
-									"name": "Special Feature",
-									"entries": [
-										"Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description."
+									"type": "list",
+									"style": "list-hang-notitle",
+									"items": [
+										{
+											"type": "item",
+											"name": "Spend Hit Point Dice",
+											"entries": [
+												"You can spend one or more of your {@variantrule Hit Point Dice|XPHB} to regain {@variantrule Hit Points|XPHB}. For each {@variantrule Hit Point Dice|XPHB|Hit Point Die} you spend in this way, roll the die and add your Constitution modifier to it. You regain {@variantrule Hit Points|XPHB} equal to the total (minimum of 1 Hit Point). You can decide to spend an additional {@variantrule Hit Point Dice|XPHB|Hit Point Die} after each roll.",
+												"Additionally, a DM may limit the amount of {@variantrule Hit Point Dice|XPHB} rolled based on the duration of the Short Rest."
+											]
+										},
+										{
+											"type": "item",
+											"name": "Special Feature",
+											"entries": [
+												"Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description."
+											]
+										}
 									]
 								}
 							]
@@ -11885,20 +12016,20 @@
 							"type": "entries",
 							"name": "Interrupting the Rest",
 							"entries": [
-								"A Short Rest is stopped by the following interruptions:"
+								"A Short Rest is stopped by the following interruptions:",
+								{
+									"type": "list",
+									"items": [
+										"Rolling {@variantrule Initiative|XPHB}",
+										"Casting a spell other than a cantrip",
+										"Taking any damage"
+									]
+								},
+								"An interrupted Short Rest confers no benefits."
 							]
 						}
 					]
-				},
-				{
-					"type": "list",
-					"items": [
-						"Rolling {@variantrule Initiative|XPHB}",
-						"Casting a spell other than a cantrip",
-						"Taking any damage"
-					]
-				},
-				"An interrupted Short Rest confers no benefits."
+				}
 			]
 		},
 		{
@@ -12808,7 +12939,7 @@
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"A Spellcasting Focus is an object that certain creatures can use in place of a spell's Material components if those materials aren't consumed by the spell and don't have a cost specified. Some classes allow its members to use certain types of Spellcasting Focuses."
+				"A Spellcasting Focus is an object that certain creatures can use in place of a spell's Material components if those materials aren't consumed by the spell and don't have a cost specified. Some classes allow its members to use certain types of Spellcasting Focuses, such as {@item Arcane Focus|XPHB|Arcane}, {@item Druidic Focus|XPHB|Druidic}, or {@item Holy Symbol|XPHB|Holy}, however there are many Spellcasting Focuses that are class specific."
 			]
 		},
 		{
@@ -15121,6 +15252,15 @@
 			]
 		},
 		{
+			"name": "Trained",
+			"source": "XPHB",
+			"page": 376,
+			"ruleType": "C",
+			"entries": [
+				"If you are trained in a skill or tool, you can add half of your {@variantrule Proficiency|XPHB|Proficiency Bonus} to the {@variantrule D20 Test|XPHB|D20 roll} you make using that skill or tool."
+			]
+		},
+		{
 			"name": "Travel at Sea",
 			"source": "GoS",
 			"page": 199,
@@ -15791,39 +15931,46 @@
 			]
 		},
 		{
-			"name": "Unarmed Strike",
+			"name": "Unarmed Attack",
 			"source": "XPHB",
 			"page": 377,
 			"srd52": true,
 			"basicRules2024": true,
 			"ruleType": "C",
 			"entries": [
-				"Instead of using a weapon to make a melee attack, you can use a punch, kick, head-butt, or similar forceful blow. In game terms, this is an Unarmed Strike\u2014a melee attack that involves you using your body to damage, grapple, or shove a target within 5 feet of you.",
-				"Whenever you use your Unarmed Strike, choose one of the following options for its effect.",
+				"Instead of using a weapon to make a melee attack, you can use a punch, kick, head-butt, or similar forceful blow. In game terms, this is an Unarmed Attack\u2014a melee attack that involves you using your body to damage, grapple, or shove a target within 5 feet of you.",
+				"Whenever you use your Unarmed Attack (sometimes referred to as an {@i Unarmed Strike}), choose one of the following options for its effect.",
 				{
 					"type": "entries",
 					"entries": [
 						{
 							"type": "entries",
-							"name": "Damage",
+							"name": "Strike Attack",
 							"entries": [
-								"You make an attack roll against the target. Your bonus to the roll equals your Strength modifier plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}. On a hit, the target takes Bludgeoning damage equal to 1 plus your Strength modifier."
+								"You make an {@action Attack|XPHB|Unarmed Strike Attack} against the target. Your bonus to the roll equals your Strength modifier plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}. On a hit, the target takes Bludgeoning damage equal to 1 plus your Strength modifier."
 							]
 						},
 						{
 							"type": "entries",
 							"name": "Grapple",
 							"entries": [
-								"The target must succeed on a Strength or Dexterity {@variantrule Saving Throw|XPHB|saving throw} (it chooses which), or it has the {@condition Grappled|XPHB} condition. The DC for the {@variantrule Saving Throw|XPHB|saving throw} and any escape attempts equals 8 plus your Strength modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}. This grapple is possible only if the target is no more than one size larger than you and if you have a hand free to grab it."
+								"You target a creature to {@action Grapple|XPHB}. The target must succeed on a Strength or Dexterity {@variantrule Saving Throw|XPHB|saving throw} (it chooses which), or it has the {@condition Grappled|XPHB} condition. The DC for the {@variantrule Saving Throw|XPHB|saving throw} and any escape attempts equals 8 plus your Strength modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}. This grapple is possible only if the target is no more than one size larger than you and if you have a hand free to grab it."
 							]
 						},
 						{
 							"type": "entries",
 							"name": "Shove",
 							"entries": [
-								"The target must succeed on a Strength or Dexterity {@variantrule Saving Throw|XPHB|saving throw} (it chooses which), or you either push it 5 feet away or cause it to have the {@condition Prone|XPHB} condition. The DC for the {@variantrule Saving Throw|XPHB|saving throw} equals 8 plus your Strength modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}. This shove is possible only if the target is no more than one size larger than you."
+								"You target a creature to {@action Shove|XPHB}. The target must succeed on a Strength or Dexterity {@variantrule Saving Throw|XPHB|saving throw} (it chooses which), or you either push it 5 feet away or cause it to have the {@condition Prone|XPHB} condition. The DC for the {@variantrule Saving Throw|XPHB|saving throw} equals 8 plus your Strength modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}. This shove is possible only if the target is no more than one size larger than you."
 							]
 						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Variations",
+					"entries": [
+						"At the discretion of the DM, both the Grapple and Shove attacks can be determined by {@variantrule Ability Check|XPHB|Contested Rolls} instead of a {@variantrule Saving Throw|XPHB}. This is done with the target of your grapple or shove attack making a Strength ({@skill Athletics|XPHB}) check or a Dexterity ({@skill Acrobatics|XPHB}) check (it chooses which), against your Strength ({@skill Athletics|XPHB}) check. If your target fails to meet your ability check, the effects of your choosen attack are applied as described above."
 					]
 				}
 			]
